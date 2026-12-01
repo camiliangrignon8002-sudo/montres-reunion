@@ -23,7 +23,7 @@
 <link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="app.css?v=50">
+<link rel="stylesheet" href="app.css?v=54">
 </head>
 <body>
 <div class="demo" id="demo" hidden><div class="wrap"><span><b>Version de démonstration</b> : annonces, vendeurs, coordonnées et statistiques fictifs.</span><button class="btn btn-green" id="demoOk">OK</button></div></div>
@@ -76,13 +76,13 @@
         <p class="lux-sub">Les Rolex des boutiques et des détaillants officiels, au même endroit.</p>
         <div class="lux-btns">
           <button class="lux-btn lux-plein" data-goto="list">Voir les montres <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
-          <button class="lux-btn lux-contour" id="heroSearch">Rechercher <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.4-4.4"/></svg></button>
         </div>
         <a class="lux-lien" href="#c/submariner">Découvrir la Submariner <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m9 6 6 6-6 6"/></svg></a>
       </div>
     </div>
   </section>
 
+  <section class="galerie" id="galerie" aria-label="Toutes les collections"></section>
   <section class="vitrine" id="vitrine" aria-label="Les collections Rolex"></section>
 
   <nav class="zones-bar" aria-label="Zone de recherche" id="liste">
@@ -273,6 +273,6 @@
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
 <script src="vendor/leaflet.js"></script>
 <script src="watch.js?v=20"></script>
-<script src="app.js?v=41"></script>
+<script src="app.js?v=44"></script>
 </body>
 </html>
