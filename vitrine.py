@@ -18,7 +18,7 @@ ICI = Path(__file__).parent
 SITE = ICI / "docs" / "monalex"
 SORTIE = SITE / "img" / "vitrine"
 UA = "Mozilla/5.0 (compatible; MonalexBot/1.0; +https://camiliangrignon8002-sudo.github.io/montres-reunion/monalex/)"
-MAX_ESSAIS = 30
+MAX_ESSAIS = 20
 
 def slug(c):
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", c).encode("ascii", "ignore").decode().lower()).strip("-")
@@ -63,38 +63,45 @@ def detourer(im):
     out.thumbnail((900, 1100), Image.LANCZOS)
     return out
 
+def choisir(cle, liste, nom):
+    liste = sorted(liste, key=lambda x: not re.search(r"front|face|01\b|_1\.", x[0], re.I))
+    meilleur = None
+    for src, a in liste[:MAX_ESSAIS]:
+        try: im = telecharger(src)
+        except Exception as e: print(f"  {cle} : échec {src[:70]} ({e})"); continue
+        note = fond_blanc(im)
+        if note > (meilleur[0] if meilleur else .35): meilleur = (note, im, src, a)
+        if note > .85: break
+    if not meilleur: print(f"{cle} : aucune photo studio sur fond blanc"); return None
+    out = detourer(meilleur[1])
+    if out is None: return None
+    f = SORTIE / f"{nom}.webp"; out.save(f, quality=90, method=6)
+    a = meilleur[3]
+    print(f"{cle} : {f.name} (note {meilleur[0]:.2f})")
+    return {"src": f"img/vitrine/{f.name}", "reference": a.get("reference"), "boutique": a.get("boutique"), "page": a.get("url"), "origine": meilleur[2]}
+
 def main():
     cat = json.loads((SITE / "montres.json").read_text())
     ann = json.loads((SITE / "annonces.json").read_text())
     ref_coll = {m["reference"]: m["collection"] for m in cat["montres"]}
-    colls = sorted(set(ref_coll.values()))
-    cands = {c: [] for c in colls}
+    par_coll, par_ref = {}, {}
     for a in ann.get("annonces", []):
         c = a.get("collection") or ref_coll.get(a.get("reference"))
-        if c not in cands: continue
         for p in (a.get("photos") or [])[:3]:
-            if p.get("src"): cands[c].append((p["src"], a))
+            if not p.get("src"): continue
+            if c in set(ref_coll.values()): par_coll.setdefault(c, []).append((p["src"], a))
+            if a.get("reference") in ref_coll: par_ref.setdefault(a["reference"], []).append((p["src"], a))
     SORTIE.mkdir(parents=True, exist_ok=True)
-    vitrine = {}
-    try: vitrine = json.loads((SITE / "vitrine.json").read_text()).get("collections", {})
-    except Exception: pass
-    for c in colls:
-        liste = sorted(cands[c], key=lambda x: not re.search(r"front|face|01\b|_1\.", x[0], re.I))
-        meilleur = None
-        for src, a in liste[:MAX_ESSAIS]:
-            try: im = telecharger(src)
-            except Exception as e: print(f"  {c} : échec {src[:70]} ({e})"); continue
-            note = fond_blanc(im)
-            if note > (meilleur[0] if meilleur else .35): meilleur = (note, im, src, a)
-            if note > .85: break
-        if not meilleur: print(f"{c} : aucune photo studio sur fond blanc"); continue
-        out = detourer(meilleur[1])
-        if out is None: continue
-        f = SORTIE / f"{slug(c)}.webp"; out.save(f, quality=90, method=6)
-        a = meilleur[3]
-        vitrine[c] = {"src": f"img/vitrine/{f.name}", "reference": a.get("reference"), "boutique": a.get("boutique"), "page": a.get("url"), "origine": meilleur[2]}
-        print(f"{c} : {f.name} (note {meilleur[0]:.2f})")
-    (SITE / "vitrine.json").write_text(json.dumps({"collections": vitrine}, ensure_ascii=False, indent=1))
+    try: ancien = json.loads((SITE / "vitrine.json").read_text())
+    except Exception: ancien = {}
+    res = {"collections": ancien.get("collections", {}), "references": ancien.get("references", {})}
+    for c in sorted(set(ref_coll.values())):
+        v = choisir(c, par_coll.get(c, []), slug(c))
+        if v: res["collections"][c] = v
+    for r in sorted(ref_coll):
+        v = choisir(r, par_ref.get(r, []), "ref-" + slug(r))
+        if v: res["references"][r] = v
+    (SITE / "vitrine.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
 
 if __name__ == "__main__":
     sys.exit(main())

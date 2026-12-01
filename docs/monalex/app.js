@@ -258,6 +258,10 @@ function photosOf(m) {
 }
 function checkPhoto(img) { if (img.naturalWidth && img.naturalWidth < PHOTO_MIN * 0.8) { const sl = img.closest(".slide,.pic,button"); if (sl) sl.dataset.basse = "1"; } }
 function picOf(m, o = {}) {
+  if (!m.annonce) {   // fiche du catalogue : photo studio détourée (référence, sinon collection), jamais de photo à décor
+    const v = (VITRINE.references || {})[m.reference] || (VITRINE.collections || {})[m.collection];
+    return v ? `<img class="vraie-photo studio" src="${esc(v.src)}" alt="${esc(m.modele)}" loading="lazy" decoding="async">` : `<span class="sans-photo" aria-hidden="true"></span>`;
+  }
   const ph = photosOf(m).filter(p => p.exacte !== false);
   if (ph.length) {
     const src = taille(ph[0].src, 640);
@@ -337,7 +341,7 @@ function collections() {
 const DESSIN = window.watchSVG;
 function photoDe(skin, o = {}) {
   const m = ALL.find(x => x.skin === skin) || ALL.find(x => JSON.stringify(x.skin) === JSON.stringify(skin));
-  const v = m && (VITRINE.collections || {})[m.collection];
+  const v = m && ((VITRINE.references || {})[m.reference] || (VITRINE.collections || {})[m.collection]);
   if (v) return `<img class="vraie-photo studio" src="${esc(v.src)}" alt="${esc(o.label || m.modele)}" loading="lazy" decoding="async">`;
   const ok = x => photosOf(x).filter(p => p.exacte !== false);
   let ph = m ? ok(m) : [];
