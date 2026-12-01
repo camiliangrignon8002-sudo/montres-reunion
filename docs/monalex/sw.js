@@ -1,7 +1,7 @@
 // Monalex : l'appli s'ouvre même sans réseau.
 // Fichiers de l'appli : cache d'abord. Annonces (montres.json) et page : réseau d'abord, cache si hors ligne.
-const V = 'monalex-v86';
-const APP = ['./', 'index.html', 'app.css?v=72', 'app.js?v=58', 'watch.js?v=20', 'watch3d.js?v=23', 'daytona3d.js?v=23', 'img/daytona-face.jpg?v=23', 'vendor/three.module.min.js', 'detaillants.json', 'vendor/leaflet.js', 'vendor/leaflet.css', 'manifest.webmanifest', 'icon-192.png?v=2', 'favicon-32.png?v=2', 'img/logo-monalex.webp?v=3', 'img/monalex-mot.png', 'img/logo.webp?v=3', 'img/submariner.webp', 'img/submariner-900.webp', 'img/hero-clair.webp?v=2', 'img/logo-monalex.webp?v=3', 'fonts/cormorant-garamond-latin-500-normal.woff2', 'fonts/eb-garamond-latin-400-normal.woff2'];
+const V = 'monalex-v87';
+const APP = ['./', 'index.html', 'app.css?v=73', 'app.js?v=59', 'watch.js?v=20', 'manifest.webmanifest', 'icon-192.png?v=2', 'favicon-32.png?v=2', 'img/couronne.webp?v=1', 'img/hero-clair.webp?v=2', 'img/fond-clair.svg?v=1'];   // seulement l'essentiel : le reste se charge à la demande
 
 self.addEventListener('install', ev => ev.waitUntil(caches.open(V).then(c => c.addAll(APP)).then(() => self.skipWaiting())));
 self.addEventListener('activate', ev => ev.waitUntil(
