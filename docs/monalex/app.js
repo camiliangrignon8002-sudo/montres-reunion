@@ -314,11 +314,15 @@ function zoneStats(id) {
   return { boutiques, montres };
 }
 function renderZones() {
-  const z = ZONES.find(x => x.id === S.zone) || ZONES[0], st = zoneStats(z.id);
-  $("#zones").innerHTML = `<button class="zbar" data-zone-open aria-haspopup="dialog">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
-      <span class="zb-t"><small>Zone de recherche</small><b>${esc(z.nom)}</b><em>${st.boutiques} boutique${st.boutiques > 1 ? "s" : ""} · ${st.montres} montre${st.montres > 1 ? "s" : ""}</em></span>
-      <span class="btn btn-green zb-c">Changer</span></button>`;
+  const z = ZONES.find(x => x.id === S.zone) || ZONES[0];
+  // rangée de pastilles : un toucher suffit pour changer de zone
+  const ordre = ["monde", ...ZONES.map(x => x.id).filter(id => id !== "monde")];
+  const loc = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>`;
+  $("#zones").innerHTML = `<div class="zp" role="group" aria-label="Zone de recherche">
+    <button class="zp-i zp-near" data-zone-near aria-pressed="${!!S.near}">${loc}<span>Autour de moi</span></button>
+    ${ordre.map(id => { const x = ZONES.find(y => y.id === id), st = zoneStats(id); if (!st.boutiques && id !== "monde") return "";
+      return `<button class="zp-i" data-z="${id}" aria-pressed="${S.zone === id}"><span>${esc(id === "monde" ? "Monde" : x.nom)}</span><small>${st.montres}</small></button>`; }).join("")}
+  </div>`;
   $("#fZone").textContent = $("#menuZone").textContent = z.nom;
 }
 function openZones() {
