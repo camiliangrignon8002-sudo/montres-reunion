@@ -18,7 +18,7 @@ ICI = Path(__file__).parent
 SITE = ICI / "docs" / "monalex"
 SORTIE = SITE / "img" / "vitrine"
 UA = "Mozilla/5.0 (compatible; MonalexBot/1.0; +https://camiliangrignon8002-sudo.github.io/montres-reunion/monalex/)"
-MAX_ESSAIS = 20
+MAX_ESSAIS = 40
 
 def slug(c):
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", c).encode("ascii", "ignore").decode().lower()).strip("-")
@@ -37,6 +37,14 @@ def fond_blanc(im):
     L = bord.mean(1); sat = bord.max(1) - bord.min(1)
     if L.mean() < 200 or sat.mean() > 18 or L.std() > 18:
         return 0.0
+    # premier plan = pixels nettement différents du fond
+    fond = bord.mean(0); fg = np.abs(a - fond).max(2) > 38
+    ys, xs = np.where(fg)
+    if len(xs) < 200: return 0.0
+    hb, wb = ys.max() - ys.min() + 1, xs.max() - xs.min() + 1
+    if not (1.15 <= hb / wb <= 2.05): return 0.0          # silhouette d'une montre de face (bracelet vertical), pas un écrin
+    px = a[fg]; vert = ((px[:, 1] > px[:, 0] + 18) & (px[:, 1] > px[:, 2] + 6)).mean()
+    if vert > .06: return 0.0                             # écrin, carte ou pochette verte
     centre = a[h // 4: 3 * h // 4, w // 4: 3 * w // 4].mean(2)
     contraste = (centre < 170).mean()            # part de la montre au centre
     if contraste < .18:
@@ -94,7 +102,7 @@ def main():
     SORTIE.mkdir(parents=True, exist_ok=True)
     try: ancien = json.loads((SITE / "vitrine.json").read_text())
     except Exception: ancien = {}
-    res = {"collections": ancien.get("collections", {}), "references": ancien.get("references", {})}
+    res = {"collections": {}, "references": {}}   # tout est recalculé à chaque passage
     for c in sorted(set(ref_coll.values())):
         v = choisir(c, par_coll.get(c, []), slug(c))
         if v: res["collections"][c] = v
