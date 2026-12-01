@@ -1630,39 +1630,30 @@ async function start() {
   try { await loadData(false); }
   catch (e) { $("#grid").innerHTML = `<div class="empty"><h3>Les montres ne se chargent pas</h3><p>La connexion semble coupée. Tirez la page vers le bas pour réessayer.</p><button class="btn btn-green" onclick="location.reload()">Réessayer</button></div>`; return; }
   $("#demo").hidden = !DATA.demo || !!store.get("rm.demoOk", 0);
-  // Accueil : affiche Submariner ; un clic ouvre son histoire et le lien vers rolex.com
-  { const d = $("#subDlg");
-    $("#subPoster").addEventListener("click", () => d.showModal());
-    $("#subFermer").addEventListener("click", () => d.close());
-    $("#subVoir").addEventListener("click", () => d.close());
-    d.addEventListener("click", ev => { if (ev.target === d) d.close(); });
-    // La Submariner de l'affiche, détourée, ressort en 3D et donne l'heure et la date en direct
-    const live = $("#subLive");
-    // photo nette (aiguilles d'origine effacées proprement) + aiguilles et date en direct
-    const lume = "#f4f2ea";
-    live.innerHTML = `<img src="img/sub-montre.webp?v=6" alt="" width="770" height="1050" decoding="async">
-<svg class="w-date" viewBox="0 0 770 1050" aria-hidden="true"><defs><filter id="subFlou" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".75"/></filter></defs><text class="w-d" x="0" y="0" transform="translate(482 401) scale(.8 1)" font-size="46" font-weight="700" fill="#1c1c1c" fill-opacity=".92" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" filter="url(#subFlou)"></text></svg>
-<svg viewBox="0 0 770 1050" aria-hidden="true"><defs><filter id="subOmbre" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="3" dy="5" stdDeviation="3" flood-opacity=".6"/></filter>
-<linearGradient id="subMet" x1="0" x2="1"><stop offset="0" stop-color="#8d9096"/><stop offset=".5" stop-color="#f4f5f7"/><stop offset="1" stop-color="#9a9da3"/></linearGradient></defs>
-<g filter="url(#subOmbre)" transform="translate(340 390) scale(.94) translate(-300 -410)">
-<g class="w-h"><path d="M294 410V336h12v74Z" fill="url(#subMet)"/><circle cx="300" cy="318" r="21" fill="${lume}" stroke="url(#subMet)" stroke-width="6"/><path d="M300 297v42M281.8 328.5 300 318l18.2 10.5" stroke="url(#subMet)" stroke-width="4" fill="none"/><path d="M293 298L300 272L307 298Z" fill="url(#subMet)"/></g>
-<g class="w-m"><path d="M291 410V262L300 228L309 262V410Z" fill="url(#subMet)"/><path d="M295 395V266L300 246L305 266V395Z" fill="${lume}"/></g>
-<g class="w-s"><path d="M298.6 460V226h2.8v234Z" fill="url(#subMet)"/><circle cx="300" cy="262" r="9" fill="${lume}" stroke="url(#subMet)" stroke-width="3"/></g>
-<circle cx="300" cy="410" r="10" fill="url(#subMet)"/><circle cx="300" cy="410" r="3" fill="#777"/></g></svg>`;
-    const hH = live.querySelector(".w-h"), hM = live.querySelector(".w-m"), hS = live.querySelector(".w-s"), jD = live.querySelector(".w-d");
+  // Accueil façon maquette : Submariner à l'heure et à la date du jour, qui s'efface avec douceur au défilement
+  { const q = k => document.querySelector(".lux-live " + k), hH = q(".lux-h"), hM = q(".lux-m"), hS = q(".lux-s"), jD = q(".lux-date");
     const tourne = () => {
       const t = new Date(), s = t.getSeconds() + t.getMilliseconds() / 1000, m = t.getMinutes() + s / 60, h = (t.getHours() % 12) + m / 60;
-      hH.setAttribute("transform", `rotate(${(h * 30).toFixed(2)} 300 410)`);
-      hM.setAttribute("transform", `rotate(${(m * 6).toFixed(2)} 300 410)`);
-      hS.setAttribute("transform", `rotate(${(Math.floor(s * 8) / 8 * 6).toFixed(2)} 300 410)`);   // trotteuse : 8 petits pas par seconde
-      if (jD.textContent !== String(t.getDate())) jD.textContent = t.getDate();   // date du jour dans le guichet
+      hH.setAttribute("transform", `rotate(${(h * 30).toFixed(2)})`);
+      hM.setAttribute("transform", `rotate(${(m * 6).toFixed(2)})`);
+      hS.setAttribute("transform", `rotate(${(Math.floor(s * 8) / 8 * 6).toFixed(2)})`);
+      if (jD.textContent !== String(t.getDate())) jD.textContent = t.getDate();
       requestAnimationFrame(tourne);
     };
     tourne();
-    // la montre reste immobile au survol (pas d'inclinaison)
-    // léger effet de profondeur au défilement (téléphone)
-    const im = $("#subPoster img"); let tic = false;
-    addEventListener("scroll", () => { if (tic) return; tic = true; requestAnimationFrame(() => { tic = false; const y = Math.min(scrollY, innerHeight); im.style.setProperty("--px", (y * .35).toFixed(1) + "px"); }); }, { passive: true }); }
+    const scene = $("#luxScene"), txt = $("#luxT"), lux = $("#lux"); let tic = false;
+    const fondu = () => {
+      tic = false;
+      const p = Math.min(1, Math.max(0, scrollY / (innerHeight * .75))), e = p * p * (3 - 2 * p);
+      scene.style.opacity = (1 - e).toFixed(3);
+      scene.style.transform = `translate3d(0,${(-e * 40).toFixed(1)}px,0) scale(${(1 + e * .06).toFixed(3)})`;
+      scene.style.filter = e > .01 ? `blur(${(e * 6).toFixed(2)}px)` : "";
+      document.body.classList.toggle("lux-haut", scrollY < 40 && !document.documentElement.classList.contains("page-open"));
+      const pt = Math.min(1, p * 1.5);
+      txt.style.opacity = (1 - pt).toFixed(3); txt.style.transform = `translate3d(0,${(-pt * 30).toFixed(1)}px,0)`;
+    };
+    addEventListener("scroll", () => { if (!tic) { tic = true; requestAnimationFrame(fondu); } }, { passive: true }); fondu(); }
+  vitrineAccueil();
   $("#annee").textContent = new Date().getFullYear();
   $("#searchEmblem").innerHTML = $("#homeLink").innerHTML;
   if (DATA.mise_a_jour) $("#updated").textContent = `Annonces mises à jour le ${new Date(DATA.mise_a_jour).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}.`;
@@ -1678,4 +1669,47 @@ if ("serviceWorker" in navigator && location.protocol === "https:") {
   navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(r => { r.update().catch(() => {}); setInterval(() => r.update().catch(() => {}), 30 * 60000); }).catch(() => {});
   let recharge = false;
   navigator.serviceWorker.addEventListener("controllerchange", () => { if (avait && !recharge) { recharge = true; location.reload(); } });
+}
+
+/* ---------- Vitrine de l'accueil : une collection par bloc, montre à gauche puis à droite */
+const HISTOIRE = {
+  "Submariner": ["Depuis 1953", "Première montre-bracelet étanche à 100 mètres, la Submariner a accompagné les plongeurs professionnels avant de devenir la montre de plongée la plus imitée au monde. Lunette tournante graduée, index lumineux et étanchéité portée à 300 mètres : un outil devenu une icône."],
+  "Cosmograph Daytona": ["Depuis 1963", "Née pour les pilotes et baptisée d'après le circuit de Daytona Beach, elle mesure les temps de course et calcule les vitesses grâce à l'échelle tachymétrique de sa lunette. Ses trois compteurs en ont fait le chronographe le plus recherché."],
+  "GMT-Master II": ["Depuis 1954", "Conçue avec Pan Am pour les équipages des vols long-courriers, la GMT-Master affiche deux fuseaux horaires à la fois. La version II, en 1982, rend l'aiguille des heures indépendante : on lit l'heure ici et ailleurs d'un seul regard."],
+  "Datejust": ["Depuis 1945", "Première montre-bracelet automatique étanche à afficher la date dans un guichet, la Datejust a reçu en 1953 sa célèbre loupe Cyclope. Lunette cannelée et bracelet Jubilé en ont fait le classique par excellence."],
+  "Day-Date": ["Depuis 1956", "Première montre-bracelet à afficher le jour en toutes lettres, la Day-Date n'existe qu'en or ou en platine, sur le bracelet Président créé pour elle. Elle est devenue la montre des décideurs."],
+  "Oyster Perpetual": ["Depuis 1926", "Le boîtier Oyster, premier boîtier étanche, puis le rotor Perpetual en 1931 ont posé les fondations de toutes les Rolex. L'Oyster Perpetual en garde l'essentiel : trois aiguilles et un cadran net, dans des couleurs franches."],
+  "Explorer": ["Depuis 1953", "Lancée l'année de la première ascension de l'Everest, l'Explorer a été pensée pour l'extrême : un cadran noir très lisible avec ses chiffres 3, 6 et 9, et une robustesse à toute épreuve."],
+  "Sea-Dweller": ["Depuis 1967", "Développée pour la plongée en saturation, la Sea-Dweller reçoit une valve à hélium qui laisse s'échapper le gaz lors de la décompression. Étanche à 1 220 mètres, c'est l'outil des plongeurs professionnels."],
+  "Deepsea": ["Depuis 2008", "Avec son boîtier renforcé par une bague en acier azoté, la Deepsea descend jusqu'à 3 900 mètres. Sa version expérimentale a accompagné James Cameron au fond de la fosse des Mariannes en 2012."],
+  "Yacht-Master": ["Depuis 1992", "Héritière des liens de Rolex avec la voile, la Yacht-Master associe l'allure d'une montre habillée et la solidité d'une montre de sport, avec sa lunette tournante aux chiffres en relief."],
+  "Sky-Dweller": ["Depuis 2012", "Pensée pour les grands voyageurs, la Sky-Dweller affiche un second fuseau horaire et un calendrier annuel qui ne demande qu'une correction par an, réglés simplement par la lunette tournante."],
+  "1908": ["Depuis 2023", "Elle porte l'année où Hans Wilsdorf a déposé le nom Rolex. Boîtier fin, cadran épuré et petite seconde : la 1908 est l'expression la plus pure de l'horlogerie habillée chez Rolex."],
+  "Air-King": ["Depuis 1945", "Hommage aux pilotes de la Royal Air Force qui portaient des Rolex pendant la guerre, l'Air-King arbore un cadran inspiré des instruments de bord, avec une grande minuterie pour lire les temps de vol."],
+};
+function vitrineAccueil() {
+  const box = $("#vitrine"); if (!box) return;
+  const colls = collections().map(([c]) => c).filter(c => HISTOIRE[c]);
+  box.innerHTML = `<div class="vt-tete"><div class="lux-eyebrow">Les collections</div><h2>Chaque montre, son histoire.</h2></div>` + colls.map((c, i) => {
+    const v = (VITRINE.collections || {})[c];
+    const ref = ALL.find(m => !m.annonce && m.collection === c);
+    const img = v ? v.src : (ref && (VITRINE.references || {})[ref.reference] || {}).src;
+    const scene = !img && c === "Submariner" ? "img/vitrine/submariner-scene.webp" : "";
+    const offres = ALL.filter(m => m.annonce && m.collection === c && (m.prix_eur || m.prix));
+    const min = offres.length ? Math.min(...offres.map(m => m.prix_eur || m.prix)) : 0;
+    const [depuis, txt] = HISTOIRE[c], [titre] = COLL_TXT[c] || [c];
+    return `<article class="vt ${i % 2 ? "vt-d" : "vt-g"}">
+      <div class="vt-img${scene ? " vt-scene" : ""}">${scene ? `<img src="${scene}" alt="Rolex Submariner" loading="lazy" decoding="async">` : img ? `<img src="${esc(img)}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async">` : `<span class="vt-nom" aria-hidden="true">${esc(c)}</span>`}</div>
+      <div class="vt-t">
+        <div class="lux-eyebrow">${esc(depuis)}</div>
+        <h3>${esc(c)}</h3>
+        <p class="vt-accroche">${esc(titre)}</p>
+        <p>${esc(txt)}</p>
+        <p class="vt-prix">${min ? `À partir de <b>${eur(min)}</b> chez nos boutiques · ${offres.length} montre${offres.length > 1 ? "s" : ""}` : "Prix public sur rolex.com · en boutique chez les détaillants officiels"}</p>
+        <div class="lux-btns"><button class="lux-btn lux-plein" data-coll-go="${esc(c)}">Voir les montres <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+        <a class="lux-lien" href="#c/${slugC(c)}">La collection <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m9 6 6 6-6 6"/></svg></a></div>
+      </div></article>`;
+  }).join("");
+  const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle("vu", e.isIntersecting)), { threshold: .25 });
+  box.querySelectorAll(".vt").forEach(el => io.observe(el));
 }
