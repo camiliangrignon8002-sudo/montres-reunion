@@ -1389,3 +1389,15 @@ body.lux-haut .top{background:transparent!important;box-shadow:none!important}
 .ga{min-height:340px}
 .ga-img img{height:330px}
 @media (max-width:640px){.ga-grille{grid-template-columns:1fr!important}.ga{min-height:250px}.ga-img img{height:240px}}
+
+/* Accueil : date bien lisible, écart réduit avec la galerie */
+.lux-date{mix-blend-mode:normal!important;filter:none!important}
+.hero.lux{height:145svh!important}
+.galerie{padding-top:2vh!important}
+@media (max-width:800px){.hero.lux{height:auto!important}}
+
+/* La galerie remonte pendant que la montre d accueil s efface */
+.hero.lux{height:140svh!important}
+#galerie{position:relative;z-index:2;margin-top:-38svh}
+@media (max-width:800px){.hero.lux{height:auto!important}#galerie{margin-top:0}}
+.ga-img img{-webkit-mask:radial-gradient(closest-side,#000 52%,transparent 97%)!important;mask:radial-gradient(closest-side,#000 52%,transparent 97%)!important}
