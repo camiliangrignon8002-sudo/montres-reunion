@@ -30,6 +30,7 @@ except ImportError:  # pragma: no cover
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs" / "monalex" / "annonces.json"
+DESC_FILE = ROOT / "docs" / "monalex" / "annonces-desc.json"
 VUS = ROOT / "data" / "monalex_vus.json"     # id -> date de première apparition
 CATALOGUE = ROOT / "docs" / "monalex" / "montres.json"
 PHOTOS = ROOT / "docs" / "monalex" / "photos.json"   # photos libres (Wikimedia Commons) des références du catalogue
@@ -339,8 +340,8 @@ def main():
             aid = hashlib.sha1(a["url"].encode()).hexdigest()[:12]
             vus.setdefault(aid, maintenant)
             annonces.append(dict(id=aid, boutique=bid, **details(a["titre"], a["description"]), titre=a["titre"].strip(), url=a["url"],
-                                 prix=round(a["prix"]) if a["prix"] else None, devise=a["devise"], photos=a["photos"][:16],
-                                 description=a["description"][:1500], premiere_vue=vus[aid]))
+                                 prix=round(a["prix"]) if a["prix"] else None, devise=a["devise"], photos=a["photos"][:6],
+                                 description=a["description"][:900], premiere_vue=vus[aid]))
             gardees += 1
         sources.append(dict(id=bid, nom=b["nom"], via=via, annonces=gardees))
         print(f"  {via} : {gardees} annonce(s)")
@@ -349,7 +350,11 @@ def main():
         print("Aucune annonce relevée : on garde les précédentes.")
         return
     boutiques = {k: {x: v for x, v in b.items() if x not in ("pages", "devise")} for k, b in BOUTIQUES.items()}
+    # les descriptions vont dans un fichier à part, chargé seulement à l'ouverture d'une annonce (site plus léger)
+    desc = {a["id"]: a.pop("description") for a in annonces if a.get("description")}
+    for a in annonces: a.pop("description", None)
     OUT.write_text(json.dumps(dict(mise_a_jour=maintenant, sources=sources, boutiques=boutiques, annonces=annonces), ensure_ascii=False, separators=(",", ":")))
+    DESC_FILE.write_text(json.dumps(desc, ensure_ascii=False, separators=(",", ":")))
     VUS.parent.mkdir(exist_ok=True)
     VUS.write_text(json.dumps(vus, ensure_ascii=False))
     print(f"{len(annonces)} annonces Rolex au total.")

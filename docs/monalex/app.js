@@ -171,7 +171,7 @@ function prepare() {
       collection: a.collection || base.collection || "Autres Rolex", modele: a.titre, reference: a.reference || "",
       prix: a.prix || null, devise: a.devise || "EUR", prix_eur: a.prix ? Math.round(a.prix * (TAUX[a.devise] || 1)) : null,
       etat: a.etat === "Neuf" ? "Neuf" : "Occasion", condition: a.etat === "Neuf" ? "Neuve" : "Occasion", annee: a.annee || "", boite: a.boite, papiers: a.papiers,
-      photos: a.photos || [], url: a.url, description: a.description || "", publie: a.premiere_vue, cat: !!cat,
+      photos: a.photos || [], url: a.url, description: a.description || null, publie: a.premiere_vue, cat: !!cat,
       skin: base.skin || { type: "op", dial: "#222", bezel: "smooth", metal: "steel", bracelet: "oyster" }, statut: "Disponible" };
     m.mat = cat ? materiauGroupe(m) : ""; m.ent = "";
     ALL.push(m);
@@ -468,8 +468,26 @@ function baseMap(el, opt) {
   fond(map);
   return map;
 }
+// Leaflet (carte) n'est chargé que lorsqu'une carte s'affiche : ~160 Ko de moins au démarrage
+let carteP = null;
+function chargeCarte() {
+  if (window.L) return Promise.resolve();
+  return carteP || (carteP = new Promise((ok, ko) => {
+    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "vendor/leaflet.css";
+    const sc = document.createElement("script"); sc.src = "vendor/leaflet.js"; sc.onload = ok; sc.onerror = () => { carteP = null; ko(); };
+    document.head.append(l, sc);
+  }));
+}
+let DESC = null, descP = null;
+function descDe(m) {
+  if (m.description) return m.description;
+  if (!m.annonce) return "";
+  if (DESC) return DESC[m.id.slice(2)] || "";
+  if (!descP) descP = fetch("annonces-desc.json").then(r => r.json()).then(d => { DESC = d; route(); }).catch(() => { DESC = {}; });
+  return "";
+}
 function renderBigMap(list) {
-  if (!window.L) { $("#bigmap").innerHTML = '<p style="padding:20px">La carte n\'a pas pu se charger.</p>'; return; }
+  if (!window.L) { chargeCarte().then(() => renderBigMap(list), () => { $("#bigmap").innerHTML = '<p style="padding:20px">La carte n\'a pas pu se charger.</p>'; }); return; }
   storeMap($("#bigmap"), detsInZone(), ZONE_NOM[S.zone]);
 }
 const GSTYLE = [
@@ -494,7 +512,8 @@ function googleMaps() {
 const SMAPS = new Map();
 const PIN_ICON = `<svg class="pin-ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.4"/>${Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6, r1 = i % 3 ? 10.2 : 9, x1 = 16 + r1 * Math.sin(a), y1 = 16 - r1 * Math.cos(a), x2 = 16 + 11.4 * Math.sin(a), y2 = 16 - 11.4 * Math.cos(a); return `<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}" stroke="currentColor" stroke-width="${i % 3 ? 1.2 : 2}"/>`; }).join("")}<path d="M16 16 11.6 11.2M16 16l5.6-2.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="16" r="1.6" fill="currentColor"/></svg>`;
 function storeMap(el, dets, titre) {
-  if (!window.L || !el) return;
+  if (!el) return;
+  if (!window.L) { chargeCarte().then(() => storeMap(el, dets, titre), () => {}); return; }
   let st = SMAPS.get(el);
   if (!st || !document.body.contains(st.root)) {
     el.innerHTML = `<div class="smap">
@@ -563,7 +582,7 @@ function pageMap(id, v) {
     }).catch(() => {});
     return;
   }
-  if (!window.L) return;
+  if (!window.L) { chargeCarte().then(() => pageMap(id, v), () => {}); return; }
   if (pMap) { pMap.remove(); pMap = null; }
   pMap = baseMap(id, { worldCopyJump: false }).setView([v.lat, v.lng], 15);
   L.marker([v.lat, v.lng], { icon: L.divIcon({ className: "", html: '<div class="pin one"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }) })
@@ -766,7 +785,7 @@ function pageAnnonce(m) {
   </div>
   <section class="d-sec"><p class="kicker">Détails</p><h2>L'annonce</h2>
     <dl class="specs">${det.map(([a, b]) => `<div class="spec"><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>
-    ${m.description ? `<p class="d-resume">${esc(m.description.slice(0, 900))}${m.description.length > 900 ? "…" : ""}</p>` : ""}
+    ${(d => d ? `<p class="d-resume">${esc(d.slice(0, 900))}${d.length > 900 ? "…" : ""}</p>` : "")(descDe(m))}
     <p class="d-note" style="margin-top:16px">Annonce et photos : ${esc(v.nom)} (${esc(host)}). Monalex n'est pas le vendeur : l'achat se fait auprès de la boutique.</p>
   </section>
   <section class="d-sec"><p class="kicker">Où la voir</p><h2>${esc(v.nom)}</h2>${mapBlock("dmap", { ...v, adresse: v.adresse || v.ville, cp: v.cp || "" })}</section>`;
@@ -1763,7 +1782,8 @@ function pageGalerie(slug) {
       <div class="gp-photos">${photos.map(src => `<img src="${esc(src)}" alt="Rolex ${esc(c)} portée au poignet" loading="lazy" decoding="async">`).join("")}</div>
     </section>` : ""}
   </div>`, c);
-  if (bout.length && window.L) {
+  if (bout.length && !window.L) chargeCarte().then(() => location.hash === "#g/" + slug && pageGalerie(slug), () => {});
+  else if (bout.length) {
     const pts = bout.filter(b => b.v.lat);
     pMap = baseMap("gpMap", { zoomControl: true });
     const ll = pts.map(b => { L.marker([b.v.lat, b.v.lng], { icon: L.divIcon({ className: "", html: '<div class="pin one"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }) })

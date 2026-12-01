@@ -68,7 +68,7 @@ def detourer(im):
     if not bb: return None
     x0, y0, x1, y1 = bb; p = int(.04 * max(x1 - x0, y1 - y0))
     out = out.crop((max(0, x0 - p), max(0, y0 - p), min(out.width, x1 + p), min(out.height, y1 + p)))
-    out.thumbnail((900, 1100), Image.LANCZOS)
+    out.thumbnail((480, 640), Image.LANCZOS)   # affichées en vignettes : inutile de servir plus grand
     return out
 
 def choisir(cle, liste, nom):
@@ -83,7 +83,7 @@ def choisir(cle, liste, nom):
     if not meilleur: print(f"{cle} : aucune photo studio sur fond blanc"); return None
     out = detourer(meilleur[1])
     if out is None: return None
-    f = SORTIE / f"{nom}.webp"; out.save(f, quality=90, method=6)
+    f = SORTIE / f"{nom}.webp"; out.save(f, quality=84, method=6)
     a = meilleur[3]
     print(f"{cle} : {f.name} (note {meilleur[0]:.2f})")
     return {"src": f"img/vitrine/{f.name}", "reference": a.get("reference"), "boutique": a.get("boutique"), "page": a.get("url"), "origine": meilleur[2]}
