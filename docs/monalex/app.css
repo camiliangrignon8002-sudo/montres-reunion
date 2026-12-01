@@ -828,10 +828,10 @@ html.calm .hero-sheen,html.calm .btn-green::after,html.calm .tile.dark::after{an
 .hero-photo{top:4%;height:56%;filter:drop-shadow(0 34px 38px rgba(30,30,40,.22)) drop-shadow(0 4px 6px rgba(30,30,40,.12));animation:hp-zoom 14s ease-in-out infinite alternate}
 .hero-photo::after{mix-blend-mode:overlay}
 @keyframes hp-zoom{from{transform:translateX(-50%) scale(1)}to{transform:translateX(-50%) scale(1.045)}}
-.hero-t .eyebrow{color:#0b5d3b;text-shadow:none;font-weight:600}
+.hero-t .eyebrow{color:#0c4e33;text-shadow:none;font-weight:600}
 .hero-t h1{color:#1d1d1f;text-shadow:none}
 .hero-t .btn-glass{background:#fff;color:#1d1d1f;border:1px solid rgba(0,0,0,.12);box-shadow:0 6px 18px rgba(0,0,0,.06)}
-.hero-t .btn-glass:first-child{background:#0b5d3b;color:#fff;border-color:#0b5d3b}
+.hero-t .btn-glass:first-child{background:#0c4e33;color:#fff;border-color:#0c4e33}
 .hero-down{color:#1d1d1f;opacity:.6}
 .hero-photo{top:2%;height:47%}
 .hero-t{padding-bottom:58px}
@@ -999,10 +999,10 @@ html{background-color:var(--bg)}
   --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
   --ink:#1d1d1f; --ink-2:#424245; --muted:#6e6e73; --line:#d2d2d7;
   --bg:#f5f5f7; --bg2:#f5f5f7; --bg3:#e8e8ed;
-  --blue:#006039; --blue-d:#00704a; --link:#00703c;
-  --poker-1:#006039; --poker-2:#00703c; --poker-3:#1d1d1f; --poker-4:#000;
-  --green:#00703c; --green-d:#1d1d1f; --gold:#6e6e73;
-  --grad:#006039; --sunray:#006039;
+  --blue:#0c4e33; --blue-d:#145a3b; --link:#0c4e33;
+  --poker-1:#0c4e33; --poker-2:#0c4e33; --poker-3:#1d1d1f; --poker-4:#000;
+  --green:#0c4e33; --green-d:#1d1d1f; --gold:#6e6e73;
+  --grad:#0c4e33; --sunray:#0c4e33;
   --r:18px; --hh:52px;
   --ombre:0 4px 24px rgba(0,0,0,.06);
 }
@@ -1076,7 +1076,7 @@ a{color:inherit}
 .card .pic{background:#fff!important;border-radius:0!important}
 .card .body{padding:16px 20px 22px!important}
 .card h3{font-size:21px!important;font-weight:600!important;line-height:1.19!important}
-.card .coll-n,.card .src{color:#006039!important;font-size:12px!important;font-weight:600}
+.card .coll-n,.card .src{color:#0c4e33!important;font-size:12px!important;font-weight:600}
 .card .price{font-weight:400!important;font-size:17px!important}
 .grid{gap:22px!important}
 
@@ -1120,8 +1120,8 @@ footer a,footer li,footer button{font-size:12px!important;color:#424245!importan
   --fond:#1b1b1d; --fond-2:#232326; --fond-3:#2c2c30; --trait:rgba(255,255,255,.12);
   --ink:#f2f2f2; --ink-2:#c9c9cc; --muted:#9a9a9f; --line:rgba(255,255,255,.12);
   --bg:#1b1b1d; --bg2:#232326; --bg3:#2c2c30;
-  --or:#b8975a; --vert:#0b5d3b; --vert-2:#06402a;
-  --blue:#0b5d3b; --blue-d:#0e6e46; --link:#e6e6e6; --green:#e6e6e6; --poker-2:#d8d8d8;
+  --or:#b8975a; --vert:#0c4e33; --vert-2:#052d1d;
+  --blue:#0c4e33; --blue-d:#145a3b; --link:#e6e6e6; --green:#e6e6e6; --poker-2:#d8d8d8;
   --ombre:0 10px 40px rgba(0,0,0,.35);
   --leger:300;
 }
@@ -1157,8 +1157,8 @@ h1,h2,h3,.sec-h h2,.card h3,.coll span{font-weight:300!important;letter-spacing:
 .lux-btns{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
 .lux-btn{display:inline-flex;align-items:center;gap:16px;height:60px;padding:0 36px;border-radius:999px;font:300 18px/1 var(--font);letter-spacing:.01em;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
 .lux-btn svg{width:20px;height:20px}
-.lux-plein{background:linear-gradient(180deg,#0f6b45,#06402a);color:#f4f4f4;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 0 1px rgba(0,0,0,.3),0 10px 30px rgba(6,64,42,.55),inset 0 1px 0 rgba(255,255,255,.18)}
-.lux-plein:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(0,0,0,.3),0 14px 38px rgba(10,110,70,.55),inset 0 1px 0 rgba(255,255,255,.22)}
+.lux-plein{background:linear-gradient(180deg,#1d5f40,#052d1d);color:#f4f4f4;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 0 1px rgba(0,0,0,.3),0 10px 30px rgba(5,45,29,.55),inset 0 1px 0 rgba(255,255,255,.18)}
+.lux-plein:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(0,0,0,.3),0 14px 38px rgba(12,78,51,.55),inset 0 1px 0 rgba(255,255,255,.22)}
 .lux-contour{background:rgba(255,255,255,.04);color:#e3e3e3;border:1px solid rgba(255,255,255,.4)}
 .lux-contour:hover{background:rgba(255,255,255,.1)}
 .lux-lien{display:inline-flex;align-items:center;gap:12px;margin-top:40px;color:#dedede!important;font-size:17px;font-weight:300;text-decoration:none}
@@ -1204,7 +1204,7 @@ h1,h2,h3,.sec-h h2,.card h3,.coll span{font-weight:300!important;letter-spacing:
 .card .coll-n,.card .src{color:#c8a96a!important}
 .card .cap,.card .where,.coll small,.count,.zb-t span,.zs-i span{color:#a9a9ae!important}
 .coll[aria-pressed=true]{border-color:#c8a96a!important}
-.btn-green,.btn-dark{background:linear-gradient(180deg,#0f6b45,#06402a)!important;color:#f4f4f4!important}
+.btn-green,.btn-dark{background:linear-gradient(180deg,#1d5f40,#052d1d)!important;color:#f4f4f4!important}
 .btn-light,.btn-line,.btn-glass{color:#e6e6e6!important;border-color:rgba(255,255,255,.4)!important;background:rgba(255,255,255,.04)!important}
 .sec-h a,.linkbtn,.cp-link,.hero-lien,.smap-tg,.src-l a{color:#e6e6e6!important}
 input,select,textarea{background:#2c2c30!important;color:#f0f0f0!important;border-color:var(--trait)!important}
@@ -1286,8 +1286,8 @@ h1,h2,h3,.sec-h h2,.card h3,.coll span,.vt-t h3{color:#1d1d1f!important}
 .lux-sub{color:#55555a}
 .lux-contour{background:rgba(255,255,255,.35);color:#1d1d1f;border:1px solid rgba(0,0,0,.35)}
 .lux-contour:hover{background:rgba(255,255,255,.7)}
-.lux-plein{background:linear-gradient(180deg,#0b6a42,#04432a);color:#fff;border:0;box-shadow:0 10px 26px rgba(4,67,42,.28),inset 0 1px 0 rgba(255,255,255,.16)}
-.lux-plein:hover{box-shadow:0 14px 34px rgba(4,67,42,.36),inset 0 1px 0 rgba(255,255,255,.2)}
+.lux-plein{background:linear-gradient(180deg,#1d5f40,#052d1d);color:#fff;border:0;box-shadow:0 10px 26px rgba(5,45,29,.28),inset 0 1px 0 rgba(255,255,255,.16)}
+.lux-plein:hover{box-shadow:0 14px 34px rgba(5,45,29,.36),inset 0 1px 0 rgba(255,255,255,.2)}
 .lux-lien{color:#55555a!important}.lux-lien:hover{color:#000!important}
 .vt-accroche{color:#2c2c2e}
 .vt-t p{color:#55555a}
@@ -1318,3 +1318,8 @@ footer a,footer li,footer button,.copyright{color:#6e6e73!important}
 body.lux-haut .top{background:transparent!important;box-shadow:none!important}
 .zones-bar{background:#f4f2ef!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .vt-img,.vt-img img{will-change:transform;backface-visibility:hidden}
+
+/* Vert du cadran Datejust 41 vert : soleillé, du reflet (#255c3e) au bord (#052d1d) */
+:root{--vert:#0c4e33;--vert-2:#052d1d;--vert-reflet:#255c3e}
+.lux-plein,.btn-green,.btn-dark{background:radial-gradient(120% 140% at 30% 0%,#2a6646 0%,#0c4e33 48%,#052d1d 100%)!important}
+.lux-plein:hover,.btn-green:hover{background:radial-gradient(120% 140% at 30% 0%,#33754f 0%,#105638 48%,#06331f 100%)!important}
