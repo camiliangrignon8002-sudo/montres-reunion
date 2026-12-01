@@ -23,7 +23,7 @@
 <link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="app.css?v=56">
+<link rel="stylesheet" href="app.css?v=59">
 </head>
 <body>
 <div class="demo" id="demo" hidden><div class="wrap"><span><b>Version de démonstration</b> : annonces, vendeurs, coordonnées et statistiques fictifs.</span><button class="btn btn-green" id="demoOk">OK</button></div></div>
@@ -53,14 +53,14 @@
     <div class="lux-sticky">
       <div class="lux-scene" id="luxScene">
         <div class="lux-frame" id="luxFrame">
-          <img src="img/hero-clair.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="async">
+          <img src="img/hero-clair.webp?v=2" alt="" width="1672" height="941" fetchpriority="high" decoding="async">
           <svg class="lux-live" viewBox="0 0 1672 941" aria-hidden="true">
             <defs>
               <linearGradient id="luxMet" x1="0" x2="1"><stop offset="0" stop-color="#9a9da2"/><stop offset=".5" stop-color="#f6f7f8"/><stop offset="1" stop-color="#a6a9ae"/></linearGradient>
               <filter id="luxOmbre" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="1.2" dy="2" stdDeviation="1.2" flood-opacity=".6"/></filter>
               <filter id="luxFlou"><feGaussianBlur stdDeviation=".35"/></filter>
             </defs>
-            <text class="lux-date" transform="translate(1137 457) scale(.82 1)" font-size="19" font-weight="700" fill="#151515" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" filter="url(#luxFlou)"></text>
+            <text class="lux-date" transform="translate(1135 453) scale(.9 1)" font-size="21" font-weight="700" fill="#0d0d0d" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"></text>
             <g filter="url(#luxOmbre)" transform="translate(1046 448)">
               <g class="lux-h"><path d="M-2.4 0V-24h4.8V0Z" fill="url(#luxMet)"/><circle cy="-31" r="8" fill="#f2f0e8" stroke="url(#luxMet)" stroke-width="2.4"/><path d="M0-39v16M-6.9-27 0-31l6.9 4" stroke="url(#luxMet)" stroke-width="1.6" fill="none"/><path d="M-2.6-38.5 0-47l2.6 8.5Z" fill="url(#luxMet)"/></g>
               <g class="lux-m"><path d="M-3.2 0V-62L0-74 3.2-62V0Z" fill="url(#luxMet)"/><path d="M-1.6-8V-61L0-67 1.6-61V-8Z" fill="#f2f0e8"/></g>
@@ -272,6 +272,6 @@
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
 <script src="vendor/leaflet.js"></script>
 <script src="watch.js?v=20"></script>
-<script src="app.js?v=45"></script>
+<script src="app.js?v=46"></script>
 </body>
 </html>

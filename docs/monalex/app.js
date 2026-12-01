@@ -354,7 +354,7 @@ function photoDe(skin, o = {}) {
 }
 window.watchSVG = (skin, o) => (typeof ALL !== "undefined" && ALL.length ? photoDe(skin, o) : "");
 const TETES = new Set(["datejust","day-date","cosmograph-daytona","oyster-perpetual","gmt-master-ii","sky-dweller","submariner","yacht-master","explorer","sea-dweller","air-king","1908","deepsea","milgauss","cellini"]);
-const teteDe = c => TETES.has(slugC(c)) ? `img/tetes/${slugC(c)}.webp?v=2` : "";
+const teteDe = c => TETES.has(slugC(c)) ? `img/tetes/${slugC(c)}.webp?v=3` : "";
 function photoColl(c) {
   const t = teteDe(c);
   if (t) return `<span class="coll-ph tete"><img src="${t}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async"></span>`;
@@ -1649,7 +1649,7 @@ async function start() {
     const scene = $("#luxScene"), txt = $("#luxT"), lux = $("#lux"); let tic = false;
     const fondu = () => {
       tic = false;
-      const p = Math.min(1, Math.max(0, scrollY / (innerHeight * .75))), e = p * p * (3 - 2 * p);
+      const p = Math.min(1, Math.max(0, scrollY / (innerHeight * .45))), e = p * p * (3 - 2 * p);
       scene.style.opacity = (1 - e).toFixed(3);
       scene.style.transform = `translate3d(${(e * 3).toFixed(2)}vw,${(-e * 22).toFixed(2)}vh,0) scale(${(1 - e * .04).toFixed(3)})`;   // la montre glisse en s'effaçant
       scene.style.filter = e > .01 ? `blur(${(e * 2).toFixed(2)}px)` : "";
