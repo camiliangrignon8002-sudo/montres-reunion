@@ -1382,3 +1382,10 @@ body.lux-haut .top{background:transparent!important;box-shadow:none!important}
 .tiles .tile::before,.tiles .tile::after{display:none!important}
 .ov .ov-top{background:transparent!important}
 .tiles .tile .ti{display:block!important;top:7%!important;bottom:27%!important;left:8%!important;right:8%!important}
+
+/* Galerie : toujours 2 par 2 */
+.ga-grille{grid-template-columns:repeat(2,1fr)!important;gap:26px}
+.galerie{max-width:1180px}
+.ga{min-height:340px}
+.ga-img img{height:330px}
+@media (max-width:640px){.ga-grille{grid-template-columns:1fr!important}.ga{min-height:250px}.ga-img img{height:240px}}
