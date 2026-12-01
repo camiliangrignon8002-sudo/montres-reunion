@@ -1327,3 +1327,58 @@ body.lux-haut .top{background:transparent!important;box-shadow:none!important}
 /* Têtes de montre (planche fournie) : même rendu fondu que la Submariner */
 .coll-ph.tete{width:108px;height:118px;border-radius:0;box-shadow:none;background:transparent!important;overflow:visible}
 .coll-ph.tete img{object-fit:cover;-webkit-mask:radial-gradient(closest-side,#000 62%,transparent 100%);mask:radial-gradient(closest-side,#000 62%,transparent 100%)}
+
+/* Galerie « Toutes les collections » (d'après la planche) */
+.galerie{max-width:1320px;margin:0 auto;padding:12vh 24px 4vh}
+.ga-sous{margin:14px 0 0;color:#6e6e73;font-size:17px}
+.ga-grille{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ga{position:relative;display:grid;grid-template-columns:54% 1fr;align-items:center;min-height:300px;padding:10px 22px 10px 0;border-radius:26px;overflow:hidden;
+  background:radial-gradient(90% 80% at 25% 30%,#fbfaf8 0%,#f1efeb 55%,#e8e5e0 100%);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 18px 40px -24px rgba(40,30,20,.28);
+  opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) calc(var(--i)*.12s),transform .9s cubic-bezier(.2,.7,.2,1) calc(var(--i)*.12s),box-shadow .5s}
+.ga::before{content:"";position:absolute;inset:-40% -20% auto auto;width:70%;height:120%;border-radius:50%;border:1px solid rgba(255,255,255,.85);transform:rotate(-18deg);pointer-events:none}
+.ga.vu{opacity:1;transform:none}
+.ga:hover{box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 30px 60px -26px rgba(40,30,20,.4)}
+.ga-img{position:relative;height:100%;display:grid;place-items:center}
+.ga-img::after{content:"";position:absolute;left:22%;right:22%;bottom:6%;height:6%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.22),transparent);transition:transform .6s,opacity .6s}
+.ga-img img{position:relative;z-index:1;width:100%;height:290px;object-fit:contain;-webkit-mask:radial-gradient(closest-side,#000 70%,transparent 100%);mask:radial-gradient(closest-side,#000 70%,transparent 100%);
+  transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.ga:hover .ga-img img{transform:translateY(-8px) scale(1.04) rotate(-1.5deg)}
+.ga:hover .ga-img::after{transform:scaleX(.85);opacity:.7}
+.ga-t{position:relative;z-index:1}
+.ga-an{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:#3a3a3c}
+.ga-an::after{content:"";display:block;width:26px;height:1px;margin:14px 0 12px;background:#b08d4c}
+.ga h3{margin:0;font-size:clamp(21px,1.7vw,26px);font-weight:500;letter-spacing:-.01em;color:#1d1d1f;line-height:1.12}
+.ga h3 small{display:block;font-size:.72em;font-weight:400;color:#6e6e73}
+.ga p{margin:8px 0 18px;font-size:14px;line-height:1.4;color:#55555a}
+.ga-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border:0;border-radius:999px;color:#fff;font:500 12.5px/1 inherit;font-family:inherit;cursor:pointer;
+  background:radial-gradient(120% 140% at 30% 0%,#2a6646 0%,#0c4e33 48%,#052d1d 100%);box-shadow:0 8px 18px -8px rgba(5,45,29,.6);transition:transform .3s,box-shadow .3s}
+.ga-btn svg{width:14px;height:14px;transition:transform .3s}
+.ga-btn:hover{transform:translateY(-1px);box-shadow:0 12px 22px -8px rgba(5,45,29,.7)}
+.ga-btn:hover svg{transform:translateX(3px)}
+.ga-n{display:block;margin-top:10px;font-size:11.5px;color:#8a6d32}
+@media (max-width:1100px){.ga-grille{grid-template-columns:repeat(2,1fr)}.ga{--i:0!important}}
+@media (max-width:640px){.galerie{padding:9vh 16px 2vh}.ga-grille{grid-template-columns:1fr;gap:16px}.ga{min-height:250px}.ga-img img{height:240px}}
+@media (prefers-reduced-motion:reduce){.ga{opacity:1;transform:none;transition:none}.ga-img img{transition:none}}
+
+/* Menu plein écran : opaque, clair et vert, tuiles compactes */
+.ov{background:#f4f2ef!important;backdrop-filter:none!important}
+.ov .wrap{max-width:760px}
+.ov .tiles{grid-template-columns:repeat(4,1fr)!important;gap:12px!important;margin:18px 0 34px!important}
+.ov .tile,.tiles .tile{aspect-ratio:1/1.12;border-radius:22px!important;box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 30px -20px rgba(40,30,20,.35)!important;
+  background:radial-gradient(90% 80% at 30% 25%,#fbfaf8 0%,#f1efeb 60%,#e7e4df 100%)!important;color:#1d1d1f!important}
+.tiles .tile .ti{inset:8% 10% 30%!important;display:grid;place-items:center}
+.tiles .tile .ti img,.tiles .tile .ti svg{max-height:100%;width:auto;object-fit:contain;border-radius:0!important}
+.tiles .tile .tl{min-height:0!important;left:10px;right:10px;bottom:12px;font-size:14px!important;font-weight:500!important;color:#1d1d1f!important}
+.tiles .tile.dark,.tiles .tile.blue{background:radial-gradient(120% 140% at 30% 0%,#2a6646 0%,#0c4e33 48%,#052d1d 100%)!important}
+.tiles .tile.dark *,.tiles .tile.blue *{color:#fff!important}
+.tiles .tile .big{font-size:40px!important;font-weight:500!important}
+.tiles .tile .big small{font-size:12px!important;opacity:.85}
+@media (max-width:640px){.ov .tiles,.tiles{grid-template-columns:repeat(2,1fr)!important}}
+
+/* Boutons de la galerie : compacts */
+.galerie .ga-btn{font-size:12.5px!important;line-height:1!important;padding:10px 16px!important;white-space:nowrap;width:auto!important;min-height:0!important;letter-spacing:0}
+.tiles .tile .ti img.tile-tete{width:100%!important;height:100%!important;object-fit:contain!important;background:transparent!important;
+  -webkit-mask:radial-gradient(closest-side,#000 68%,transparent 100%);mask:radial-gradient(closest-side,#000 68%,transparent 100%)}
+.tiles .tile::before,.tiles .tile::after{display:none!important}
+.ov .ov-top{background:transparent!important}
+.tiles .tile .ti{display:block!important;top:7%!important;bottom:27%!important;left:8%!important;right:8%!important}

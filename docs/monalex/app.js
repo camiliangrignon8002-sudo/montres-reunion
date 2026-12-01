@@ -354,7 +354,7 @@ function photoDe(skin, o = {}) {
 }
 window.watchSVG = (skin, o) => (typeof ALL !== "undefined" && ALL.length ? photoDe(skin, o) : "");
 const TETES = new Set(["datejust","day-date","cosmograph-daytona","oyster-perpetual","gmt-master-ii","sky-dweller","submariner","yacht-master","explorer","sea-dweller","air-king","1908","deepsea","milgauss","cellini"]);
-const teteDe = c => TETES.has(slugC(c)) ? `img/tetes/${slugC(c)}.webp?v=1` : "";
+const teteDe = c => TETES.has(slugC(c)) ? `img/tetes/${slugC(c)}.webp?v=2` : "";
 function photoColl(c) {
   const t = teteDe(c);
   if (t) return `<span class="coll-ph tete"><img src="${t}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async"></span>`;
@@ -414,6 +414,7 @@ function renderSellers() { const el = $("#topSellers"); if (el) el.innerHTML = [
 function tileHTML(href, cls, inner, label, attrs = "") {
   return `<a class="tile ${cls}" href="${href}" ${attrs}><div class="ti">${inner}</div><div class="tl">${label}</div></a>`;
 }
+const teteImg = m => { const t = teteDe((m && m.collection) || "Datejust") || teteDe("Datejust"); return `<img class="tile-tete" src="${t}" alt="" loading="lazy" decoding="async">`; };
 function tiles(kind) {
   const nAlert = alerts().length;
   const daytona = ALL.find(m => m.reference === "126500LN") || ALL[0];
@@ -422,16 +423,16 @@ function tiles(kind) {
   const nMc = ALL.filter(m => m.v.code_pays === "MC").length;
   const fav = [...ME.favs].map(montre).filter(Boolean)[0] || gmt;
   if (kind === "menu") return [
-    tileHTML("#", "", watchSVG(dj.skin, { diam: dj.diametre }), "Toutes les montres", 'data-goto="list"'),
+    tileHTML("#", "", teteImg(dj), "Toutes les montres", 'data-goto="list"'),
     tileHTML("#", "dark", `<div class="big">${nMc}<small>montres à Monaco</small></div>`, "Monaco", 'data-zone-go="monaco"'),
     tileHTML("#vendeurs", "blue", `<div class="big">${VEND.length}<small>vendeurs suivis</small></div>`, "Les vendeurs"),
-    tileHTML("#suivis", "", watchSVG(fav.skin, { diam: fav.diametre }), `Mes suivis${nAlert ? ` · ${nAlert} nouveau${nAlert > 1 ? "x" : ""}` : ""}`),
+    tileHTML("#suivis", "", teteImg(fav), `Mes suivis${nAlert ? ` · ${nAlert} nouveau${nAlert > 1 ? "x" : ""}` : ""}`),
   ].join("");
   return [
-    tileHTML("#suivis/favoris", "", watchSVG(fav.skin, { diam: fav.diametre }), `Mes favoris (${ME.favs.size})`),
+    tileHTML("#suivis/favoris", "", teteImg(fav), `Mes favoris (${ME.favs.size})`),
     tileHTML("#suivis", "dark", `<div class="big">${Object.keys(ME.suivis).length}<small>montre${Object.keys(ME.suivis).length > 1 ? "s" : ""} suivie${Object.keys(ME.suivis).length > 1 ? "s" : ""}</small></div>`, nAlert ? `${nAlert} changement${nAlert > 1 ? "s" : ""}` : "Mes suivis"),
     tileHTML("#suivis/demandes", "blue", `<div class="big">${ME.demandes.length}<small>demande${ME.demandes.length > 1 ? "s" : ""} aux vendeurs</small></div>`, "Mes demandes"),
-    tileHTML("#compte", "", watchSVG(daytona.skin, { diam: daytona.diametre }), ME.compte ? `Mon compte` : "Créer mon compte"),
+    tileHTML("#compte", "", teteImg(daytona), ME.compte ? `Mon compte` : "Créer mon compte"),
   ].join("");
 }
 function detRow(d) {
@@ -1573,7 +1574,7 @@ async function askNotif() {
 function applySearch() { S.q = $("#q").value.trim(); S.zone = "monde"; closeOv("search"); renderHome(); goList(); }
 
 $("#btnMenu").onclick = () => { renderMenu(); openOv("menu"); };
-$("#btnSearch").onclick = $("#heroSearch").onclick = () => { openOv("search"); renderSearch(); setTimeout(() => $("#q").focus(), 250); };
+$("#btnSearch").onclick = () => { openOv("search"); renderSearch(); setTimeout(() => $("#q").focus(), 250); };
 $("#btnMap").onclick = () => goList("map");
 $("#btnFavs").onclick = () => { location.hash = alerts().length || Object.keys(ME.suivis).length ? "suivis" : "suivis/favoris"; };
 $("#q").oninput = renderSearch;
@@ -1691,7 +1692,36 @@ const HISTOIRE = {
   "1908": ["Depuis 2023", "Elle porte l'année où Hans Wilsdorf a déposé le nom Rolex. Boîtier fin, cadran épuré et petite seconde : la 1908 est l'expression la plus pure de l'horlogerie habillée chez Rolex."],
   "Air-King": ["Depuis 1945", "Hommage aux pilotes de la Royal Air Force qui portaient des Rolex pendant la guerre, l'Air-King arbore un cadran inspiré des instruments de bord, avec une grande minuterie pour lire les temps de vol."],
 };
+const GALERIE = [
+  ["Datejust", "1945", "L'élégance intemporelle"], ["Day-Date", "1956", "Le prestige au quotidien"],
+  ["Cosmograph Daytona", "1963", "Le chronographe de référence"], ["Oyster Perpetual", "1926", "La pureté de l'essentiel"],
+  ["GMT-Master II", "1982", "Le voyage sans limite"], ["Sky-Dweller", "2012", "La maîtrise du temps"],
+  ["Submariner", "1953", "L'icône des profondeurs"], ["Yacht-Master", "1992", "L'alliance du sport et de l'élégance"],
+  ["Explorer", "1953", "L'esprit d'aventure"], ["Sea-Dweller", "1967", "La plongée extrême"],
+  ["Air-King", "1945", "L'esprit aéronautique"], ["1908", "2023", "L'élégance contemporaine"],
+  ["Deepsea", "2008", "La performance absolue"], ["Milgauss", "1956", "L'innovation antimagnétique", 1], ["Cellini", "1968", "L'art de l'horlogerie classique", 1],
+];
+function galerieAccueil() {
+  const box = $("#galerie"); if (!box) return;
+  const fl = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15M13 6l6 6-6 6"/></svg>`;
+  box.innerHTML = `<div class="vt-tete"><div class="lux-eyebrow">Collection 2026</div><h2>Toutes les collections.</h2><p class="ga-sous">Quinze familles, un siècle d'horlogerie. Choisissez la vôtre.</p></div><div class="ga-grille">` +
+    GALERIE.map(([c, an, acc, arretee], i) => {
+      const n = ALL.filter(m => m.annonce && m.collection === c).length;
+      return `<article class="ga" style="--i:${i % 3}">
+        <div class="ga-img"><img src="${teteDe(c)}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async"></div>
+        <div class="ga-t">
+          <div class="ga-an">Depuis ${an}</div>
+          <h3>${esc(c)}${arretee ? ` <small>(arrêtée)</small>` : ""}</h3>
+          <p>${esc(acc)}</p>
+          <button class="ga-btn" data-coll-go="${esc(c)}">Voir les montres ${fl}</button>
+          ${n ? `<span class="ga-n">${n} montre${n > 1 ? "s" : ""} en boutique</span>` : ""}
+        </div></article>`;
+    }).join("") + `</div>`;
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("vu"); io.unobserve(e.target); } }), { threshold: .2 });
+  box.querySelectorAll(".ga").forEach(el => io.observe(el));
+}
 function vitrineAccueil() {
+  galerieAccueil();
   const box = $("#vitrine"); if (!box) return;
   const colls = collections().map(([c]) => c).filter(c => HISTOIRE[c]);
   box.innerHTML = `<div class="vt-tete"><div class="lux-eyebrow">Les collections</div><h2>Chaque montre, son histoire.</h2></div>` + colls.map((c, i) => {
