@@ -1107,3 +1107,8 @@ footer a,footer li,footer button{font-size:12px!important;color:#424245!importan
 .cp-ti .vraie-photo,.cp-macro .vraie-photo{object-fit:cover;border-radius:14px}
 .cp-3d{display:none!important}
 .sans-photo{display:block;width:100%;height:100%;background:linear-gradient(160deg,#fff,#e8e8ed);border-radius:inherit}
+
+/* Vitrine : vraies photos studio détourées, posées sur blanc */
+.coll-ph.studio{background:#fff;box-shadow:none;border-radius:0}
+.coll-ph.studio img,.vraie-photo.studio{object-fit:contain!important;background:transparent!important;filter:drop-shadow(0 10px 14px rgba(0,0,0,.14))}
+.coll:not(:has(.coll-ph)){padding-top:22px}

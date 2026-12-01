@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Monalex : « vitrine » des collections.
+Pour chaque collection, choisit parmi les photos des boutiques une vraie photo studio sur fond blanc uni
+(vue de face de préférence), détoure la montre et l'enregistre dans docs/monalex/img/vitrine/.
+Le site affiche ces images sur les vignettes et les pages de collection (vitrine.json)."""
+import io, json, re, sys, unicodedata
+from pathlib import Path
+import numpy as np
+from PIL import Image, ImageFilter
+try:
+    from curl_cffi import requests
+    KW = {"impersonate": "chrome"}
+except ImportError:
+    import requests
+    KW = {}
+
+ICI = Path(__file__).parent
+SITE = ICI / "docs" / "monalex"
+SORTIE = SITE / "img" / "vitrine"
+UA = "Mozilla/5.0 (compatible; MonalexBot/1.0; +https://camiliangrignon8002-sudo.github.io/montres-reunion/monalex/)"
+MAX_ESSAIS = 30
+
+def slug(c):
+    return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", c).encode("ascii", "ignore").decode().lower()).strip("-")
+
+def telecharger(url):
+    url = re.sub(r"([?&])width=\d+", r"\1width=1400", url) if "width=" in url else url + ("&" if "?" in url else "?") + "width=1400" if "cdn.shopify.com" in url else url
+    r = requests.get(url, timeout=30, headers={"User-Agent": UA}, **KW)
+    r.raise_for_status()
+    return Image.open(io.BytesIO(r.content)).convert("RGB")
+
+def fond_blanc(im):
+    """Note de 0 à 1 : bords clairs, gris neutre, uniformes (photo studio), et un sujet assez grand au centre."""
+    a = np.asarray(im.resize((300, int(300 * im.height / im.width)))).astype(np.float32)
+    h, w, _ = a.shape; b = max(3, w // 25)
+    bord = np.concatenate([a[:, :b].reshape(-1, 3), a[:, -b:].reshape(-1, 3)])   # côtés gauche et droit (le bracelet touche souvent le haut et le bas)
+    L = bord.mean(1); sat = bord.max(1) - bord.min(1)
+    if L.mean() < 200 or sat.mean() > 18 or L.std() > 18:
+        return 0.0
+    centre = a[h // 4: 3 * h // 4, w // 4: 3 * w // 4].mean(2)
+    contraste = (centre < 170).mean()            # part de la montre au centre
+    if contraste < .18:
+        return 0.0
+    return min(1.0, (L.mean() - 200) / 50) * .5 + min(1.0, contraste) * .5
+
+def detourer(im):
+    """Fond clair relié aux bords → transparent ; bords adoucis ; recadré sur la montre."""
+    lis = np.asarray(im.filter(ImageFilter.GaussianBlur(1.2))).astype(np.float32)
+    L = lis.mean(2); sat = lis.max(2) - lis.min(2)
+    gy, gx = np.gradient(L); g = np.hypot(gx, gy)
+    cand = (L > 200) & (sat < 22) & (g < 5)
+    m = np.zeros_like(cand); m[0] = cand[0]; m[-1] = cand[-1]; m[:, 0] = cand[:, 0]; m[:, -1] = cand[:, -1]
+    while True:
+        n = m.copy(); n[1:] |= m[:-1]; n[:-1] |= m[1:]; n[:, 1:] |= m[:, :-1]; n[:, :-1] |= m[:, 1:]; n &= cand
+        if (n == m).all(): break
+        m = n
+    al = Image.fromarray(((~m) * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(.9))
+    out = im.convert("RGBA"); out.putalpha(al)
+    bb = out.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
+    if not bb: return None
+    x0, y0, x1, y1 = bb; p = int(.04 * max(x1 - x0, y1 - y0))
+    out = out.crop((max(0, x0 - p), max(0, y0 - p), min(out.width, x1 + p), min(out.height, y1 + p)))
+    out.thumbnail((900, 1100), Image.LANCZOS)
+    return out
+
+def main():
+    cat = json.loads((SITE / "montres.json").read_text())
+    ann = json.loads((SITE / "annonces.json").read_text())
+    ref_coll = {m["reference"]: m["collection"] for m in cat["montres"]}
+    colls = sorted(set(ref_coll.values()))
+    cands = {c: [] for c in colls}
+    for a in ann.get("annonces", []):
+        c = a.get("collection") or ref_coll.get(a.get("reference"))
+        if c not in cands: continue
+        for p in (a.get("photos") or [])[:3]:
+            if p.get("src"): cands[c].append((p["src"], a))
+    SORTIE.mkdir(parents=True, exist_ok=True)
+    vitrine = {}
+    try: vitrine = json.loads((SITE / "vitrine.json").read_text()).get("collections", {})
+    except Exception: pass
+    for c in colls:
+        liste = sorted(cands[c], key=lambda x: not re.search(r"front|face|01\b|_1\.", x[0], re.I))
+        meilleur = None
+        for src, a in liste[:MAX_ESSAIS]:
+            try: im = telecharger(src)
+            except Exception as e: print(f"  {c} : échec {src[:70]} ({e})"); continue
+            note = fond_blanc(im)
+            if note > (meilleur[0] if meilleur else .35): meilleur = (note, im, src, a)
+            if note > .85: break
+        if not meilleur: print(f"{c} : aucune photo studio sur fond blanc"); continue
+        out = detourer(meilleur[1])
+        if out is None: continue
+        f = SORTIE / f"{slug(c)}.webp"; out.save(f, quality=90, method=6)
+        a = meilleur[3]
+        vitrine[c] = {"src": f"img/vitrine/{f.name}", "reference": a.get("reference"), "boutique": a.get("boutique"), "page": a.get("url"), "origine": meilleur[2]}
+        print(f"{c} : {f.name} (note {meilleur[0]:.2f})")
+    (SITE / "vitrine.json").write_text(json.dumps({"collections": vitrine}, ensure_ascii=False, indent=1))
+
+if __name__ == "__main__":
+    sys.exit(main())

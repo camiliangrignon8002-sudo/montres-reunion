@@ -104,7 +104,7 @@ const fmtKm = d => d < 1 ? "moins de 1 km" : d < 10 ? `${d.toFixed(1).replace(".
 
 /* ====================================================================== état */
 let DATA = { vendeurs: {}, montres: [] };
-let PHOTOS = { photos: {} };
+let PHOTOS = { photos: {} }, VITRINE = { collections: {} };
 let ALL = [], VEND = [], DET = [], DETDATA = { detaillants: [] }, ANNDATA = { annonces: [], boutiques: {} };
 const S = {
   zone: store.get("rm.zone", "monaco"), region: "", coll: "", etat: "", q: "", sort: "coll", view: "list",
@@ -337,6 +337,8 @@ function collections() {
 const DESSIN = window.watchSVG;
 function photoDe(skin, o = {}) {
   const m = ALL.find(x => x.skin === skin) || ALL.find(x => JSON.stringify(x.skin) === JSON.stringify(skin));
+  const v = m && (VITRINE.collections || {})[m.collection];
+  if (v) return `<img class="vraie-photo studio" src="${esc(v.src)}" alt="${esc(o.label || m.modele)}" loading="lazy" decoding="async">`;
   const ok = x => photosOf(x).filter(p => p.exacte !== false);
   let ph = m ? ok(m) : [];
   if (!ph.length && m) ph = ALL.filter(x => x.collection === m.collection).flatMap(ok);
@@ -348,6 +350,9 @@ function photoDe(skin, o = {}) {
 }
 window.watchSVG = (skin, o) => (typeof ALL !== "undefined" && ALL.length ? photoDe(skin, o) : "");
 function photoColl(c) {
+  const v = (VITRINE.collections || {})[c];
+  if (v) return `<span class="coll-ph studio"><img src="${esc(v.src)}" alt="${esc(c)}" loading="lazy" decoding="async"></span>`;
+  return "";
   const ph = ALL.filter(m => m.collection === c).flatMap(m => photosOf(m).filter(p => p.exacte !== false).map(p => ({ p, m })));
   ph.sort((a, b) => (/front|face/i.test(b.p.src) - /front|face/i.test(a.p.src)) || ((b.p.boutique === true) - (a.p.boutique === true)));
   const x = ph[0];
@@ -1373,6 +1378,7 @@ async function loadData(force) {
   const r = await fetch(CONFIG.donnees + (force ? `?t=${Date.now()}` : ""), { cache: force ? "no-store" : "no-cache" });
   if (!r.ok) throw new Error(r.status);
   DATA = await r.json();
+  try { const v = await fetch("vitrine.json", { cache: "no-cache" }); if (v.ok) VITRINE = await v.json(); } catch (e) {}
   try { const ph = await fetch("photos.json" + (force ? `?t=${Date.now()}` : ""), { cache: "no-cache" }); if (ph.ok) PHOTOS = await ph.json(); } catch (e) {}
   try { const a = await fetch(CONFIG.annonces + `?t=${Math.floor(Date.now() / 6e5)}`, { cache: force ? "no-store" : "no-cache" }); if (a.ok) ANNDATA = await a.json(); } catch (e) {}
   try { const d = await fetch(CONFIG.detaillants + (force ? `?t=${Date.now()}` : ""), { cache: force ? "no-store" : "no-cache" }); if (d.ok) DETDATA = await d.json(); } catch (e) {}
