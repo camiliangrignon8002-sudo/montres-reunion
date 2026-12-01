@@ -109,7 +109,7 @@ def main():
     for r in sorted(ref_coll):
         v = choisir(r, par_ref.get(r, []), "ref-" + slug(r))
         if v: res["references"][r] = v
-    (SITE / "vitrine.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
+    (SITE / "vitrine.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")))
 
 if __name__ == "__main__":
     sys.exit(main())

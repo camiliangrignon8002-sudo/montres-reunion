@@ -973,7 +973,7 @@ html.calm .hero-sheen,html.calm .btn-green::after,html.calm .tile.dark::after{an
 
 /* Logo Monalex Watches (cadran + nom), version graphite sur l'en-tête blanc ; argent sur fonds sombres */
 .emblem .em-logo{display:block;height:56px;width:auto}
-.em-s-logo{--m:url(img/logo-monalex.png?v=2)}
+.em-s-logo{--m:url(img/logo-monalex.webp?v=3)}
 @media (max-width:640px){.emblem .em-logo{height:44px}}
 
 /* Collections : vraie photo de la montre */
@@ -1401,3 +1401,9 @@ body.lux-haut .top{background:transparent!important;box-shadow:none!important}
 #galerie{position:relative;z-index:2;margin-top:-38svh}
 @media (max-width:800px){.hero.lux{height:auto!important}#galerie{margin-top:0}}
 .ga-img img{-webkit-mask:radial-gradient(closest-side,#000 52%,transparent 97%)!important;mask:radial-gradient(closest-side,#000 52%,transparent 97%)!important}
+
+/* Catalogue et pied de page : tout en clair */
+footer .f-cols{background:transparent!important}
+.card .pic,.vraie-photo,.vraie-photo.studio{background:transparent!important}
+.vraie-photo.studio{mix-blend-mode:multiply}
+.vraie-photo.tete-cat{object-fit:contain!important;-webkit-mask:radial-gradient(closest-side,#000 55%,transparent 97%);mask:radial-gradient(closest-side,#000 55%,transparent 97%)}

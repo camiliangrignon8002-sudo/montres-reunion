@@ -260,7 +260,7 @@ function checkPhoto(img) { if (img.naturalWidth && img.naturalWidth < PHOTO_MIN 
 function picOf(m, o = {}) {
   if (!m.annonce) {   // fiche du catalogue : photo studio détourée (référence, sinon collection), jamais de photo à décor
     const v = (VITRINE.references || {})[m.reference] || (VITRINE.collections || {})[m.collection];
-    return v ? `<img class="vraie-photo studio" src="${esc(v.src)}" alt="${esc(m.modele)}" loading="lazy" decoding="async">` : `<span class="sans-photo" aria-hidden="true"></span>`;
+    return v ? `<img class="vraie-photo studio" src="${esc(v.src)}" alt="${esc(m.modele)}" loading="lazy" decoding="async">` : teteDe(m.collection) ? `<img class="vraie-photo tete-cat" src="${teteDe(m.collection)}" alt="${esc(m.modele)}" loading="lazy" decoding="async">` : `<span class="sans-photo" aria-hidden="true"></span>`;
   }
   const ph = photosOf(m).filter(p => p.exacte !== false);
   if (ph.length) {
@@ -966,7 +966,7 @@ function pageCollection(slug) {
   </section>
 
   <footer class="cp-foot">
-    <img src="img/logo.png?v=2" alt="Monalex" width="220">
+    <img src="img/logo.webp?v=3" alt="Monalex" width="220">
     <nav class="crumbs"><a href="#">Accueil</a> / <a href="#" data-goto="list">Montres</a> / <span>${esc(c)}</span></nav>
     <button class="btn btn-light" data-share><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="2"/></svg>Partager</button>
   </footer>
