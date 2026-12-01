@@ -1,6 +1,6 @@
 // Monalex : l'appli s'ouvre même sans réseau.
 // Fichiers de l'appli : cache d'abord. Annonces (montres.json) et page : réseau d'abord, cache si hors ligne.
-const V = 'monalex-v89';
+const V = 'monalex-v90';
 const APP = ['./', 'index.html', 'app.css?v=73', 'app.js?v=59', 'watch.js?v=20', 'manifest.webmanifest', 'icon-192.png?v=2', 'favicon-32.png?v=2', 'img/couronne.webp?v=1', 'img/hero-bleu.webp?v=1', 'img/fond-clair.svg?v=1'];   // seulement l'essentiel : le reste se charge à la demande
 
 self.addEventListener('install', ev => ev.waitUntil(caches.open(V).then(c => c.addAll(APP)).then(() => self.skipWaiting())));
