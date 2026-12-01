@@ -1323,3 +1323,7 @@ body.lux-haut .top{background:transparent!important;box-shadow:none!important}
 :root{--vert:#0c4e33;--vert-2:#052d1d;--vert-reflet:#255c3e}
 .lux-plein,.btn-green,.btn-dark{background:radial-gradient(120% 140% at 30% 0%,#2a6646 0%,#0c4e33 48%,#052d1d 100%)!important}
 .lux-plein:hover,.btn-green:hover{background:radial-gradient(120% 140% at 30% 0%,#33754f 0%,#105638 48%,#06331f 100%)!important}
+
+/* Têtes de montre (planche fournie) : même rendu fondu que la Submariner */
+.coll-ph.tete{width:108px;height:118px;border-radius:0;box-shadow:none;background:transparent!important;overflow:visible}
+.coll-ph.tete img{object-fit:cover;-webkit-mask:radial-gradient(closest-side,#000 62%,transparent 100%);mask:radial-gradient(closest-side,#000 62%,transparent 100%)}

@@ -353,7 +353,11 @@ function photoDe(skin, o = {}) {
   return `<img class="vraie-photo" src="${esc(taille(p.src, 900))}" alt="${esc(o.label || m?.modele || "Montre")}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
 }
 window.watchSVG = (skin, o) => (typeof ALL !== "undefined" && ALL.length ? photoDe(skin, o) : "");
+const TETES = new Set(["datejust","day-date","cosmograph-daytona","oyster-perpetual","gmt-master-ii","sky-dweller","submariner","yacht-master","explorer","sea-dweller","air-king","1908","deepsea","milgauss","cellini"]);
+const teteDe = c => TETES.has(slugC(c)) ? `img/tetes/${slugC(c)}.webp?v=1` : "";
 function photoColl(c) {
+  const t = teteDe(c);
+  if (t) return `<span class="coll-ph tete"><img src="${t}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async"></span>`;
   const v = (VITRINE.collections || {})[c];
   if (v) return `<span class="coll-ph studio"><img src="${esc(v.src)}" alt="${esc(c)}" loading="lazy" decoding="async"></span>`;
   return "";
@@ -1694,12 +1698,12 @@ function vitrineAccueil() {
     const v = (VITRINE.collections || {})[c];
     const ref = ALL.find(m => !m.annonce && m.collection === c);
     const img = v ? v.src : (ref && (VITRINE.references || {})[ref.reference] || {}).src;
-    const scene = !img && c === "Submariner" ? "img/vitrine/submariner-scene.webp?v=2" : "";
+    const scene = c === "Submariner" ? "img/vitrine/submariner-scene.webp?v=2" : teteDe(c);
     const offres = ALL.filter(m => m.annonce && m.collection === c && (m.prix_eur || m.prix));
     const min = offres.length ? Math.min(...offres.map(m => m.prix_eur || m.prix)) : 0;
     const [depuis, txt] = HISTOIRE[c], [titre] = COLL_TXT[c] || [c];
     return `<article class="vt ${i % 2 ? "vt-d" : "vt-g"}">
-      <div class="vt-img${scene ? " vt-scene" : ""}">${scene ? `<img src="${scene}" alt="Rolex Submariner" loading="lazy" decoding="async">` : img ? `<img src="${esc(img)}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async">` : `<span class="vt-nom" aria-hidden="true">${esc(c)}</span>`}</div>
+      <div class="vt-img${scene ? " vt-scene" : ""}">${scene ? `<img src="${scene}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async">` : img ? `<img src="${esc(img)}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async">` : `<span class="vt-nom" aria-hidden="true">${esc(c)}</span>`}</div>
       <div class="vt-t">
         <div class="lux-eyebrow">${esc(depuis)}</div>
         <h3>${esc(c)}</h3>
