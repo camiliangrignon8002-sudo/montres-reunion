@@ -1646,11 +1646,11 @@ async function start() {
       tic = false;
       const p = Math.min(1, Math.max(0, scrollY / (innerHeight * .75))), e = p * p * (3 - 2 * p);
       scene.style.opacity = (1 - e).toFixed(3);
-      scene.style.transform = `translate3d(0,${(-e * 40).toFixed(1)}px,0) scale(${(1 + e * .06).toFixed(3)})`;
-      scene.style.filter = e > .01 ? `blur(${(e * 6).toFixed(2)}px)` : "";
+      scene.style.transform = `translate3d(${(e * 3).toFixed(2)}vw,${(-e * 22).toFixed(2)}vh,0) scale(${(1 - e * .04).toFixed(3)})`;   // la montre glisse en s'effaçant
+      scene.style.filter = e > .01 ? `blur(${(e * 2).toFixed(2)}px)` : "";
       document.body.classList.toggle("lux-haut", scrollY < 40 && !document.documentElement.classList.contains("page-open"));
       const pt = Math.min(1, p * 1.5);
-      txt.style.opacity = (1 - pt).toFixed(3); txt.style.transform = `translate3d(0,${(-pt * 30).toFixed(1)}px,0)`;
+      txt.style.opacity = (1 - pt).toFixed(3); txt.style.transform = `translate3d(${(-pt * 2).toFixed(2)}vw,${(-pt * 14).toFixed(2)}vh,0)`;
     };
     addEventListener("scroll", () => { if (!tic) { tic = true; requestAnimationFrame(fondu); } }, { passive: true }); fondu(); }
   vitrineAccueil();
@@ -1712,4 +1712,7 @@ function vitrineAccueil() {
   }).join("");
   const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle("vu", e.isIntersecting)), { threshold: .25 });
   box.querySelectorAll(".vt").forEach(el => io.observe(el));
+  const imgs = [...box.querySelectorAll(".vt-img")]; let t2 = false;
+  const para = () => { t2 = false; const h = innerHeight; imgs.forEach(el => { const r = el.getBoundingClientRect(), k = (r.top + r.height / 2 - h / 2) / h; if (Math.abs(k) < 1.5) el.style.setProperty("--py", (k * -60).toFixed(1) + "px"); }); };
+  addEventListener("scroll", () => { if (!t2) { t2 = true; requestAnimationFrame(para); } }, { passive: true }); para();
 }

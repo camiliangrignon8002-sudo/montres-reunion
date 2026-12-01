@@ -1223,3 +1223,47 @@ body.lux-haut .top{background:transparent!important;border-color:transparent!imp
 .vt-scene{overflow:hidden;background:#1b1b1d}
 .vt-scene::after{display:none}
 .vt-scene img{width:100%!important;height:100%!important;object-fit:cover!important;filter:none!important;-webkit-mask:radial-gradient(75% 70% at 50% 48%,#000 55%,transparent 100%);mask:radial-gradient(75% 70% at 50% 48%,#000 55%,transparent 100%)}
+
+/* Fond de la maquette sur tout le site */
+html{background:#232325!important}
+html body{background:transparent!important}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:#232325 url(img/fond.svg?v=1) center/cover no-repeat;pointer-events:none}
+.page{background:#232325 url(img/fond.svg?v=1) center/cover no-repeat fixed!important}
+.hero.lux,.lux-sticky,.lux-scene{background:transparent!important}
+.lux-scene::after{display:none}
+.lux-frame img{-webkit-mask:linear-gradient(180deg,#000 80%,transparent);mask:linear-gradient(180deg,#000 80%,transparent)}
+footer{background:rgba(0,0,0,.25)!important}
+.zones-bar{background:rgba(30,30,32,.55)!important}
+
+/* En-tête : liens sur une ligne */
+.top-links a{white-space:nowrap}
+@media (max-width:1300px){.top-l{gap:26px}.top-links{gap:26px!important;font-size:14px!important}}
+@media (max-width:1120px){.top-links{display:none!important}}
+.lux-t{max-width:min(620px,42vw)}
+.lux-sub{max-width:100%}
+@media (max-width:800px){.lux-t{max-width:none}}
+
+/* Montres de la vitrine : sans cadre, elles flottent et suivent le défilement */
+.vt-img{background:none!important;border-radius:0!important;aspect-ratio:1/1.1;transform:translate3d(0,var(--py,0px),0)}
+.vt-img::after{left:24%;right:24%;bottom:4%;height:5%;animation:vt-ombre 7s ease-in-out infinite}
+.vt-img img{width:78%!important;height:92%!important;animation:vt-flotte 7s ease-in-out infinite;filter:drop-shadow(0 40px 46px rgba(0,0,0,.55)) drop-shadow(0 8px 12px rgba(0,0,0,.35))!important}
+.vt-d .vt-img img,.vt-d .vt-img::after{animation-delay:-3.5s}
+@keyframes vt-flotte{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+@keyframes vt-ombre{0%,100%{transform:scaleX(1);opacity:.9}50%{transform:scaleX(.88);opacity:.6}}
+.vt.vt-g .vt-img{translate:-60px 0}.vt.vt-d .vt-img{translate:60px 0}
+.vt .vt-img{transition:translate 1.2s cubic-bezier(.2,.7,.2,1)}
+.vt.vu .vt-img{translate:0 0}
+.vt-scene{overflow:visible!important}
+.vt-scene img{width:100%!important;height:100%!important;-webkit-mask:radial-gradient(60% 62% at 50% 50%,#000 50%,transparent 100%)!important;mask:radial-gradient(60% 62% at 50% 50%,#000 50%,transparent 100%)!important}
+
+/* Catalogue : les montres sans cadre, posées sur le fond */
+.card,.coll{background:transparent!important;border-color:transparent!important;box-shadow:none!important}
+.card .pic{background:transparent!important}
+.card .pic img.studio,.vraie-photo.studio{filter:drop-shadow(0 22px 26px rgba(0,0,0,.5))!important;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pic img.studio,.card:hover .vraie-photo.studio{transform:translateY(-8px) rotate(-1deg)}
+.card:hover{transform:none!important}
+.coll-ph,.coll-ph.studio{background:transparent!important}
+.coll[aria-pressed=true]{border-color:transparent!important;border-bottom:1px solid #c8a96a!important;border-radius:0!important}
+@media (prefers-reduced-motion:reduce){.vt-img img,.vt-img::after{animation:none}}
+.vt-scene img{-webkit-mask:radial-gradient(closest-side,#000 58%,transparent 100%)!important;mask:radial-gradient(closest-side,#000 58%,transparent 100%)!important}
+.sans-photo{background:radial-gradient(closest-side,rgba(255,255,255,.07),rgba(255,255,255,0))!important;border-radius:50%!important}
