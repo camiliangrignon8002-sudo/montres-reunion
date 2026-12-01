@@ -333,6 +333,20 @@ function collections() {
   return [...map.entries()].sort((a, b) => (ORDRE.indexOf(a[0]) + 1 || 99) - (ORDRE.indexOf(b[0]) + 1 || 99));
 }
 // vraie photo pour la vignette d'une collection : photo de boutique de la bonne référence, vue de face d'abord
+// Plus aucun dessin de montre : watchSVG renvoie une vraie photo (la montre, sinon sa collection, sinon une Rolex du catalogue)
+const DESSIN = window.watchSVG;
+function photoDe(skin, o = {}) {
+  const m = ALL.find(x => x.skin === skin) || ALL.find(x => JSON.stringify(x.skin) === JSON.stringify(skin));
+  const ok = x => photosOf(x).filter(p => p.exacte !== false);
+  let ph = m ? ok(m) : [];
+  if (!ph.length && m) ph = ALL.filter(x => x.collection === m.collection).flatMap(ok);
+  if (!ph.length) ph = ALL.flatMap(ok);
+  ph.sort((a, b) => /front|face/i.test(b.src) - /front|face/i.test(a.src));
+  const p = ph[0];
+  if (!p) return `<span class="sans-photo" aria-hidden="true"></span>`;
+  return `<img class="vraie-photo" src="${esc(taille(p.src, 900))}" alt="${esc(o.label || m?.modele || "Montre")}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
+}
+window.watchSVG = (skin, o) => (typeof ALL !== "undefined" && ALL.length ? photoDe(skin, o) : "");
 function photoColl(c) {
   const ph = ALL.filter(m => m.collection === c).flatMap(m => photosOf(m).filter(p => p.exacte !== false).map(p => ({ p, m })));
   ph.sort((a, b) => (/front|face/i.test(b.p.src) - /front|face/i.test(a.p.src)) || ((b.p.boutique === true) - (a.p.boutique === true)));
@@ -341,7 +355,7 @@ function photoColl(c) {
 }
 function renderColls() {
   const list = collections();
-  $("#colls").innerHTML = `<button class="coll" data-c="" aria-pressed="${!S.coll}"><svg viewBox="0 0 64 96"><g fill="none" stroke="#111" stroke-width="1.6"><circle cx="32" cy="48" r="18"/><circle cx="32" cy="48" r="12"/><path d="M24 30V8h16v22M24 66v22h16V66"/></g></svg><span>Toutes</span><small>${ALL.length} montres</small></button>` +
+  $("#colls").innerHTML = `<button class="coll" data-c="" aria-pressed="${!S.coll}">${photoColl((list.find(([c]) => /daytona/i.test(c)) || list[0] || [""])[0]) || ""}<span>Toutes</span><small>${ALL.length} montres</small></button>` +
     list.map(([c, { m, n }]) => `<button class="coll" data-c="${esc(c)}" aria-pressed="${S.coll === c}">${photoColl(c) || watchSVG(m.skin, { diam: m.diametre })}<span>${esc(c)}</span><small>${n} montre${n > 1 ? "s" : ""}</small></button>`).join("");
   $("#fColls").innerHTML = list.map(([c]) => `<li><a href="#c/${slugC(c)}">${esc(c)}</a></li>`).join("");
 }
@@ -753,7 +767,7 @@ function pageMontre(id) {
   ME.vues = [id, ...ME.vues.filter(x => x !== id)].slice(0, 12); ME.save();
   const photos = photosOf(m);
   const slides = [...photos.map((p, i) => ({ nom: p.boutique ? `Photo : ${p.auteur}` : p.auteur ? `${p.exacte === false ? `Une autre ${m.collection} (référence différente) · ` : ""}Photo : ${p.auteur} · ${p.licence}` : `Photo ${i + 1}`, credit: p, html: `<img src="${esc(taille(p.src, 1400))}" alt="${esc(m.modele)} — photo ${i + 1}" decoding="async" ${i ? 'loading="lazy"' : ""} onload="checkPhoto(this)">`, big: p.src })),
-    ...VUES.slice(0, photos.length ? 1 : 4).map(x => ({ nom: `${x.nom} (illustration)`, html: watchSVG(m.skin, { diam: m.diametre, vb: x.vb, fx: true, label: `${m.modele} — ${x.nom}` }), vb: x.vb }))];
+    ...VUES.slice(0, photos.length ? 0 : 1).map(x => ({ nom: `${x.nom} (illustration)`, html: watchSVG(m.skin, { diam: m.diametre, vb: x.vb, fx: true, label: `${m.modele} — ${x.nom}` }), vb: x.vb }))];
   const dets = detsInZone(), d0 = dets[0] || [...DET].sort((a, b) => a.dist - b.dist)[0];
   const suivi = ME.suivis[m.id];
   const specs = [
@@ -950,7 +964,6 @@ function pageCollection(slug) {
     </div></div>`;
   openPage(html, c);
   page().classList.add("cp");
-  mount3D($("#cp3d"), m0, page(), () => page().classList.contains("open"));
   // carrousel des modèles + pastilles
   const track = $("#cpTrack"), info = $("#cpInfo"), sws = $$("[data-sw]");
   const show = i => {

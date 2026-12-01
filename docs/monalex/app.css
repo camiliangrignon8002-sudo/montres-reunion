@@ -1097,3 +1097,13 @@ footer a,footer li,footer button{font-size:12px!important;color:#424245!importan
 /* Pages superposées, fiches et cookies */
 .cookies{background:rgba(255,255,255,.92)!important;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-radius:var(--r)!important;box-shadow:0 10px 40px rgba(0,0,0,.12)!important}
 .d-info,.seller-card,.cp-bar-b{border-radius:var(--r)!important}
+
+/* Vraies photos à la place des dessins */
+.vraie-photo{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit;background:#fff}
+.card .pic .vraie-photo,.cp-slide .vraie-photo,.gal-main .vraie-photo{object-fit:contain}
+.tile .ti{inset:0 0 22% 0!important}
+.tile .ti .vraie-photo{object-fit:cover;border-radius:var(--r) var(--r) 0 0}
+.cp-hero-img .vraie-photo{height:auto;max-height:520px;object-fit:contain;border-radius:22px}
+.cp-ti .vraie-photo,.cp-macro .vraie-photo{object-fit:cover;border-radius:14px}
+.cp-3d{display:none!important}
+.sans-photo{display:block;width:100%;height:100%;background:linear-gradient(160deg,#fff,#e8e8ed);border-radius:inherit}
