@@ -983,10 +983,117 @@ html.calm .hero-sheen,html.calm .btn-green::after,html.calm .tile.dark::after{an
 .sub-live{transform:none!important}
 
 /* Fond horloger discret sur tout le site : cadrans, rouages, couronne, lunette, emblème Monalex */
-html{background:#fff url(img/motif.svg?v=4) 0 0/660px 700px repeat}
+html{background:#f5f5f7}
 html,body{background-color:transparent}
 html{background-color:var(--bg)}
-.page{background-image:url(img/motif.svg?v=4);background-size:660px 700px}
+
 @media (max-width:640px){html,.page{background-size:500px 530px}}
 
 .sub-live .w-date{mix-blend-mode:multiply}
+
+/* ======================================================================
+   REFONTE · style apple.com : gris très clair, police système, bleu, cartes blanches arrondies
+   ====================================================================== */
+:root{
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ink:#1d1d1f; --ink-2:#424245; --muted:#6e6e73; --line:#d2d2d7;
+  --bg:#f5f5f7; --bg2:#f5f5f7; --bg3:#e8e8ed;
+  --blue:#0071e3; --blue-d:#0077ed; --link:#0066cc;
+  --poker-1:#0071e3; --poker-2:#0066cc; --poker-3:#1d1d1f; --poker-4:#000;
+  --green:#0066cc; --green-d:#1d1d1f; --gold:#6e6e73;
+  --grad:#0071e3; --sunray:#0071e3;
+  --r:18px; --hh:52px;
+  --ombre:0 4px 24px rgba(0,0,0,.06);
+}
+html{background:#f5f5f7!important}
+html,body{background-color:#f5f5f7}
+.page{background:#f5f5f7!important;background-image:none!important}
+body{font-family:var(--font);font-size:17px;line-height:1.47;letter-spacing:-.022em;color:var(--ink)}
+h1,h2,h3,.p-h1,.d-info h1,.hero-t h1,.sec-h h2,.d-sec h2,.acc-h h1,.seller-card h3,.d-price b,.qual-score,.stat b,.react b,.tile .big,.f-cols h3,.card h3,.cp-info h3,.cp-tile b,.src summary,.copyright,.zb-t b,.zs-i b,.smap-h b,.cookies p b,.kicker,.sub-body h2{font-family:var(--display)!important;font-style:normal!important;letter-spacing:-.015em}
+.eyebrow{font-family:var(--font)!important;letter-spacing:0!important;text-transform:none!important;font-size:17px!important;font-weight:600!important;color:var(--muted)!important}
+a{color:inherit}
+
+/* En-tête fin et translucide */
+.top{background:rgba(251,251,253,.8)!important;-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06);box-shadow:none!important}
+.top .wrap{height:var(--hh)}
+.emblem .em-logo{height:36px!important}
+.top .ico{width:19px;height:19px}
+.top-links{display:none}
+@media (min-width:1000px){
+  .top .wrap{grid-template-columns:auto auto 1fr auto!important;gap:28px}
+  .top-links{display:flex;justify-content:center;gap:34px;font-size:13px;letter-spacing:-.01em}
+  .top-links a{color:rgba(0,0,0,.8);text-decoration:none}
+  .top-links a:hover{color:#000}
+}
+
+/* Boutons façon Apple : pilules bleues */
+.btn{height:44px!important;padding:0 22px!important;font-size:17px!important;font-weight:400!important;font-family:var(--font)!important;letter-spacing:-.01em;border-radius:980px!important}
+.btn-green,.btn-dark{background:var(--blue)!important;color:#fff!important;border:0!important}
+.btn-green:hover,.btn-dark:hover{background:var(--blue-d)!important}
+.btn-light,.btn-line,.btn-glass{background:transparent!important;color:var(--link)!important;border:1px solid var(--link)!important}
+.chip,.sort,.seg{background:#fff!important;border:0!important;box-shadow:0 1px 2px rgba(0,0,0,.06);font-weight:500!important;font-family:var(--font)!important;color:var(--ink)!important}
+.sec-h a,.linkbtn,.cp-link,.hero-lien{color:var(--link)!important;font-weight:400!important}
+
+/* Accueil : texte centré en haut, la montre posée dessous, sur fond clair */
+.hero{display:flex!important;flex-direction:column;align-items:center;height:auto!important;min-height:0!important;max-height:none!important;padding:56px 20px 0!important;background:#f5f5f7!important;color:var(--ink)!important;overflow:hidden}
+.hero::after,.hero-sheen,.hero-img,.hero-down{display:none!important}
+.hero-t{order:-1;position:static!important;inset:auto!important;transform:none!important;padding:0!important;text-align:center!important;max-width:760px;margin:0 auto}
+.hero-t .eyebrow{color:var(--muted)!important;text-shadow:none!important;font-size:21px!important}
+.hero-t h1{font-size:clamp(44px,7vw,80px)!important;font-weight:600!important;line-height:1.05!important;letter-spacing:-.015em!important;margin:6px 0 10px!important;color:#1d1d1f!important;text-shadow:none!important}
+.hero-t h1 br{display:none}
+.hero-sub{font-size:clamp(19px,2.2vw,24px);color:#1d1d1f;margin:0 0 22px;line-height:1.3}
+.hero-t .btns{justify-content:center!important;gap:14px!important}
+.hero-t .btn{min-width:0!important;flex:0 0 auto!important}
+.hero-t .btn-glass:first-child{background:var(--blue)!important;color:#fff!important;border-color:var(--blue)!important}
+.hero-lien{display:inline-block;margin-top:16px;font-size:17px;text-decoration:none}
+.sub-poster{position:relative!important;inset:auto!important;width:min(100%,760px)!important;height:min(78vw,620px)!important;max-width:none!important;margin:24px auto 0!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
+.sub-poster:hover{transform:none!important;box-shadow:none!important}
+.sub-poster>img{display:none!important}
+.sub-poster::after{display:none!important}
+.sub-live{height:100%!important;filter:drop-shadow(0 30px 40px rgba(0,0,0,.22)) drop-shadow(0 6px 10px rgba(0,0,0,.12))!important}
+.sub-cta{position:absolute!important;top:auto!important;bottom:6%!important;right:0!important;background:rgba(255,255,255,.85)!important;color:var(--link)!important;border:0!important;box-shadow:var(--ombre);font-family:var(--font)!important;font-weight:400!important;font-size:15px!important}
+@media (max-width:640px){.hero{padding-top:36px!important}.sub-poster{height:100vw!important}.sub-cta{right:auto!important;left:50%;transform:translateX(-50%);bottom:2%!important}}
+
+/* Barre des zones */
+.zones-bar{background:rgba(251,251,253,.8)!important;-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)!important}
+
+/* Sections et titres */
+.sec{padding-top:72px!important}
+.sec-h h2{font-size:clamp(32px,4.4vw,48px)!important;font-weight:600!important;line-height:1.08!important;color:#1d1d1f}
+.sec-h .eyebrow{font-size:17px!important}
+
+/* Vignettes de collection : cartes blanches */
+.coll{background:#fff!important;border:2px solid transparent!important;border-radius:var(--r)!important;box-shadow:var(--ombre);transition:transform .25s,box-shadow .25s}
+.coll:hover{transform:scale(1.02);box-shadow:0 8px 30px rgba(0,0,0,.1)}
+.coll[aria-pressed=true]{border-color:var(--blue)!important}
+.coll span{font-family:var(--display)!important;font-weight:600!important;font-size:15px!important}
+.coll small{font-family:var(--font)!important}
+
+/* Cartes des montres : façon fiche produit Apple Store */
+.card{background:#fff;border-radius:var(--r);box-shadow:var(--ombre);overflow:hidden;transition:transform .3s cubic-bezier(0,0,.5,1),box-shadow .3s}
+.card:hover{transform:scale(1.015);box-shadow:0 10px 36px rgba(0,0,0,.1)}
+.card .pic{background:#fff!important;border-radius:0!important}
+.card .body{padding:16px 20px 22px!important}
+.card h3{font-size:21px!important;font-weight:600!important;line-height:1.19!important}
+.card .coll-n,.card .src{color:#bf4800!important;font-size:12px!important;font-weight:600}
+.card .price{font-weight:400!important;font-size:17px!important}
+.grid{gap:22px!important}
+
+/* Tuiles « Votre espace » et listes de vendeurs */
+.tile{background:#fff!important;box-shadow:var(--ombre);border-radius:var(--r)!important}
+.tile.dark,.tile.blue{background:#1d1d1f!important;background-image:none!important;color:#f5f5f7!important}
+.tile.dark::before,.tile.dark::after,.tile.blue::before,.tile.blue::after{display:none!important}
+.tile .tl{background:transparent!important;border:0!important;font-family:var(--display);font-weight:600!important}
+.srow{background:#fff;border-radius:var(--r);box-shadow:var(--ombre);margin-bottom:12px;padding:16px 18px!important}
+.avatar.gold,.avatar{background:#e8e8ed!important;color:#1d1d1f!important}
+
+/* Pied de page façon Apple */
+footer{background:#f5f5f7!important;color:var(--muted)!important;font-size:12px!important;border-top:1px solid var(--line);margin-top:80px!important}
+footer h3,.f-cols h3{font-size:12px!important;font-weight:600!important;color:#1d1d1f!important;font-family:var(--font)!important}
+footer a,footer li,footer button{font-size:12px!important;color:#424245!important}
+.copyright{font-size:12px!important;color:var(--muted)!important}
+
+/* Pages superposées, fiches et cookies */
+.cookies{background:rgba(255,255,255,.92)!important;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-radius:var(--r)!important;box-shadow:0 10px 40px rgba(0,0,0,.12)!important}
+.d-info,.seller-card,.cp-bar-b{border-radius:var(--r)!important}
