@@ -1554,6 +1554,7 @@ $("#searchForm").onsubmit = e => { e.preventDefault(); applySearch(); };
 $("#sort").onchange = e => { S.sort = e.target.value; S.vus = 0; renderGrid(); };
 $("#vList").onclick = () => setView("list");
 $("#vMap").onclick = () => setView("map");
+document.addEventListener("click", e => { const c = e.target.closest("[data-nav-carte]"); if (c) { e.preventDefault(); $("#btnMap").click(); } });
 $("#homeLink").onclick = e => { e.preventDefault(); closeOv("menu"); closeOv("search"); if (location.hash) location.hash = ""; window.scrollTo({ top: 0 }); };
 $("#menu").addEventListener("click", e => { if (e.target.closest("a[href^='#']") && !e.target.closest("[data-goto],[data-zone-go]")) closeOv("menu"); });
 $("#search").addEventListener("click", e => { if (e.target.closest("a[href^='#']")) closeOv("search"); });
