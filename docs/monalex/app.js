@@ -1663,13 +1663,15 @@ async function start() {
     };
     addEventListener("scroll", () => { if (!tic) { tic = true; requestAnimationFrame(fondu); } }, { passive: true }); fondu();
     // l'en-tête disparaît quand on descend, réapparaît dès qu'on remonte
-    let dernier = scrollY, ticH = false;
+    // on ne la cache qu'après la montre d'accueil, et seulement après une vraie descente (120 px d'affilée)
+    let dernier = scrollY, cumul = 0, ticH = false;
     addEventListener("scroll", () => { if (ticH) return; ticH = true; requestAnimationFrame(() => {
-      ticH = false; const y = scrollY, d = y - dernier;
-      if (y < 90) document.body.classList.remove("cache-top");
-      else if (d > 6) document.body.classList.add("cache-top");
-      else if (d < -6) document.body.classList.remove("cache-top");
-      if (Math.abs(d) > 6 || y < 90) dernier = y;
+      ticH = false; const y = scrollY, d = y - dernier; dernier = y;
+      cumul = (d > 0) === (cumul > 0) ? cumul + d : d;          // distance parcourue dans le même sens
+      const b = document.body.classList;
+      if (y < innerHeight * .8) b.remove("cache-top");
+      else if (cumul > 120) b.add("cache-top");
+      else if (cumul < -30) b.remove("cache-top");
     }); }, { passive: true }); }
   vitrineAccueil();
   $("#annee").textContent = new Date().getFullYear();
