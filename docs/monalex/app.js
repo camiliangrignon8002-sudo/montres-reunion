@@ -354,7 +354,7 @@ function photoDe(skin, o = {}) {
 }
 window.watchSVG = (skin, o) => (typeof ALL !== "undefined" && ALL.length ? photoDe(skin, o) : "");
 const TETES = new Set(["datejust","day-date","cosmograph-daytona","oyster-perpetual","gmt-master-ii","sky-dweller","submariner","yacht-master","explorer","sea-dweller","air-king","1908","deepsea","milgauss","cellini"]);
-const teteDe = c => TETES.has(slugC(c)) ? `img/tetes/${slugC(c)}.webp?v=7` : "";
+const teteDe = c => TETES.has(slugC(c)) ? `img/tetes/${slugC(c)}.webp?v=8` : "";
 function photoColl(c) {
   const t = teteDe(c);
   if (t) return `<span class="coll-ph tete"><img src="${t}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async"></span>`;
