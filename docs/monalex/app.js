@@ -1694,7 +1694,7 @@ function vitrineAccueil() {
     const v = (VITRINE.collections || {})[c];
     const ref = ALL.find(m => !m.annonce && m.collection === c);
     const img = v ? v.src : (ref && (VITRINE.references || {})[ref.reference] || {}).src;
-    const scene = !img && c === "Submariner" ? "img/vitrine/submariner-scene.webp" : "";
+    const scene = !img && c === "Submariner" ? "img/vitrine/submariner-scene.webp?v=2" : "";
     const offres = ALL.filter(m => m.annonce && m.collection === c && (m.prix_eur || m.prix));
     const min = offres.length ? Math.min(...offres.map(m => m.prix_eur || m.prix)) : 0;
     const [depuis, txt] = HISTOIRE[c], [titre] = COLL_TXT[c] || [c];
