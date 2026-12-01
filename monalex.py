@@ -321,7 +321,7 @@ def photos_catalogue():
         utilisees.update(x["src"] for x in trouvees)
         res[m["id"]] = trouvees
         print(f"  photos {ref} : {len(trouvees)}")
-    PHOTOS.write_text(json.dumps(dict(mise_a_jour=datetime.now(timezone.utc).isoformat(timespec="minutes"), photos=res), ensure_ascii=False, indent=1))
+    PHOTOS.write_text(json.dumps(dict(mise_a_jour=datetime.now(timezone.utc).isoformat(timespec="minutes"), photos=res), ensure_ascii=False, separators=(",", ":")))
 
 
 def main():
@@ -349,7 +349,7 @@ def main():
         print("Aucune annonce relevée : on garde les précédentes.")
         return
     boutiques = {k: {x: v for x, v in b.items() if x not in ("pages", "devise")} for k, b in BOUTIQUES.items()}
-    OUT.write_text(json.dumps(dict(mise_a_jour=maintenant, sources=sources, boutiques=boutiques, annonces=annonces), ensure_ascii=False, indent=1))
+    OUT.write_text(json.dumps(dict(mise_a_jour=maintenant, sources=sources, boutiques=boutiques, annonces=annonces), ensure_ascii=False, separators=(",", ":")))
     VUS.parent.mkdir(exist_ok=True)
     VUS.write_text(json.dumps(vus, ensure_ascii=False))
     print(f"{len(annonces)} annonces Rolex au total.")
