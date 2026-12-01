@@ -1620,6 +1620,7 @@ function route() {
   else if (k === "vendeurs") { location.replace("#officiels"); }
   else if (k === "d") pageDetaillant(a);
   else if (k === "c") pageCollection(a);
+  else if (k === "g") pageGalerie(a);
   else if (k === "officiels") pageOfficiels();
   else if (k === "infos") pageInfos();
   else if (k === "notifications") pageNotifications();
@@ -1690,6 +1691,8 @@ const HISTOIRE = {
   "Yacht-Master": ["Depuis 1992", "Héritière des liens de Rolex avec la voile, la Yacht-Master associe l'allure d'une montre habillée et la solidité d'une montre de sport, avec sa lunette tournante aux chiffres en relief."],
   "Sky-Dweller": ["Depuis 2012", "Pensée pour les grands voyageurs, la Sky-Dweller affiche un second fuseau horaire et un calendrier annuel qui ne demande qu'une correction par an, réglés simplement par la lunette tournante."],
   "1908": ["Depuis 2023", "Elle porte l'année où Hans Wilsdorf a déposé le nom Rolex. Boîtier fin, cadran épuré et petite seconde : la 1908 est l'expression la plus pure de l'horlogerie habillée chez Rolex."],
+  "Milgauss": ["Depuis 1956", "Conçue pour les scientifiques et les ingénieurs exposés aux champs magnétiques, la Milgauss résiste à 1 000 gauss grâce à un blindage intérieur. Sa trotteuse en éclair et son verre vert en ont fait une icône ; elle a quitté le catalogue en 2023."],
+  "Cellini": ["Depuis 1968", "Ligne habillée de Rolex, la Cellini rendait hommage à l'orfèvre de la Renaissance Benvenuto Cellini : boîtiers en or, lunettes cannelées, bracelets en cuir. Elle a quitté le catalogue en 2023 et se trouve aujourd'hui sur le marché de l'occasion."],
   "Air-King": ["Depuis 1945", "Hommage aux pilotes de la Royal Air Force qui portaient des Rolex pendant la guerre, l'Air-King arbore un cadran inspiré des instruments de bord, avec une grande minuterie pour lire les temps de vol."],
 };
 const GALERIE = [
@@ -1701,21 +1704,70 @@ const GALERIE = [
   ["Air-King", "1945", "L'esprit aéronautique"], ["1908", "2023", "L'élégance contemporaine"],
   ["Deepsea", "2008", "La performance absolue"], ["Milgauss", "1956", "L'innovation antimagnétique", 1], ["Cellini", "1968", "L'art de l'horlogerie classique", 1],
 ];
+const PORTEES = {};   // photos portées au poignet : { "datejust": ["img/portees/datejust-1.webp", …] }
+function pageGalerie(slug) {
+  const g = GALERIE.find(([c]) => slugC(c) === slug); if (!g) { location.hash = ""; return; }
+  const [c, an, acc, arretee] = g, [, hist] = HISTOIRE[c] || ["", ""];
+  const offres = ALL.filter(m => m.annonce && m.collection === c && m.v);
+  const par = {};
+  for (const m of offres) (par[m.vendeur] = par[m.vendeur] || { v: m.v, id: m.vendeur, l: [] }).l.push(m);
+  const bout = Object.values(par).sort((a, b) => b.l.length - a.l.length);
+  const prixMin = l => { const p = l.filter(m => m.prix_eur).map(m => m.prix_eur); return p.length ? Math.min(...p) : 0; };
+  const min = prixMin(offres), photos = PORTEES[slug] || [];
+  const fl = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15M13 6l6 6-6 6"/></svg>`;
+  openPage(`<div class="gp">
+    <section class="gp-hero">
+      <div class="gp-img"><img src="${teteDe(c)}" alt="Rolex ${esc(c)}"></div>
+      <div class="gp-t">
+        <div class="ga-an">Depuis ${an}</div>
+        <h1>${esc(c)}${arretee ? ` <small>(arrêtée)</small>` : ""}</h1>
+        <p class="gp-acc">${esc(acc)}</p>
+        <p class="gp-hist">${esc(hist)}</p>
+        <p class="gp-prix">${offres.length ? `${min ? `À partir de <b>${eur(min)}</b> · ` : ""}${offres.length} montre${offres.length > 1 ? "s" : ""} chez ${bout.length} boutique${bout.length > 1 ? "s" : ""}` : "Aucune annonce en ce moment"}</p>
+      </div>
+    </section>
+    ${bout.length ? `<section class="gp-sec">
+      <div class="gp-h"><div class="ga-an">Disponibilité</div><h2>Où la trouver</h2></div>
+      <div class="gp-carte" id="gpMap" aria-label="Carte des boutiques"></div>
+      <div class="gp-bouts">${bout.map(b => { const v = b.v, p = prixMin(b.l);
+        return `<article class="gp-b">
+          <h3>${esc(v.nom)}</h3>
+          <p class="gp-adr">${PIN}<span>${esc([v.adresse, [v.cp, v.ville].filter(Boolean).join(" "), v.pays].filter(Boolean).join(", "))}</span></p>
+          <p class="gp-n">${b.l.length} ${esc(c)} en vente${p ? ` · dès <b>${eur(p)}</b>` : ""}</p>
+          <div class="gp-act">
+            ${v.site ? `<a class="gp-btn" href="${esc(v.site)}" target="_blank" rel="noopener">Site de la boutique ${fl}</a>` : ""}
+            ${v.lat ? `<a class="gp-lien" href="https://www.google.com/maps/dir/?api=1&destination=${v.lat},${v.lng}" target="_blank" rel="noopener">Itinéraire</a>` : ""}
+            <a class="gp-lien" href="#v/${encodeURIComponent(b.id)}">Voir ses annonces</a>
+          </div></article>`; }).join("")}</div>
+    </section>` : ""}
+    ${photos.length ? `<section class="gp-sec">
+      <div class="gp-h"><div class="ga-an">Au poignet</div><h2>Ils la portent</h2></div>
+      <div class="gp-photos">${photos.map(src => `<img src="${esc(src)}" alt="Rolex ${esc(c)} portée au poignet" loading="lazy" decoding="async">`).join("")}</div>
+    </section>` : ""}
+  </div>`, c);
+  if (bout.length && window.L) {
+    const pts = bout.filter(b => b.v.lat);
+    pMap = baseMap("gpMap", { zoomControl: true });
+    const ll = pts.map(b => { L.marker([b.v.lat, b.v.lng], { icon: L.divIcon({ className: "", html: '<div class="pin one"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }) })
+      .addTo(pMap).bindPopup(`<b>${esc(b.v.nom)}</b><br>${esc(b.v.ville || "")} · ${b.l.length} ${esc(c)}`); return [b.v.lat, b.v.lng]; });
+    if (ll.length > 1) pMap.fitBounds(ll, { padding: [40, 40], maxZoom: 12 }); else if (ll.length) pMap.setView(ll[0], 12);
+  }
+}
 function galerieAccueil() {
   const box = $("#galerie"); if (!box) return;
   const fl = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15M13 6l6 6-6 6"/></svg>`;
   box.innerHTML = `<div class="vt-tete"><div class="lux-eyebrow">Collection 2026</div><h2>Toutes les collections.</h2><p class="ga-sous">Quinze familles, un siècle d'horlogerie. Choisissez la vôtre.</p></div><div class="ga-grille">` +
     GALERIE.map(([c, an, acc, arretee], i) => {
       const n = ALL.filter(m => m.annonce && m.collection === c).length;
-      return `<article class="ga" style="--i:${i % 3}">
+      return `<a class="ga" href="#g/${slugC(c)}" style="--i:${i % 3}" aria-label="${esc(c)} : où la trouver, histoire">
         <div class="ga-img"><img src="${teteDe(c)}" alt="Rolex ${esc(c)}" loading="lazy" decoding="async"></div>
         <div class="ga-t">
           <div class="ga-an">Depuis ${an}</div>
           <h3>${esc(c)}${arretee ? ` <small>(arrêtée)</small>` : ""}</h3>
           <p>${esc(acc)}</p>
-          <button class="ga-btn" data-coll-go="${esc(c)}">Voir les montres ${fl}</button>
           ${n ? `<span class="ga-n">${n} montre${n > 1 ? "s" : ""} en boutique</span>` : ""}
-        </div></article>`;
+          <span class="ga-plus">Où la trouver ${fl}</span>
+        </div></a>`;
     }).join("") + `</div>`;
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("vu"); io.unobserve(e.target); } }), { threshold: .2 });
   box.querySelectorAll(".ga").forEach(el => io.observe(el));
