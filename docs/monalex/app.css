@@ -1407,3 +1407,38 @@ footer .f-cols{background:transparent!important}
 .card .pic,.vraie-photo,.vraie-photo.studio{background:transparent!important}
 .vraie-photo.studio{mix-blend-mode:multiply}
 .vraie-photo.tete-cat{object-fit:contain!important;-webkit-mask:radial-gradient(closest-side,#000 55%,transparent 97%);mask:radial-gradient(closest-side,#000 55%,transparent 97%)}
+
+/* Carte de galerie entièrement cliquable */
+a.ga{text-decoration:none;color:inherit;cursor:pointer}
+.ga-plus{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13px;font-weight:500;color:#0c4e33}
+.ga-plus svg{width:14px;height:14px;transition:transform .3s}
+a.ga:hover .ga-plus svg{transform:translateX(4px)}
+a.ga:focus-visible{outline:2px solid #0c4e33;outline-offset:4px}
+
+/* Page d'une montre : histoire, disponibilité, carte, boutiques */
+.gp{max-width:1180px;margin:0 auto;padding:10px 24px 80px;color:#1d1d1f}
+.gp-hero{display:grid;grid-template-columns:1fr 1.05fr;gap:5vw;align-items:center;min-height:70svh}
+.gp-img{display:grid;place-items:center}
+.gp-img img{width:100%;max-width:520px;height:auto;-webkit-mask:radial-gradient(closest-side,#000 60%,transparent 98%);mask:radial-gradient(closest-side,#000 60%,transparent 98%)}
+.gp-t h1{margin:0;font-size:clamp(40px,5vw,68px);font-weight:500;letter-spacing:-.02em;line-height:1.05;color:#0c3b27}
+.gp-t h1 small{font-size:.4em;color:#6e6e73;font-weight:400}
+.gp-acc{margin:10px 0 0;font-size:20px;color:#1d1d1f}
+.gp-hist{margin:18px 0 0;font-size:17px;line-height:1.6;color:#55555a;max-width:560px}
+.gp-prix{margin:22px 0 0;padding-top:18px;border-top:1px solid rgba(0,0,0,.1);font-size:16px;color:#3a3a3c}
+.gp-sec{margin-top:70px}
+.gp-h{margin-bottom:24px}.gp-h h2{margin:0;font-size:clamp(28px,3vw,40px);font-weight:500;letter-spacing:-.01em}
+.gp-carte{height:420px;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px -26px rgba(40,30,20,.4)}
+.gp-bouts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:22px}
+.gp-b{padding:22px 24px;border-radius:22px;background:radial-gradient(90% 80% at 25% 30%,#fbfaf8 0%,#f1efeb 60%,#e8e5e0 100%);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 30px -22px rgba(40,30,20,.35)}
+.gp-b h3{margin:0;font-size:19px;font-weight:600}
+.gp-adr{display:flex;gap:8px;margin:10px 0 0;font-size:14px;color:#55555a;line-height:1.4}.gp-adr svg{flex:none;width:16px;height:16px;margin-top:1px;color:#0c4e33}
+.gp-n{margin:10px 0 0;font-size:14px;color:#8a6d32}
+.gp-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:16px}
+.gp-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:999px;color:#fff!important;text-decoration:none;font-size:13px;font-weight:500;
+  background:radial-gradient(120% 140% at 30% 0%,#2a6646 0%,#0c4e33 48%,#052d1d 100%);box-shadow:0 8px 18px -8px rgba(5,45,29,.6)}
+.gp-btn svg{width:14px;height:14px}
+.gp-lien{font-size:13px;color:#0c4e33;text-decoration:none;font-weight:500}.gp-lien:hover{text-decoration:underline}
+.gp-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.gp-photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+@media (max-width:800px){.gp-hero{grid-template-columns:1fr;gap:10px;min-height:0}.gp-img img{max-width:340px}.gp-carte{height:320px}.gp{padding:0 16px 60px}}
+.gp-carte{position:relative;z-index:0;isolation:isolate}
