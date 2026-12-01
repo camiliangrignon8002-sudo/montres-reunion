@@ -22,7 +22,7 @@
 <meta property="og:image" content="img/partage.jpg">
 <script>(function(){var n=navigator,c=n.connection||{},m=window.matchMedia;if((n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4)||c.saveData||/2g/.test(c.effectiveType||"")||(m&&m("(prefers-reduced-motion: reduce)").matches))document.documentElement.classList.add("leger")})()</script>
 <link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="app.css?v=64">
+<link rel="stylesheet" href="app.css?v=65">
 </head>
 <body>
 <div class="demo" id="demo" hidden><div class="wrap"><span><b>Version de démonstration</b> : annonces, vendeurs, coordonnées et statistiques fictifs.</span><button class="btn btn-green" id="demoOk">OK</button></div></div>
@@ -38,7 +38,7 @@
             <a href="#suivis">Mes suivis</a>
     </nav>
     </div>
-    <a class="emblem" href="#" aria-label="Monalex, accueil" id="homeLink"><img class="em-couronne" src="img/couronne.webp?v=1" alt="" width="240" height="231" decoding="async"><span class="em-shine em-s-logo"><img class="em-logo" src="img/logo-monalex.webp?v=3" alt="Monalex Watches" width="912" height="413"></span></a>
+    <a class="emblem" href="#" aria-label="Monalex, accueil" id="homeLink"><img class="em-couronne" src="img/couronne.webp?v=1" alt="Monalex" width="240" height="231" decoding="async"></a>
     <div class="top-r">
       <button class="tb" id="btnSearch" aria-label="Rechercher"><svg class="ico" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11.5" cy="11.5" r="7"/><path d="m21.5 21.5-5-5" stroke-linecap="round"/></svg></button>
       <button class="tb" id="btnMap" aria-label="Carte des montres"><svg class="ico" viewBox="0 0 26 26"><path fill="currentColor" d="M13 2.5a8 8 0 0 0-8 8c0 5.6 8 13 8 13s8-7.4 8-13a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg></button>
@@ -206,7 +206,7 @@
       <li><button data-open-filters>Filtrer les montres</button></li>
       <li><button data-zone-go="monaco">Montres à Monaco</button></li>
     </ul>
-    <div class="ov-foot"><img src="img/logo.webp?v=3" alt="Monalex" width="260"></div>
+    <div class="ov-foot"><img src="img/couronne.webp?v=1" alt="Monalex" width="120"></div>
   </div>
 </div>
 
@@ -271,6 +271,6 @@
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
 <script defer src="vendor/leaflet.js"></script>
 <script defer src="watch.js?v=20"></script>
-<script defer src="app.js?v=54"></script>
+<script defer src="app.js?v=55"></script>
 </body>
 </html>

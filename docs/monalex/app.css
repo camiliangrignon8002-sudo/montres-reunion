@@ -1462,3 +1462,8 @@ html.leger .em-shine::after{display:none!important}
 .em-couronne{display:block;height:22px;width:auto;filter:drop-shadow(0 1px 1px rgba(90,58,5,.25))}
 .emblem .em-logo{height:36px!important}
 @media (max-width:640px){.em-couronne{height:17px}.emblem .em-logo{height:30px!important}}
+
+/* Logo : la couronne seule, sans le nom */
+.em-couronne{height:44px!important}
+@media (max-width:640px){.em-couronne{height:36px!important}}
+.ov-foot img,.cp-foot img{height:auto;max-width:120px}

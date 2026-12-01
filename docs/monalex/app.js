@@ -966,7 +966,7 @@ function pageCollection(slug) {
   </section>
 
   <footer class="cp-foot">
-    <img src="img/logo.webp?v=3" alt="Monalex" width="220">
+    <img src="img/couronne.webp?v=1" alt="Monalex" width="110">
     <nav class="crumbs"><a href="#">Accueil</a> / <a href="#" data-goto="list">Montres</a> / <span>${esc(c)}</span></nav>
     <button class="btn btn-light" data-share><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="2"/></svg>Partager</button>
   </footer>
