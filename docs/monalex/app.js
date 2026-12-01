@@ -1644,16 +1644,19 @@ async function start() {
       hM.setAttribute("transform", `rotate(${(m * 6).toFixed(2)})`);
       hS.setAttribute("transform", `rotate(${(Math.floor(s * 8) / 8 * 6).toFixed(2)})`);
       if (jD.textContent !== String(t.getDate())) jD.textContent = t.getDate();
-      requestAnimationFrame(tourne);
+      // 8 pas par seconde suffisent ; rien quand la montre est hors écran ou l'onglet caché
+      const visible = !document.hidden && scrollY < innerHeight * 1.2;
+      setTimeout(tourne, visible ? 125 - (t.getMilliseconds() % 125) : 1000);
     };
     tourne();
     const scene = $("#luxScene"), txt = $("#luxT"), lux = $("#lux"); let tic = false;
     const fondu = () => {
       tic = false;
       const p = Math.min(1, Math.max(0, scrollY / (innerHeight * .45))), e = p * p * (3 - 2 * p);
+      if (p >= 1 && fondu.fini) return;     // déjà effacée : on ne touche plus au DOM
+      fondu.fini = p >= 1;
       scene.style.opacity = (1 - e).toFixed(3);
       scene.style.transform = `translate3d(${(e * 3).toFixed(2)}vw,${(-e * 22).toFixed(2)}vh,0) scale(${(1 - e * .04).toFixed(3)})`;   // la montre glisse en s'effaçant
-      scene.style.filter = e > .01 ? `blur(${(e * 2).toFixed(2)}px)` : "";
       document.body.classList.toggle("lux-haut", scrollY < 40 && !document.documentElement.classList.contains("page-open"));
       const pt = Math.min(1, p * 1.5);
       txt.style.opacity = (1 - pt).toFixed(3); txt.style.transform = `translate3d(${(-pt * 2).toFixed(2)}vw,${(-pt * 14).toFixed(2)}vh,0)`;
