@@ -13,15 +13,16 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Monalex">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <meta property="og:title" content="Monalex">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:description" content="Trouver une montre et un détaillant officiel, de Monaco au monde entier.">
 <meta property="og:image" content="img/partage.jpg">
+<script>(function(){var n=navigator,c=n.connection||{},m=window.matchMedia;if((n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4)||c.saveData||/2g/.test(c.effectiveType||"")||(m&&m("(prefers-reduced-motion: reduce)").matches))document.documentElement.classList.add("leger")})()</script>
 <link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="app.css?v=62">
+<link rel="stylesheet" href="app.css?v=64">
 </head>
 <body>
 <div class="demo" id="demo" hidden><div class="wrap"><span><b>Version de démonstration</b> : annonces, vendeurs, coordonnées et statistiques fictifs.</span><button class="btn btn-green" id="demoOk">OK</button></div></div>
@@ -37,7 +38,7 @@
             <a href="#suivis">Mes suivis</a>
     </nav>
     </div>
-    <a class="emblem" href="#" aria-label="Monalex, accueil" id="homeLink"><span class="em-shine em-s-logo"><img class="em-logo" src="img/logo-monalex.webp?v=3" alt="Monalex Watches" width="912" height="413"></span></a>
+    <a class="emblem" href="#" aria-label="Monalex, accueil" id="homeLink"><img class="em-couronne" src="img/couronne.webp?v=1" alt="" width="240" height="231" decoding="async"><span class="em-shine em-s-logo"><img class="em-logo" src="img/logo-monalex.webp?v=3" alt="Monalex Watches" width="912" height="413"></span></a>
     <div class="top-r">
       <button class="tb" id="btnSearch" aria-label="Rechercher"><svg class="ico" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11.5" cy="11.5" r="7"/><path d="m21.5 21.5-5-5" stroke-linecap="round"/></svg></button>
       <button class="tb" id="btnMap" aria-label="Carte des montres"><svg class="ico" viewBox="0 0 26 26"><path fill="currentColor" d="M13 2.5a8 8 0 0 0-8 8c0 5.6 8 13 8 13s8-7.4 8-13a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg></button>
@@ -268,8 +269,8 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
-<script src="vendor/leaflet.js"></script>
-<script src="watch.js?v=20"></script>
-<script src="app.js?v=53"></script>
+<script defer src="vendor/leaflet.js"></script>
+<script defer src="watch.js?v=20"></script>
+<script defer src="app.js?v=54"></script>
 </body>
 </html>

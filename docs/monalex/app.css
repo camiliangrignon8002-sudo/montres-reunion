@@ -1442,3 +1442,23 @@ a.ga:focus-visible{outline:2px solid #0c4e33;outline-offset:4px}
 .gp-photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
 @media (max-width:800px){.gp-hero{grid-template-columns:1fr;gap:10px;min-height:0}.gp-img img{max-width:340px}.gp-carte{height:320px}.gp{padding:0 16px 60px}}
 .gp-carte{position:relative;z-index:0;isolation:isolate}
+
+/* Fluidité : ne dessiner que ce qui est à l'écran */
+.ga,.sec,footer,.gp-sec{content-visibility:auto;contain-intrinsic-size:auto 420px}
+.card{content-visibility:auto;contain-intrinsic-size:auto 380px}
+#luxScene{filter:none!important}
+
+/* Petites configurations (peu de mémoire, peu de cœurs, économie de données, animations réduites) */
+html.leger *,html.leger *::before,html.leger *::after{animation:none!important;transition-duration:.01s!important}
+html.leger *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html.leger .ga-img img,html.leger .vt-img img,html.leger .vraie-photo,html.leger .gp-img img{filter:none!important}
+html.leger .ga,html.leger .gp-b,html.leger .tile,html.leger .card{box-shadow:0 1px 3px rgba(0,0,0,.08)!important}
+html.leger .ga{opacity:1!important;transform:none!important}
+html.leger .ga:hover .ga-img img{transform:none!important}
+html.leger .em-shine::after{display:none!important}
+
+/* Logo : couronne Monalex au-dessus du nom */
+#homeLink.emblem{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+.em-couronne{display:block;height:22px;width:auto;filter:drop-shadow(0 1px 1px rgba(90,58,5,.25))}
+.emblem .em-logo{height:36px!important}
+@media (max-width:640px){.em-couronne{height:17px}.emblem .em-logo{height:30px!important}}
