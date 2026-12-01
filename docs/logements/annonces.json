@@ -29,6 +29,43 @@
   "vu": "2026-11-24T10:07+04:00"
  },
  {
+  "id": "ofim-S-ile-de-la-Reunion-a-louer-studio-Residence-Cap-Master-html",
+  "source": "OFIM",
+  "url": "https://www.ofim.fr/73978/Location-Appartement-SAINT-DENIS-ile-de-la-Reunion-a-louer-studio-Residence-Cap-Master.html",
+  "titre": "À louer studio Résidence Cap Master",
+  "prix": 308.0,
+  "commune": "Saint-Denis",
+  "quartier": "",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 23.62,
+  "meuble": null,
+  "photos": [
+   "https://www.ofim.fr/media/m/329384/sejour-avec-vue-mer-saint-denis.jpg",
+   "https://www.ofim.fr/media/l-resize/329385/location-appartement-saint-denis.jpg",
+   "https://www.ofim.fr/media/l-resize/329386/balcon-avec-vue-mer-saint-denis.jpg",
+   "https://www.ofim.fr/media/sm/326547/Location-Appartement-SAINTE-CLOTILDE-A-louer-appartement-de-type-F1-sur-la-residence-Les-Orangelles-appt-n-29-a-Sainte-Clotilde.jpg",
+   "https://www.ofim.fr/media/sm/327470/immeuble-saint-paul.jpg"
+  ],
+  "description": "À louer studio 23,62m2 à la Résidence Cap Master, Saint Denis. Calme, avec ascenseur. Loyer 408€/mois charges comprises. Contactez Elodie Zitte au 0692477703.",
+  "caracteristiques": [
+   "Ascenseur"
+  ],
+  "date": "",
+  "annonceur": "OFIM",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0692 47 77 03",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-02T01:18+04:00"
+ },
+ {
   "id": "zimo-01a1a469-d8e7-79ce-8298-f26f3ed4839c",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-a-louer-parking/01a1a469-d8e7-79ce-8298-f26f3ed4839c",
@@ -89,35 +126,6 @@
   "vu": "2026-11-03T19:05+04:00"
  },
  {
-  "id": "zimo-01a1a0d1-e2b9-7998-8661-c5f72faa2e4f",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio/01a1a0d1-e2b9-7998-8661-c5f72faa2e4f",
-  "titre": "Appartement Location Saint-Denis 1p 30m² 350€",
-  "prix": 350.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 30.0,
-  "meuble": null,
-  "photos": [],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 30 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-03T14:09+04:00"
- },
- {
   "id": "zimo-01a1a50f-f560-7b04-8a7c-c5de536166ae",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/loue-studio-au-rez-de-chaussee/01a1a50f-f560-7b04-8a7c-c5de536166ae",
@@ -145,6 +153,37 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-04T10:18+04:00"
+ },
+ {
+  "id": "zimo-01a231a4-85f5-71f1-bc4e-c53240a0c767",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appt-type-t1-sainte-clotilde/01a231a4-85f5-71f1-bc4e-c53240a0c767",
+  "titre": "Appt type T1, Sainte Clotilde",
+  "prix": 353.0,
+  "commune": "Saint-Denis",
+  "quartier": "Sainte-Clotilde",
+  "pieces": 1,
+  "type": "T1",
+  "surface": 20.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/E7lsbd2FpjepJ_C3Ud36KITQXU4hnRpp_Y-O994RiYc/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_f515cfe0-acda-4470-b57b-c91727188e5a.jpg"
+  ],
+  "description": "Location T1 Saint-Denis (974) 1 pièces 20 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-02T01:18+04:00"
  },
  {
   "id": "ep-22801299",
@@ -439,6 +478,37 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-04T02:00+04:00"
+ },
+ {
+  "id": "zimo-01a230ba-567b-7d0f-b81e-d5d51e72c1d5",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/a-louer-studio-residence-cap-master/01a230ba-567b-7d0f-b81e-d5d51e72c1d5",
+  "titre": "À louer studio Résidence Cap Master",
+  "prix": 408.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 24.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/afTvT8CltXkkbHZtPSXtrzSevz2K-bHTLARAJhJ6-4M/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_fa67b6d5-a5e0-475d-bee0-85515d2b9656.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 24 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-02T01:18+04:00"
  },
  {
   "id": "zimo-01a1a3c0-e6f2-78ca-a137-74dcc042083f",
@@ -1205,6 +1275,42 @@
   "vu": "2026-11-04T05:23+04:00"
  },
  {
+  "id": "bienici-citya-immobilier-52424705300084-GES24010027-542",
+  "source": "Bien'ici",
+  "url": "https://www.bienici.com/annonce/location/sainte-marie/appartement/1pieces/citya-immobilier-52424705300084-GES24010027-542",
+  "titre": "T1 25 m²",
+  "prix": 472.7,
+  "commune": "Sainte-Marie",
+  "quartier": "Gaspards",
+  "pieces": 1,
+  "type": "T1",
+  "surface": 25,
+  "meuble": false,
+  "photos": [
+   "https://file.bienici.com/photo/citya-immobilier-52424705300084-GES24010027-542_box.ics.fr_cit_CITYA_IDR_tic_location_photo_filigrane-filigrane-aurore_facade-927887587084399517-15819158443795982456.jpg"
+  ],
+  "description": "EXCLUSIVITÉ - APPARTEMENT T1 AVEC TERRASSE - Venez découvrir cet appartement T1 de 25 m², situé à Sainte-Marie (97438). Il offre une pièce principale, une cuisine et une salle d'eau. \nPour profiter des beaux jours, cet appartement possède également une terrasse.\nIl est en bon état général. L'appartement est mis en location avec une place de parking.\nL'appartement se trouve dans le quartier de Gaspards. Plusieurs écoles (maternelles, élémentaire et collège) se trouvent à moins de 10 minutes du bien.\nVotre agence Citya Belvédère vous invite à découvrir toutes ses originalités en prenant RDV avec l'un de nos conseillers immobiliers.\n\nAdnane AKBARALY au <span class=\"importDescriptionDecorator\" data-type=\"phone\">0692 50 81 69</span> ou par mail <span class=\"importDescriptionDecorator\" data-type=\"email\">aakbaraly@citya.com</span>\n\nCitya Immobilier Belvédère - Agence Sainte-Suzanne : ZAC Bel Air II - 5 Rue Pierre Bérégovoy - 97441 Sainte-Suzanne.  Le bien est soumis au statut de la copropriété. \n\n Loyer de 472,70 euros par mois charges comprises dont 23,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). \n Soit avec Assurance Habitation et Assistance* ( 19.23 euros ) : 491,93 euros. \n Les honoraires charge locataire sont de 328,00 euros ( soit 13,12 euros/m² ) dont 75,75 euros pour état des lieux ( soit 3,03 euros/m² ). \n Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : \n <span class=\"importDescriptionDecorator\" data-url=\"https://www.citya.com/agences-immobilieres/sainte-suzanne-97441/547#bareme-location\" data-type=\"agencyFeeUrl\">https://www.citya.com/agences-immobilieres/sainte-suzanne-97441/547#bareme-location</span> \nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr.  *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.",
+  "caracteristiques": [
+   "Parking (1)",
+   "2e étage",
+   "Varangue / balcon",
+   "Parking"
+  ],
+  "date": "2026-12-01T16:11:19.085Z",
+  "annonceur": "Citya Belvédère Immobilier",
+  "lat": -20.898924584635292,
+  "lon": 55.55572237275396,
+  "charges": 23,
+  "pro": true,
+  "tel": "0692 50 81 69",
+  "email": "aakbaraly@citya.com",
+  "adresse": "5 rue Pierre Bérégovoy ZAC Bel Air 2, 97441 Sainte-Suzanne",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-16T21:29+04:00"
+ },
+ {
   "id": "zimo-01a0ee0f-d9c9-747e-9e8b-982bb7757c62",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/location-appartement-1-piece-25-25-m2-a-saint-denis/01a0ee0f-d9c9-747e-9e8b-982bb7757c62",
@@ -1272,15 +1378,65 @@
   "caf": false,
   "aussi": [
    {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/1pieces/citya-immobilier-12-GES55790102-35"
-   },
-   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-1-piece-25-m2/01a1a794-3ace-7238-a04f-92636de2a593"
    }
   ],
   "vu": "2026-11-04T21:11+04:00"
+ },
+ {
+  "id": "superimmo-onces-location-appartement-20m-sainte-clotilde-97490-x12ldq1",
+  "source": "Superimmo",
+  "url": "https://www.superimmo.com/annonces/location-appartement-20m-sainte-clotilde-97490-x12ldq1",
+  "titre": "Location appartement 1 pièce 20 m² Sainte-Clotilde (97490)",
+  "prix": 478.21,
+  "commune": "Saint-Denis",
+  "quartier": "",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 20.0,
+  "meuble": null,
+  "photos": [
+   "https://photo.superimmo.com/924brg1y41zy3isqn58f5rvsl7b3",
+   "https://photo.superimmo.com/ouwxbh0uzhy3sru7ev7gvbf5xhv5",
+   "https://photo.superimmo.com/yxnag349xm0cpjirbog4o50jvo8q",
+   "https://photo.superimmo.com/ad09pvs7af5weiknqifu888ibx6m",
+   "https://photo.superimmo.com/khq5gfnu9oo88yjodjv2jlaw70dv",
+   "https://photo.superimmo.com/tpuqlvsfzu20srt6gyk6juu9wxmm",
+   "https://photo.superimmo.com/3ol3l65e55uhib1pq2gmo4lwzegj",
+   "https://photo.superimmo.com/q4wk0j7rgogxcqqkpepdr2g5p7n5",
+   "https://photo.superimmo.com/xrnw96lqnduk76i1tr32a70ab0v1",
+   "https://photo.superimmo.com/yplv6jzba5yewqgis8fyocat4cqi",
+   "https://photo.superimmo.com/d9uo1z24cq1kddwgzqhc195oclml",
+   "https://photo.superimmo.com/89cvnxl104enzgas8fol90of91sr",
+   "https://photo.superimmo.com/h9nrvdksh3ywkaaumhskxh19avwj",
+   "https://photo.superimmo.com/ran2j9uuw302kszxtgjvul9xl48w",
+   "https://photo.superimmo.com/cz10vtel6cy8vmkyspcn0f3s0a4w"
+  ],
+  "description": "Annonce appartement location 20 m² 1 pièce à Sainte-Clotilde Appartement - Studio - 20 m² En",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Superimmo",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0692 82 22 82",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [
+   {
+    "source": "Bien'ici",
+    "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/apimo-84528546"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-studio-20-m2/01a231a8-b35e-7484-8864-163120482f76"
+   }
+  ],
+  "vu": "2026-12-02T01:18+04:00"
  },
  {
   "id": "zimo-01a20c36-dedf-70b1-ab19-a790f5cdcf08",
@@ -1471,10 +1627,10 @@
   "vu": "2026-10-21T12:04+04:00"
  },
  {
-  "id": "zimo-01a1a269-b1f8-71ee-9103-07207b43cee8",
+  "id": "zimo-01a23272-3734-7c6f-bb7f-6ab3e9ed360d",
   "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-1-piece-30-m2/01a1a269-b1f8-71ee-9103-07207b43cee8",
-  "titre": "Appartement 1 pièce 30 m²",
+  "url": "https://www.zimo.fr/annonce/location-grand-studio-avec-loggia/01a23272-3734-7c6f-bb7f-6ab3e9ed360d",
+  "titre": "Location grand studio avec loggia",
   "prix": 490.0,
   "commune": "Saint-Denis",
   "quartier": "Saint-Denis",
@@ -1482,15 +1638,19 @@
   "type": "Studio",
   "surface": 30.0,
   "meuble": null,
-  "photos": [],
+  "photos": [
+   "https://img.e-xiste.com/egpT2vN25fPMMvticSvC19rzZps4TGj110xZ-Y9WZi8/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_afce92d0-60c5-4199-8ae1-08f4e69d7396.jpg"
+  ],
   "description": "Location Studio Saint-Denis (974) 1 pièces 30 m²",
-  "caracteristiques": [],
+  "caracteristiques": [
+   "Varangue / balcon"
+  ],
   "date": "",
-  "annonceur": "Pro · via Figaro Immobilier",
+  "annonceur": "Particulier · via leboncoin",
   "lat": null,
   "lon": null,
   "charges": null,
-  "pro": true,
+  "pro": false,
   "tel": "",
   "email": "",
   "adresse": "",
@@ -1709,33 +1869,46 @@
   "vu": "2026-11-04T02:59+04:00"
  },
  {
-  "id": "zimo-01a1a4c6-1b98-7eb1-990d-381e7ceef14e",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/loue-studio-au-moufia/01a1a4c6-1b98-7eb1-990d-381e7ceef14e",
-  "titre": "Loue studio au moufia",
+  "id": "figaro-98661035",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-98661035.html",
+  "titre": "Location  appartement 1 pièce 20 m² à Moufia (97490), 500 €",
   "prix": 500.0,
   "commune": "Saint-Denis",
-  "quartier": "Le Moufia",
+  "quartier": "Moufia",
   "pieces": 1,
   "type": "Studio",
   "surface": 20.0,
   "meuble": null,
-  "photos": [],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 20 m²",
-  "caracteristiques": [],
+  "photos": [
+   "https://lh3.googleusercontent.com/4AmR21oczw3d0xwlGeqTEe3VHkaEfugPmyOtPv01WvX2-UFQUQEW6BuTRJgF2j-X-KNoI38Fn2lfPo2SbofEZd9WLgAqD1pSSGmqGA=rw-w700-h660-l80"
+  ],
+  "description": "A louer studio comprenant :\n1 kitchenette\n1 pièce principale climatisée\n1 SDE + WC\nPlacards aménagés",
+  "caracteristiques": [
+   "Climatisation"
+  ],
   "date": "",
-  "annonceur": "Particulier · via leboncoin",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
-  "pro": false,
+  "pro": true,
   "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
-  "vu": "2026-11-03T22:03+04:00"
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/loue-studio-au-moufia/01a1a4c6-1b98-7eb1-990d-381e7ceef14e"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio/01a1a28d-46dc-72a3-8b45-667450f619e3"
+   }
+  ],
+  "vu": "2026-10-21T13:51+04:00"
  },
  {
   "id": "zimo-01a1a41b-dcce-7010-900c-575b74aa0265",
@@ -2634,6 +2807,37 @@
   "vu": "2026-10-21T12:04+04:00"
  },
  {
+  "id": "zimo-01a23285-9f51-78e2-a179-beffa152628a",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-1-piece-20-m2/01a23285-9f51-78e2-a179-beffa152628a",
+  "titre": "Appartement 1 pièce 20 m²",
+  "prix": 539.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 20.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/7WQILrGhOUIB_qypl-lrv1KDvTOquxGNzal1I4QL38g/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_dc3c7a86-8d9b-4f6e-bacd-dfa3a9dcdc75.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 20 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via Citya",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-02T01:18+04:00"
+ },
+ {
   "id": "zimo-01a1a420-8876-75cd-8d8c-1aa770a4aa14",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-meuble-centre-ville-st-denis/01a1a420-8876-75cd-8d8c-1aa770a4aa14",
@@ -2663,6 +2867,47 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-04T05:23+04:00"
+ },
+ {
+  "id": "bienici-citya-immobilier-501991-GES10670036-34",
+  "source": "Bien'ici",
+  "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/citya-immobilier-501991-GES10670036-34",
+  "titre": "T1 20 m²",
+  "prix": 539.11,
+  "commune": "Saint-Denis",
+  "quartier": "Centre-ville",
+  "pieces": 1,
+  "type": "T1",
+  "surface": 20,
+  "meuble": false,
+  "photos": [
+   "https://file.bienici.com/photo/citya-immobilier-501991-GES10670036-34_box.ics.fr_cit_CITYA_STDENIS_tic_location_photo_filigrane-IMG_0375-706803673383156714.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-501991-GES10670036-34_box.ics.fr_cit_CITYA_STDENIS_tic_location_photo_filigrane-IMG_0380-2755136875792688990.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-501991-GES10670036-34_box.ics.fr_cit_CITYA_STDENIS_tic_location_photo_filigrane-IMG_0374-8995174222025055072.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-501991-GES10670036-34_box.ics.fr_cit_CITYA_STDENIS_tic_location_photo_filigrane-IMG_0379-6371195941537363967.jpg"
+  ],
+  "description": "EXCLUSIVITÉ - EN BON ÉTAT GÉNÉRAL\nEn location : nous vous présentons cet appartement 1 pièce de 20 m² à Saint-Denis (97400). Son intérieur est composé d'une pièces principale avec kitchenette et une salle d'eau avec WC.\nUn balcon offre à cet appartement un gain d'espace bienvenu.\nIl est en bon état général. Il est mis en location avec une place de parking.\nIl est situé dans le centre ville de Saint Denis, donc à proximité de toutes les commodités.\nDécouvrez toutes les originalités de cet appartement à louer en prenant RDV avec notre agence immobilière Citya Saint-Denis.  Le bien est soumis au statut de la copropriété. \n\n Loyer de 539,11 euros par mois charges comprises dont 15,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). \n Soit avec Assurance Habitation et Assistance* ( 19.23 euros ) : 558,34 euros. \n Les honoraires charge locataire sont de 300,00 euros ( soit 15,00 euros/m² ) dont 60,60 euros pour état des lieux ( soit 3,03 euros/m² ). \n Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : \n <span class=\"importDescriptionDecorator\" data-url=\"https://www.citya.com/agences-immobilieres/saint-denis-97400/201#bareme-location\" data-type=\"agencyFeeUrl\">https://www.citya.com/agences-immobilieres/saint-denis-97400/201#bareme-location</span> \nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr.  *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.",
+  "caracteristiques": [
+   "Ascenseur",
+   "Balcon / varangue",
+   "Parking (1)",
+   "2e étage",
+   "Varangue / balcon",
+   "Parking"
+  ],
+  "date": "2026-12-01T16:09:55.866Z",
+  "annonceur": "Citya Saint Denis",
+  "lat": -20.881756,
+  "lon": 55.451529,
+  "charges": 15,
+  "pro": true,
+  "tel": "0262 32 43 24",
+  "email": "",
+  "adresse": "45 rue de Paris, 97400 Saint-Denis",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-02T01:18+04:00"
  },
  {
   "id": "zimo-01a22bfe-53ff-7b12-931c-c37e7396ccb2",
@@ -2956,6 +3201,46 @@
   "vu": "2026-11-04T10:18+04:00"
  },
  {
+  "id": "bienici-citya-immobilier-501991-GES00020025-34",
+  "source": "Bien'ici",
+  "url": "https://www.bienici.com/annonce/location/la-montagne/appartement/2pieces/citya-immobilier-501991-GES00020025-34",
+  "titre": "T2 41 m²",
+  "prix": 551.02,
+  "commune": "Saint-Denis",
+  "quartier": "La Montagne 8ème",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 41.61,
+  "meuble": false,
+  "photos": [
+   "https://file.bienici.com/photo/citya-immobilier-501991-GES00020025-34_box.ics.fr_cit_CITYA_STDENIS_tic_location_photo_90-filigrane-FullSizeRender-8849276271054378349.jpg"
+  ],
+  "description": "CITYA - A louer résidence Piton Trésor de standing à La Montagne T2 comprenant un séjour une cuisine semi-équipée, une chambre climatisée, un dégagement avec placard, une salle de bains, un wc, une varangue et une place de parking.\nLa résidence ce situe à proximité de toutes commodités.  Le bien est soumis au statut de la copropriété. \n\n Loyer de 551,02 euros par mois charges comprises dont 51,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). \n Soit avec Assurance Habitation et Assistance* ( 22.42 euros ) : 573,44 euros. \n Les honoraires charge locataire sont de 540,93 euros ( soit 13,00 euros/m² ) dont 126,08 euros pour état des lieux ( soit 3,03 euros/m² ). \n Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : \n <span class=\"importDescriptionDecorator\" data-url=\"https://www.citya.com/agences-immobilieres/saint-denis-97400/201#bareme-location\" data-type=\"agencyFeeUrl\">https://www.citya.com/agences-immobilieres/saint-denis-97400/201#bareme-location</span> \nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr.  *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.",
+  "caracteristiques": [
+   "Ascenseur",
+   "Climatisation",
+   "Accès handicapé",
+   "Parking (1)",
+   "2e étage",
+   "1 chambre",
+   "Varangue / balcon",
+   "Parking"
+  ],
+  "date": "2026-12-01T20:09:47.420Z",
+  "annonceur": "Citya Saint Denis",
+  "lat": -20.887304,
+  "lon": 55.422444,
+  "charges": 51,
+  "pro": true,
+  "tel": "0262 32 43 24",
+  "email": "",
+  "adresse": "45 rue de Paris, 97400 Saint-Denis",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-09T20:20+04:00"
+ },
+ {
   "id": "bienici-immo-facile-61704747",
   "source": "Bien'ici",
   "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/immo-facile-61704747",
@@ -3150,37 +3435,6 @@
    }
   ],
   "vu": "2026-11-27T23:30+04:00"
- },
- {
-  "id": "zimo-01a1fa3a-918f-7db9-9450-1c358505c9c8",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-1-piece-24-m2/01a1fa3a-918f-7db9-9450-1c358505c9c8",
-  "titre": "Studio 1 pièce 24 m²",
-  "prix": 563.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 24.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/dOwqTtyybaLHgoOq7OBgCHvm4sAnqQ6IvGg3WLzX2SU/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_f98cf97c-22c0-4c7f-8a7c-8dc77e4562d4.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 24 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-20T22:41+04:00"
  },
  {
   "id": "zimo-01a1c0b8-a9bd-7b15-9c09-7fa7661cd238",
@@ -4075,32 +4329,41 @@
   "vu": "2026-11-03T19:05+04:00"
  },
  {
-  "id": "zimo-01a1a1ce-55f3-7e8c-bbeb-0e4ac0bc6ede",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-t1-res-les-marquises/01a1a1ce-55f3-7e8c-bbeb-0e4ac0bc6ede",
-  "titre": "Appartement T1 Res Les Marquises",
+  "id": "figaro-110683147",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-110683147.html",
+  "titre": "Location  appartement 1 pièce 20 m² à Moufia (97490), 600 €",
   "prix": 600.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "Moufia",
   "pieces": 1,
   "type": "T1",
   "surface": 20.0,
   "meuble": null,
-  "photos": [],
-  "description": "Location T1 Saint-Denis (974) 1 pièces 20 m²",
-  "caracteristiques": [],
+  "photos": [
+   "https://lh3.googleusercontent.com/DoKbdeHYa8ONQgHKGDGvEfB07wEQpEALBQ2tPsg8YyCbj-NtbwIhSA-SoPN0j73LIt5y4cVl6VT5KKZ9MMZ90hNJtEuX38vjlD6Z0Q=rw-w700-h660-l80"
+  ],
+  "description": "RENDEZ-VOUS A L'AGENCE 11 RUE DE L'ANJOU AFIN D'EFFECTUER DES VISITES\nIL FAUDRA VOUS MUNIR DES ELEMENTS CI-DESSOUS AFIN DE REMPLIR LE DOSSIER LOCATIF:\nLOCATAIRE\nUne copie recto verso d'une pièce d'identité\nUne copie complète du livret de famille\nUn relevé d'identité bancaire ou postal\nUne copie de la carte d'Etudiant 2026/2027, certificat de scolarité...\nUne copie de la notification de bourse 2026/2027\nUne copie du dernier avis d'imposition\nGARANT\nUne copie recto verso d'une pièce d'identité\nUn relevé d'identité bancaire ou postal\nUne copie des 3 derniers bulletins de salaire\nUne copie du dernier avis d'imposition\nUn justificatif de domicile (quittance, EDF, EAU ou TEL) de moins de 3 mois\nUne attestation d'employeur de moins d'un mois\nAU PLAISIR DE VOUS ACCUEILLIR",
+  "caracteristiques": [
+   "Proche université"
+  ],
   "date": "",
-  "annonceur": "Particulier · via leboncoin",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
-  "pro": false,
+  "pro": true,
   "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-t1-res-les-marquises/01a1a1ce-55f3-7e8c-bbeb-0e4ac0bc6ede"
+   }
+  ],
   "vu": "2026-11-03T19:05+04:00"
  },
  {
@@ -4698,35 +4961,47 @@
   "vu": "2026-11-04T02:00+04:00"
  },
  {
-  "id": "zimo-01a21c1c-4898-7a69-bf7a-3833d18bc0ed",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/duplex-2-pieces-40-m2/01a21c1c-4898-7a69-bf7a-3833d18bc0ed",
-  "titre": "Duplex 2 pièces 40 m²",
-  "prix": 630.0,
+  "id": "bienici-citya-immobilier-52424705300084-GES26910033-542",
+  "source": "Bien'ici",
+  "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/2pieces/citya-immobilier-52424705300084-GES26910033-542",
+  "titre": "T2 33 m²",
+  "prix": 622.25,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "Bois de Nèfles - Sainte-Clotilde",
   "pieces": 2,
   "type": "T2",
-  "surface": 40.0,
-  "meuble": null,
+  "surface": 33.48,
+  "meuble": false,
   "photos": [
-   "https://img.e-xiste.com/OF5HH2mqh_BV9sB-GuTGiotY27pHkwZ3h-yg-nY79YU/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_8ece017e-f1f5-4204-997c-11545a71d862.jpg"
+   "https://file.bienici.com/photo/citya-immobilier-52424705300084-GES26910033-542_box.ics.fr_cit_CITYA_IDR_tic_location_photo_filigrane-3--16473294462180947473.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-52424705300084-GES26910033-542_box.ics.fr_cit_CITYA_IDR_tic_location_photo_filigrane-2--3187385518806949687.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-52424705300084-GES26910033-542_box.ics.fr_cit_CITYA_IDR_tic_location_photo_filigrane-6--14789672502391921405.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-52424705300084-GES26910033-542_box.ics.fr_cit_CITYA_IDR_tic_location_photo_filigrane-4--362728224131664758.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-52424705300084-GES26910033-542_box.ics.fr_cit_CITYA_IDR_tic_location_photo_filigrane-1--1611330092983532041.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-52424705300084-GES26910033-542_box.ics.fr_cit_CITYA_IDR_tic_location_photo_filigrane-5--4266913340800595887.jpg",
+   "https://file.bienici.com/photo/citya-immobilier-52424705300084-GES26910033-542_box.ics.fr_cit_CITYA_IDR_tic_location_photo_filigrane-vue_2-651844448279970801.jpg"
   ],
-  "description": "Location Duplex Saint-Denis (974) 2 pièces 40 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
+  "description": "EXCLUSIVITÉ\nEn location : à  Bois de nèfles SAINTE CLOTILDE (97490) venez découvrir cet appartement de 2 pièces de 38,10 m².\nL'appartement comprend un séjour/cuisine semi équipée, une chambre climatisée avec placard, une salle de bain avec baignoire +WC. Une varangue de 4.68m2\nLe bien se situe dans une résidence calme et sécurisée. \n\nPour tout renseignement contacter L'agence au <span class=\"importDescriptionDecorator\" data-type=\"phone\">02.62.73.73.40</span>. \n Loyer de 622,25 euros par mois charges comprises dont 30,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). \n Soit avec Assurance Habitation et Assistance* ( 22.42 euros ) : 644,67 euros. \n Les honoraires charge locataire sont de 439,26 euros ( soit 13,12 euros/m² ) dont 101,44 euros pour état des lieux ( soit 3,03 euros/m² ). \n Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : \n <span class=\"importDescriptionDecorator\" data-url=\"https://www.citya.com/agences-immobilieres/sainte-suzanne-97441/547#bareme-location\" data-type=\"agencyFeeUrl\">https://www.citya.com/agences-immobilieres/sainte-suzanne-97441/547#bareme-location</span> \nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr.  *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.",
+  "caracteristiques": [
+   "4e étage",
+   "1 chambre",
+   "Varangue / balcon",
+   "Climatisation",
+   "Résidence sécurisée"
+  ],
+  "date": "2026-12-01T16:11:19.318Z",
+  "annonceur": "Citya Belvédère Immobilier",
+  "lat": -20.919338695766182,
+  "lon": 55.476343072978274,
+  "charges": 30,
   "pro": true,
-  "tel": "",
+  "tel": "0262 73 73 40",
   "email": "",
-  "adresse": "",
+  "adresse": "5 rue Pierre Bérégovoy ZAC Bel Air 2, 97441 Sainte-Suzanne",
   "secteur": "Nord",
   "caf": false,
   "aussi": [],
-  "vu": "2026-11-27T13:44+04:00"
+  "vu": "2026-12-02T01:18+04:00"
  },
  {
   "id": "zimo-01a21989-aa1a-7cb8-9ce9-99a83c5cb009",
@@ -4853,34 +5128,47 @@
   "vu": "2026-11-04T00:05+04:00"
  },
  {
-  "id": "zimo-01a21985-20d9-7cee-81bc-848e827d6fe4",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-1-piece-30-m2/01a21985-20d9-7cee-81bc-848e827d6fe4",
-  "titre": "Studio 1 pièce 30 m²",
+  "id": "figaro-111370937",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111370937.html",
+  "titre": "Location meublée appartement 1 pièce 30 m² à La possession (97419), 630 €",
   "prix": 630.0,
   "commune": "La Possession",
-  "quartier": "La Possession",
+  "quartier": "La possession",
   "pieces": 1,
   "type": "Studio",
   "surface": 30.0,
-  "meuble": null,
+  "meuble": true,
   "photos": [
-   "https://img.e-xiste.com/v-fgHZs7Y_dDMQz6GqUz1TT3REVX5_g7oXS3hXxZgCc/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_8f6bd05a-e7b7-4a62-b512-5eea4d9da31f.jpg"
+   "https://lh3.googleusercontent.com/Unnz8h2sDv3UFMJsdSqjQHGKqYligC6lPkUsmY2fbmbA8o1bclhUK-fH6eert7638ryUU_5FiWJdX8LKzzT31vAzFUb_5iiSLSCeuhM=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/AiYAvqi9CLNdvbQNh-lk3hvlExAWm3T1azkTWbpNc56pmP3ezHlXwymzfYWh0jKMMfxtW7-iQGf4NLKb4un-8gZ91-won6wwz_TVGw=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/ilYj6D5U06F6DW_hRTl-TOrP3V9I9Q5gdwKcIo5XHPSwv3H1oILUncQvc6gL_CGW2PB3zkL0lzuZPCT2DCJ36fwHjQRJX5ltfKg39QQ=rw-w940-h605-l80"
   ],
-  "description": "Location Studio La Possession (974) 1 pièces 30 m²",
-  "caracteristiques": [],
+  "description": "RUNIMMO vous propose 14 rue Juan de Nova ce vaste studio meublé de 30m2 à La Possession dans une résidence sécurisée, proche de toutes les commodités et à 5min de la route du littoral. Il est composé d'une grande pièce de vie avec sa cuisine ouverte, d'une salle de bain avec WC, d'une varangue avec vue mer et d'une place de parking.\nDisponible le 23/12/2026\nN'hésitez pas à contacter Mme DECAMP ANAIS pour une visite AU 0692359521.\nHonoraires de 390 € TTC à la charge du locataire comprenant 90 € TTC pour l'état des lieux. Loyer de base 600 €/mois. Provision sur charges 30 €/mois, régularisation annuelle. Dépôt de garantie 1 200 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.\nCarte pro. CP175012018000034249",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Parking",
+   "Vue mer",
+   "Résidence sécurisée"
+  ],
   "date": "",
-  "annonceur": "Pro · via leboncoin",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "",
+  "tel": "0692 35 95 21",
   "email": "",
   "adresse": "",
   "secteur": "Nord-Ouest",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio-1-piece-30-m2/01a21985-20d9-7cee-81bc-848e827d6fe4"
+   }
+  ],
   "vu": "2026-11-27T04:39+04:00"
  },
  {
@@ -4925,46 +5213,11 @@
   "caf": false,
   "aussi": [
    {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/sainte-marie/appartement/3pieces/citya-immobilier-52424705300084-GES00850015-542"
-   },
-   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-3-pieces-47-m2/01a20e74-1713-76a6-816a-30b643859775"
    }
   ],
   "vu": "2026-11-24T21:53+04:00"
- },
- {
-  "id": "zimo-01a19ae6-b6e3-7410-acae-0fffe7fe7f3b",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/t1-duplex-moufia-ste-clotilde/01a19ae6-b6e3-7410-acae-0fffe7fe7f3b",
-  "titre": "T1 duplex moufia/ste clotilde",
-  "prix": 633.0,
-  "commune": "Saint-Denis",
-  "quartier": "Sainte-Clotilde",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 35.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/zWB0e8NA-QHpcIvZcnMNgiGZ4Th8qs1_Yo06rm36TJg/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_26fed159-0fe7-4a76-9a96-81bab209c944.jpg"
-  ],
-  "description": "Location Duplex Saint-Denis (974) 1 pièces 35 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-02T11:42+04:00"
  },
  {
   "id": "zimo-01a1a322-112e-7322-935b-20495b48f256",
@@ -5035,12 +5288,7 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/2pieces/citya-immobilier-52424705300084-GES23820102-542"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-11-17T20:13+04:00"
  },
  {
@@ -5176,39 +5424,6 @@
   "vu": "2026-11-19T17:35+04:00"
  },
  {
-  "id": "zimo-01a20e0e-73fb-75cc-87d1-1809484dd4b6",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/a-louer-appartement-2-pieces-de-33-48m2-non-meuble/01a20e0e-73fb-75cc-87d1-1809484dd4b6",
-  "titre": "A louer _ Appartement 2 pièces de 33,48m2 non meublé",
-  "prix": 645.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 33.0,
-  "meuble": false,
-  "photos": [
-   "https://img.e-xiste.com/o0_VAsUU1l_xj_mpUxP-sDGYhQvIL1XUI-SIYDpq-ro/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_28e1ee42-99a3-4002-9606-a923efed98fc.jpg"
-  ],
-  "description": "Location T2 Saint-Denis (974) 2 pièces 33 m²",
-  "caracteristiques": [
-   "Meublé"
-  ],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-24T21:53+04:00"
- },
- {
   "id": "zimo-01a1a445-b64c-79c0-ba85-75aae6813f4d",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-meuble/01a1a445-b64c-79c0-ba85-75aae6813f4d",
@@ -5238,6 +5453,50 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-04T07:04+04:00"
+ },
+ {
+  "id": "figaro-110599777",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-110599777.html",
+  "titre": "Location meublée appartement 1 pièce 20.6 m² à Saint denis chaudron (97490), 647 €",
+  "prix": 647.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 20.6,
+  "meuble": true,
+  "photos": [
+   "https://lh3.googleusercontent.com/UM9pCqSjE36AMLqU6T8KLyrIzmMsFYDTUKzdBthltGSLPvOrbnHZ6DZZZDc41yhNrz1XGK0DV1ANfDQHSO0ubY_E4vH34woq4BN0RA=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/dYD_D7RdO1A7kg_KYJxd7nOEQjnwp2oOMaEXd4qdxRuyjDtiHhtU2bk-5z1c_f_9TKDXIXYg8hNcJ2603ZKLEbGxXU-CzCNJdWDl_rM=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/M1F_VrCZL2Q323vdEiT0Q8ClT06fK0T_RCCtinkvtCU0Z-BhIV2pdYnn5wbN2t1KCoMqmoigI8IBod6L0hE9KMpbcYdN10KjKirFIXU=rw-w940-h605-l80"
+  ],
+  "description": "Situé dans la Résidence Pierre et Sable II à Saint-Denis (97490), à 5 minutes de l'université, découvrez ce charmant studio entièrement meublé, idéal pour une personne seule ou un étudiant.\nD'une superficie habitable de 20,60 m² (23,50 m² au sol), ce logement se situe au 2? étage d'une résidence de 4 étages avec ascenseur.\nTrès lumineux, il offre un espace de vie agréable et fonctionnel, prolongé par une petite varangue permettant de profiter d'un espace extérieur au quotidien.\nL'appartement bénéficie également d'une place de stationnement privative et numérotée, un véritable avantage dans le secteur.\nConditions financières\nLoyer mensuel charges comprises : 650 €\nLoyer hors charges : 600 €\nProvisions sur charges : 50 €, comprenant l'entretien des parties communes ainsi que la taxe d'enlèvement des ordures ménagères (TEOM).\nHonoraires de location à la charge du locataire\nHonoraires : 270,27 € dont 62,42 pour la réalisation de l'état des lieux\nDépôt de garantie : 1 200€\nDISPONIBLE À PARITR DU 12 NOVEMBRE\nUn studio meublé, lumineux et fonctionnel, idéalement situé dans le quartier du Moufia, à proximité des commodités.\nN'attendez plus pour organiser une visite !\nHonoraires de 270,27 € TTC à la charge du locataire comprenant 62,42 € TTC pour l'état des lieux. Loyer de base 600.00 €/mois. Provision sur charges 47 €/mois, régularisation annuelle. Dépôt de garantie 1 200 €. DPE en cours. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Parking",
+   "Ascenseur",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio-meuble-climatise-avec-varangue-et-parking-saint-denis/01a23043-2a62-72e4-a325-ebc4d61b42de"
+   }
+  ],
+  "vu": "2026-11-05T17:29+04:00"
  },
  {
   "id": "zimo-01a22c81-e954-7e78-8517-533fdeace26d",
@@ -5456,48 +5715,34 @@
   "vu": "2026-11-19T22:06+04:00"
  },
  {
-  "id": "figaro-111048899",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111048899.html",
-  "titre": "Location meublée appartement 1 pièce 22.17 m² à Saint-Denis (97400), 650 €",
+  "id": "zimo-01a1ef96-da45-7550-86d4-7e478ae3c1bb",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/studio-1-piece-22-m2/01a1ef96-da45-7550-86d4-7e478ae3c1bb",
+  "titre": "Studio 1 pièce 22 m²",
   "prix": 650.0,
   "commune": "Saint-Denis",
   "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "Studio",
-  "surface": 22.17,
-  "meuble": true,
+  "surface": 22.0,
+  "meuble": null,
   "photos": [
-   "https://lh3.googleusercontent.com/7kmhnTwwJ92YhkPhloJPGSUq4LTImR7LEFXEoQQbRsO88ULTihT_9wD6vk5kdtNqqbgSRvLw_E3CieX7uz1iB_HxAIfbltXYXGB0Vg=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/ZIyV8mALwtY1AAoX4EG_iRrMS4mNyRJAzsLGB5LfPKbJThdFTY-JnEQ9_7a5hG5Ln_riK-ksVS1SQRVTKvEv2tKLobfACzm6Fiv4=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/TKbyjcVL1h_ut7OHP8uOBjZsFajpqVK5pr2hMealkh9k-RVQFz2Dh3kO1h7Z8PAW_s_yo3sX7TDQf_OqtH3FhUGCKbMFvVoisaobDQ=rw-w940-h605-l80"
+   "https://img.e-xiste.com/JQcDK1CPdkTaDN3KMq51NGkyem3ISmwWz4yM0eyP2as/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_b0218937-9699-41a2-8161-e2c0698d75d0.jpg"
   ],
-  "description": "ENEZ Immobilier vous propose ce studio meublé de 22,17m2 situé Résidence Oiseau de Paradis, 215 Boulevard Jean Jaurès.\nEntrée avec placard, salon séjour avec kitchenette aménagée et équipée, salle d'eau avec WC.\nLe studio est complété par une varangue.\nL'appartement est disponible de suite\nAppelez-nous vite au 0693228334 pour organiser une visite !",
-  "caracteristiques": [
-   "Meublé",
-   "Varangue / balcon"
-  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 22 m²",
+  "caracteristiques": [],
   "date": "",
-  "annonceur": "",
+  "annonceur": "Pro · via leboncoin",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "0693 22 83 34",
+  "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/studio-1-piece-22-m2/01a1ef96-da45-7550-86d4-7e478ae3c1bb"
-   },
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/loue-studio-vue-sur-saint-denis/01a1e9f1-2a7e-7904-9fd1-c5c28db9b570"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-11-17T19:09+04:00"
  },
  {
@@ -5717,6 +5962,37 @@
   "vu": "2026-11-04T02:59+04:00"
  },
  {
+  "id": "zimo-01a14512-2dd4-780f-8bdf-12b80192e74e",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/studio-1-piece-33-m2/01a14512-2dd4-780f-8bdf-12b80192e74e",
+  "titre": "Studio 1 pièce 33 m²",
+  "prix": 650.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 33.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/Vnjgk9C8n7ZREPe6wwfUcZKg3qIPK2yYoaMG9ZxWw9c/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_db1ab9b0-d686-401b-920f-3fbc096a91a1.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 33 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-10-21T12:04+04:00"
+ },
+ {
   "id": "zimo-01a21913-1174-7c53-907e-13e97b05eb8b",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/charmant-studio-meuble-25m2/01a21913-1174-7c53-907e-13e97b05eb8b",
@@ -5808,51 +6084,6 @@
   "vu": "2026-11-03T20:07+04:00"
  },
  {
-  "id": "superimmo--annonces-location-appartement-18m-saint-denis-97490-x12jvi5",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-18m-saint-denis-97490-x12jvi5",
-  "titre": "Location appartement 1 pièce 18,19 m² Saint-Denis (97490)",
-  "prix": 650.0,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 18.19,
-  "meuble": null,
-  "photos": [
-   "https://photo.superimmo.com/lvy0ik8dlq8j6voxprt3atuz0cnb",
-   "https://photo.superimmo.com/fi3jdhfa9tl0bvamcs1qgf9wpjj2",
-   "https://photo.superimmo.com/df1b41sjeux2gccgzy1d1e3xz1of",
-   "https://photo.superimmo.com/ch3kcyudfkn46ua3abxb2qugvylh",
-   "https://photo.superimmo.com/webtev7lqe0dyio7c6n0mt3jkq2m",
-   "https://photo.superimmo.com/3kluuu2vfq6fedi557cpvw4tll2i",
-   "https://photo.superimmo.com/otqy5k5zqlk04dwedzgtfgt6pu4s",
-   "https://photo.superimmo.com/6zzjrxepha91t851yzegpq0alnul",
-   "https://photo.superimmo.com/h7yimbze59nust5indx3gssauuag",
-   "https://photo.superimmo.com/q1hm20lz18u3tf68qqf4q4q919rw",
-   "https://photo.superimmo.com/7ncay87quwu5o7dsejdtgvpwabt5",
-   "https://photo.superimmo.com/6cu8gov8lwuehlubt17ht1sewgpx",
-   "https://photo.superimmo.com/du2a78ii9ch1hfgjmw6z4m0vi37t",
-   "https://photo.superimmo.com/bl48602u4zfikw1keuvdom65ib4o",
-   "https://photo.superimmo.com/gmz5bnyyg4robhc4u74f5dts8drk"
-  ],
-  "description": "Annonce appartement location 18,19 m² 1 pièce à Saint-Denis LOGER LOUE A - CHAMP FLEURY, BEAU",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Superimmo",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 53 38 57",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-26T09:09+04:00"
- },
- {
   "id": "zimo-01a1a22f-162b-7900-a54a-fa71e595bef8",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/appartement-2-pieces-48-m2/01a1a22f-162b-7900-a54a-fa71e595bef8",
@@ -5924,6 +6155,10 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
+   {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-108903751.html"
+   },
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-1-piece-22-m2/01a1f738-9f3f-7505-b864-74cd81186910"
@@ -6037,47 +6272,6 @@
   "vu": "2026-11-19T13:24+04:00"
  },
  {
-  "id": "bienici-citya-immobilier-501991-GES54910018-34",
-  "source": "Bien'ici",
-  "url": "https://www.bienici.com/annonce/location/sainte-marie/appartement/2pieces/citya-immobilier-501991-GES54910018-34",
-  "titre": "T2 46 m²",
-  "prix": 659.97,
-  "commune": "Sainte-Marie",
-  "quartier": "Bois Rouge - Ravine des Figues - Beauséjour",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 46.14,
-  "meuble": false,
-  "photos": [],
-  "description": "EXCLUSIVITÉ - DERNIER ÉTAGE\nEn location : à SAINTE MARIE (97438), venez découvrir cet appartement de 2 pièces de 46,14 m². \nIl est composé d'une cuisine aménagée et équipée ouverte sur séjour, une chambre, une salle d'eau et un WC. \nUne terrasse vient agrémenter cet appartement, un gain d'espace et de confort appréciable.\nIl se situe au 2e et dernier étage d'un petit immeuble. Tout est prévu pour votre véhicule : parmi les emplacements disponibles dans l'immeuble, une place de parking est réservée pour cet appartement.\nCinq établissements scolaires se trouvent à moins de 10 minutes à pied. L'aéroport Saint-Denis-Roland-Garros est accessible à 4 km.\n\nContactez notre agence immobilière Citya Saint-Denis pour obtenir de plus amples renseignements sur cet appartement à louer à SAINTE MARIE. \n Loyer de 659,97 euros par mois charges comprises dont 40,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). \n Soit avec Assurance Habitation et Assistance* ( 22.42 euros ) : 682,39 euros. \n Les honoraires charge locataire sont de 605,36 euros ( soit 13,12 euros/m² ) dont 139,80 euros pour état des lieux ( soit 3,03 euros/m² ). \n Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : \n <span class=\"importDescriptionDecorator\" data-url=\"https://www.citya.com/agences-immobilieres/saint-denis-97400/201#bareme-location\" data-type=\"agencyFeeUrl\">https://www.citya.com/agences-immobilieres/saint-denis-97400/201#bareme-location</span> \nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr.  *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.",
-  "caracteristiques": [
-   "Parking (1)",
-   "2e étage",
-   "1 chambre",
-   "Varangue / balcon",
-   "Parking",
-   "Cuisine équipée"
-  ],
-  "date": "2026-11-30T16:05:02.414Z",
-  "annonceur": "Citya Saint Denis",
-  "lat": -20.921305,
-  "lon": 55.527527,
-  "charges": 40,
-  "pro": true,
-  "tel": "0262 32 43 24",
-  "email": "",
-  "adresse": "45 rue de Paris, 97400 Saint-Denis",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-46-m2/01a22dc0-c60b-7cf4-b992-193d4db96b2e"
-   }
-  ],
-  "vu": "2026-12-01T06:21+04:00"
- },
- {
   "id": "bienici-ag970168-549637991",
   "source": "Bien'ici",
   "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/ag970168-549637991",
@@ -6117,6 +6311,51 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-21T12:04+04:00"
+ },
+ {
+  "id": "pv-1298130481",
+  "source": "ParuVendu",
+  "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298130481A1KILHAP000",
+  "titre": "Location appartement 2 pièces de 46m2 à Sainte marie (97438)",
+  "prix": 660.0,
+  "commune": "Sainte-Marie",
+  "quartier": "Sainte-Marie",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 46.0,
+  "meuble": null,
+  "photos": [
+   "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/74/32/L2NhY2hlL2Y3MDQ1YjUwZjQ2NDkzMDcyY2Y5ZWJhYWE5MzMyZWNjXzM2ZWU1YTNjMDZfMTkyMC1iaWcuanBnPzIwMjYxMjAxMDEwOTI0_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/herrenimmo.staticlbi.com/95/fe/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2E0OWY0NmQ4ZDQzNzJkNWQzMGRkMTVlNTdkZjM3ZTZjL3Bob3RvX2RiOGUyOGVmZmEzZDliY2EwOGJhYWYxYjkzZDcyZjBkLmpwZz8yMDI2MTEzMDA1MTUxMg_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/7e/e2/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUNIQU1CUkVfMi0xNzkyMDQ5OTI2MDE3ODkwMjU2OC5qcGc_MjAyNjExMzAwNTE1MTA_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/1e/ae/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2NvdXBjb2V1ci1maWxpZ3JhbmUtMS0tMTcwMDA5MDk3MjgwOTg0MDY3MjcuanBnPzIwMjYxMTMwMDUxNTEw_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/c0/b1/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2F2aXNpdGVycmFwaWRlbWVudC1maWxpZ3JhbmUtMS0tODg1MTU2NDQ5ODUzNjgyNzYwMS5qcGc_MjAyNjExMjkxMTQwMTY_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/3b/e6/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2ZpbGlncmFuZS1TRUpPVVItODE3MjU0NTMxMDg3NTEyNDA2OS5qcGc_MjAyNjExMjkwNTE1MDU_rct?func=crop&w=1000&gravity=auto"
+  ],
+  "description": "Découvrez cet appartement de 2 pièces avec terrasse, situé au dernier étage d'un petit immeuble à Sainte Marie. Cuisine équipée, chambre confortable et place de parking incluse. Proximité des écoles et de l'aéroport.\nEXCLUSIVITÉ - DERNIER ÉTAGE En location : à SAINTE MARIE (97438), venez découvrir cet appartement de 2 pièces de 46,14 m². Il est composé d'une cuisine aménagée et équipée ouverte sur séjour, une chambre, une salle d'eau et un WC. Une terrasse vient agrémenter cet appartement, un gain d'espace et de confort appréciable. Il se situe au 2e et dernier étage d'un petit immeuble. Tout est prévu pour votre véhicule : parmi les emplacements disponibles dans l'immeuble, une place de parking est réservée pour cet appartement. Cinq établissements scolaires se trouvent à moins de 10 minutes à pied. L'aéroport Saint-Denis-Roland-Garros est accessible à 4 km. Contactez notre agence immobilière Citya Saint-Denis pour obtenir de plus amples renseignements sur cet appartement à louer à SAINTE MARIE. Loyer de 659,97 € par mois charges comprises dont 40,00 € par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 22.42 € ) : 682,39 €. Les honoraires charge locataire sont de 605,36 € ( soit 13,12 €/m² ) dont 139,80 € pour état des lieux ( soit 3,03 €/m² ). Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : #bareme-location Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr . *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.\nLieu : DOM-TOM (97)",
+  "caracteristiques": [
+   "Varangue / balcon",
+   "Parking",
+   "Cuisine équipée"
+  ],
+  "date": "",
+  "annonceur": "Citya Saint Denis",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "02 57 54 91 17",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-46-m2/01a22dc0-c60b-7cf4-b992-193d4db96b2e"
+   }
+  ],
+  "vu": "2026-12-02T01:18+04:00"
  },
  {
   "id": "zimo-01a1d8bc-3004-7786-baba-2c579a81f55a",
@@ -6244,65 +6483,24 @@
   "vu": "2026-11-28T06:45+04:00"
  },
  {
-  "id": "ep-22793553",
-  "source": "EntreParticuliers",
-  "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-1-piece-21-m2/ref-22793553",
-  "titre": "Appartement 1 pièce 21 m² — Saint-Denis",
+  "id": "zimo-01a1e464-f495-7f9a-9141-8d860eaf8484",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-1-piece-21-m2/01a1e464-f495-7f9a-9141-8d860eaf8484",
+  "titre": "Appartement 1 pièce 21 m²",
   "prix": 666.0,
   "commune": "Saint-Denis",
   "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "Studio",
   "surface": 21.0,
-  "meuble": true,
-  "photos": [
-   "https://www.entreparticuliers.com/media/epc-photos/photo_ce58aec3-067e-4701-b83d-03dd3724ec69.jpg"
-  ],
-  "description": "L'agence Sixième Avenue de Saint-Denis a le plaisir de vous présenter à la location ce studio meublé situé à Sainte-Clotilde, à proximité immédiate du Boulevard Sud.\nD'une surface habitable de 21,27 m², ce bien se compose d'un séjour avec kitchenette, d'une salle de bains avec WC ainsi que d'un placard de rangement.\nVous profiterez également d'une terrasse de 9,16 m² ainsi que d'une place de parking privative en sous-sol.\nPour votre confort et votre sécurité, la résidence est sécurisée.\nCe bien à la location vous intéresse ?\nContactez-nous\nSurface habitable : 21,27 m²\nDisponible à partir du 16 Décembre 2026\nLoyer : 665,95 € / mois (charges comprises)\nMontant des charges : 90,00 € / mois\nModalité de récupération des charges locatives : provisions mensuelles avec régularisation annuelle\nDépôt de garantie : 1 151,90 € (2 mois de loyer hors charges en location meublée)\nHonoraires à la charge du locataire : 279,06 € dont 64,45 € pour l'état des lieux\nMandat n° 50\nZone tendue soumise à encadrement des loyers\nLoyer de base : 575,95 €\nNon soumis au DPE\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site",
-  "caracteristiques": [
-   "Meublé",
-   "Varangue / balcon",
-   "Parking",
-   "Résidence sécurisée"
-  ],
-  "date": "",
-  "annonceur": "Particulier",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-1-piece-21-m2/01a1e464-f495-7f9a-9141-8d860eaf8484"
-   }
-  ],
-  "vu": "2026-11-16T19:24+04:00"
- },
- {
-  "id": "zimo-01a1f37c-0c2d-7764-bf5b-d609a8507521",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-1-piece-19-m2/01a1f37c-0c2d-7764-bf5b-d609a8507521",
-  "titre": "Studio 1 pièce 19 m²",
-  "prix": 670.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 19.0,
   "meuble": null,
   "photos": [
-   "https://img.e-xiste.com/qAq5IsuWH-gKjwQdQcGsZhmhwmknuA46-VQWv1hVQbY/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_81806ea2-eb3f-4328-ba58-d7621d2472c4.jpg"
+   "https://img.e-xiste.com/b8PRLWivmEieNCbceSMo3P8FjOqLxs_gjkfUR_Q4onA/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_031e55fc-4513-4137-bc3d-ae7a1a0251cd.jpg"
   ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 19 m²",
+  "description": "Location Studio Saint-Denis (974) 1 pièces 21 m²",
   "caracteristiques": [],
   "date": "",
-  "annonceur": "Pro · via leboncoin",
+  "annonceur": "Pro · via SeLoger",
   "lat": null,
   "lon": null,
   "charges": null,
@@ -6313,7 +6511,7 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [],
-  "vu": "2026-11-19T15:17+04:00"
+  "vu": "2026-12-02T01:18+04:00"
  },
  {
   "id": "zimo-019fdd14-58e7-7f69-b8e4-e344f71557a3",
@@ -6347,70 +6545,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-21T12:04+04:00"
- },
- {
-  "id": "zimo-01a14512-2dd4-780f-8bdf-12b80192e74e",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-1-piece-33-m2/01a14512-2dd4-780f-8bdf-12b80192e74e",
-  "titre": "Studio 1 pièce 33 m²",
-  "prix": 670.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 33.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/xB00FlGUkHvbFKwpHc_E7DV20XiNAFN6SLWFa1SjKl0/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_defff88d-433d-4873-a49c-0179971e3f3f.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 33 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-10-21T12:04+04:00"
- },
- {
-  "id": "zimo-01a1ece3-6349-7f5d-b68a-06fc3ad5b793",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-meuble-ste-suzanne-quartier-francais/01a1ece3-6349-7f5d-b68a-06fc3ad5b793",
-  "titre": "Studio meublé Ste Suzanne Quartier Français",
-  "prix": 670.0,
-  "commune": "Sainte-Suzanne",
-  "quartier": "Quartier Français",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 25.0,
-  "meuble": true,
-  "photos": [
-   "https://img.e-xiste.com/o-UchHoxdCnOS30JINY1YD9WK3LmPRhR_TKjCwH0RHA/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_08562dae-0a68-47cc-ab63-720341be9ab7.jpg"
-  ],
-  "description": "Location Studio Sainte-Suzanne (974) 1 pièces 25 m²",
-  "caracteristiques": [
-   "Meublé"
-  ],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord-Est",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-18T09:21+04:00"
  },
  {
   "id": "zimo-01a1a3db-f1fb-7da9-bd9d-78b8ca3968b3",
@@ -6480,7 +6614,7 @@
    "Proche transports",
    "Proche université"
   ],
-  "date": "2026-11-30T21:21:58.160Z",
+  "date": "2026-12-01T17:23:30.153Z",
   "annonceur": "Agence IMMO TRANSAC RÉUNION",
   "lat": -20.87998885,
   "lon": 55.448136944,
@@ -7011,41 +7145,6 @@
   "vu": "2026-10-28T17:14+04:00"
  },
  {
-  "id": "zimo-01a17ea8-1c52-7e9f-8b09-6535d4ad9cc6",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-meuble-climatise-proche-universite-moufia/01a17ea8-1c52-7e9f-8b09-6535d4ad9cc6",
-  "titre": "Studio meublé climatisé - Proche Université Moufia",
-  "prix": 690.0,
-  "commune": "Saint-Denis",
-  "quartier": "Le Moufia",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 22.0,
-  "meuble": true,
-  "photos": [
-   "https://img.e-xiste.com/Mi0kwcLfCfe3lTjshSSeYGho_Nw672bMlQCh0Qz5gds/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_c4b92f5f-47b9-4c92-9981-85790463ed54.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 22 m²",
-  "caracteristiques": [
-   "Meublé",
-   "Climatisation",
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-10-27T23:00+04:00"
- },
- {
   "id": "zimo-01a1262b-fbaa-7c46-87e0-4c41e6088ad4",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/appart-f2/01a1262b-fbaa-7c46-87e0-4c41e6088ad4",
@@ -7174,6 +7273,51 @@
   "vu": "2026-12-01T06:21+04:00"
  },
  {
+  "id": "superimmo-m-annonces-location-appartement-26m-saint-denis-97400-xyz4me",
+  "source": "Superimmo",
+  "url": "https://www.superimmo.com/annonces/location-appartement-26m-saint-denis-97400-xyz4me",
+  "titre": "Location appartement 1 pièce 26,26 m² Saint-Denis (97400)",
+  "prix": 693.0,
+  "commune": "Saint-Denis",
+  "quartier": "",
+  "pieces": 1,
+  "type": "T1",
+  "surface": 26.26,
+  "meuble": null,
+  "photos": [
+   "https://photo.superimmo.com/laodnq7i2kh325y7xz31mtdt022r",
+   "https://photo.superimmo.com/1vaadhintmat6dcxvj11c4heabr0",
+   "https://photo.superimmo.com/u4zn0bxlql2k2uq44flthlqwywd2",
+   "https://photo.superimmo.com/0ieyslyboq943jpq5p4x9muyry3u",
+   "https://photo.superimmo.com/ugdajbbu6dtjzpjesmm3su1gj8n2",
+   "https://photo.superimmo.com/xg1sbp97i62s1qfolwsnbb3s0wv5",
+   "https://photo.superimmo.com/k1wvedng5gpygv252y261y9ig9db",
+   "https://photo.superimmo.com/o4hncqhko8d8jrc6d6utna9c2exe",
+   "https://photo.superimmo.com/d43wnedsm3ekqngn9ciedceobj6h",
+   "https://photo.superimmo.com/xcjvfj7601oslrl2pvdye9exi9it",
+   "https://photo.superimmo.com/lfdus60bowgjcyrbavxwado8xwbu",
+   "https://photo.superimmo.com/swqwqyp7q9mutckmn4bw10h9sbc1",
+   "https://photo.superimmo.com/1jf2qpqolampkc5vpzp0wn5xi503",
+   "https://photo.superimmo.com/nt0vfhg8grkzlgnr0bq8lspvei4s",
+   "https://photo.superimmo.com/n7abq281clgb35elbyl25kx6pvia"
+  ],
+  "description": "Annonce appartement location 26,26 m² 1 pièce à Saint-Denis Premium Immobilier vous présente à la location",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Superimmo",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0262 21 78 54",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-02T01:18+04:00"
+ },
+ {
   "id": "zimo-01a21eb0-4401-7a6f-80db-29d0e536cd9a",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/agreable-studio-meuble/01a21eb0-4401-7a6f-80db-29d0e536cd9a",
@@ -7239,56 +7383,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-31T08:58+04:00"
- },
- {
-  "id": "superimmo-onces-location-appartement-55m-sainte-clotilde-97490-x12jjav",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-55m-sainte-clotilde-97490-x12jjav",
-  "titre": "Location appartement 2 pièces 55,2 m² Sainte-Clotilde (97490)",
-  "prix": 696.0,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 55.2,
-  "meuble": null,
-  "photos": [
-   "https://photo.superimmo.com/8zlnqrj9amy2tst52q6cfv2xtfaz",
-   "https://photo.superimmo.com/1vaadhintmat6dcxvj11c4heabr0",
-   "https://photo.superimmo.com/qztgyjp091o8pw5di9pvyjv7dczm",
-   "https://photo.superimmo.com/cdf65aqbedgxda8lpiyagfrsiy4t",
-   "https://photo.superimmo.com/ay9mv98er1m95qjus53ckrboqs4h",
-   "https://photo.superimmo.com/ouxz4yiulu62ug0lnl9j1pjmolmp",
-   "https://photo.superimmo.com/nk9bpmc3045i0kn89n8ppaj74ko4",
-   "https://photo.superimmo.com/iagxxo10t1zv7tpcm93jieq4xpwm",
-   "https://photo.superimmo.com/ppnye1xegr1qq9e3s97vs0tcaabj",
-   "https://photo.superimmo.com/3jm0pb0x62s8sdpw2nex46xjxlz8",
-   "https://photo.superimmo.com/jxo74r9nezy0msqo7q46xuchpmda",
-   "https://photo.superimmo.com/vtctmab0kefhfyxpmbsfyh5uh0o1",
-   "https://photo.superimmo.com/ww4tqv227pp1e46mms0glbt2kn3y",
-   "https://photo.superimmo.com/5u9lmvdw4uk03kpf82bua4di2h40",
-   "https://photo.superimmo.com/vp4oay5wonbmuvpo969tofenh9zm"
-  ],
-  "description": "Annonce appartement location 55,2 m² 2 pièces à Sainte-Clotilde Premium Immobilier vous présente en location nue",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Superimmo",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0262 21 78 54",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/duplex-2-pieces-55-m2/01a20d8f-0a6e-73a1-b77a-4600bd05803d"
-   }
-  ],
-  "vu": "2026-11-24T21:53+04:00"
  },
  {
   "id": "ep-22829629",
@@ -7388,35 +7482,47 @@
   "vu": "2026-10-21T12:04+04:00"
  },
  {
-  "id": "zimo-01a2175f-b0a8-7bb8-800f-824da22d5f8c",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-1-piece-33-m2/01a2175f-b0a8-7bb8-800f-824da22d5f8c",
-  "titre": "Appartement 1 pièce 33 m²",
+  "id": "figaro-111352255",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111352255.html",
+  "titre": "Location  appartement 1 pièce 32.97 m² à Saint denis chaudron (97490), 700 €",
   "prix": 700.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
   "pieces": 1,
   "type": "Studio",
-  "surface": 33.0,
+  "surface": 32.97,
   "meuble": null,
   "photos": [
-   "https://img.e-xiste.com/utCcNa_Dw4F8cTwHR8g-WkqLPH2LTkQnTrXyOaK_zrM/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_248612fd-3726-44bb-bb45-dddcf30caff0.jpg"
+   "https://lh3.googleusercontent.com/4exUesf5hC7EiP2WnsXD4qHbAmRpNdn_-AZ0GDRpj3ZzHz8velYN_aTX4wEjy-x88bgnweiIIUhGrIiwFx5EFzsxwjloZsrqPT8noD8=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/uHr_nYG-j8p0Kt-PTRmVuNNUx-oF-94wkYZD620QVxOwX9hxXVnUpSL-aOxJAxL-Vrw0TEtWFIp4TGzPPn2bGDdgbLt-NJNMRCLZfSE=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/KNwjTU_k3rUyTBVjNpcGFxY2ii3K3DVpbOPiW27_w_WVAQ9FBr4gYwJrBNO9e_X_OHaiyBMfj_KhptlqVHpaA2X7sWmwGLGf3vJh=rw-w940-h605-l80"
   ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 33 m²",
-  "caracteristiques": [],
+  "description": "RUNIMMO vous propose en location un studio de 32,97 m2, situé à Sainte-Clotilde, rue Gaston deffere. Ce bien se compose d'une pièce principale lumineuse, donnant sur une vue mer et dégagée, un coin cuisine aménagée, une salle d'eau avec wc et une place de parking privative. Le petit + : un accès possible à la piscine de la résidence, une localisation idéale : proche des commerces et des commodités. Pour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 429 € TTC à la charge du locataire comprenant 99 € TTC pour l'état des lieux. Loyer de base 650 €/mois. Provision sur charges 50 €/mois, régularisation annuelle. Dépôt de garantie 650 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
+  "caracteristiques": [
+   "Parking",
+   "Piscine",
+   "Vue mer",
+   "Cuisine équipée"
+  ],
   "date": "",
-  "annonceur": "Pro · via leboncoin",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "",
+  "tel": "0692 26 92 05",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
-  "vu": "2026-11-27T13:44+04:00"
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-1-piece-33-m2/01a2175f-b0a8-7bb8-800f-824da22d5f8c"
+   }
+  ],
+  "vu": "2026-11-26T19:23+04:00"
  },
  {
   "id": "zimo-01a1ac3a-a1f3-7f6f-8eb3-c45565d12fa3",
@@ -7852,6 +7958,37 @@
   "vu": "2026-11-03T20:07+04:00"
  },
  {
+  "id": "zimo-01a232f2-bfe9-7b85-bff7-db9bbed95277",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/location-f2-sainte-marie/01a232f2-bfe9-7b85-bff7-db9bbed95277",
+  "titre": "Location F2 Sainte Marie",
+  "prix": 705.0,
+  "commune": "Sainte-Marie",
+  "quartier": "Sainte-Marie",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 33.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/xVP6LAW8pcr39pSHaSRFyr7leTUPDTwqwyGgKSfmZEE/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_05af4271-4dd7-4d3a-9ff5-5a4f9e900e5b.jpg"
+  ],
+  "description": "Location T2 Sainte-Marie (974) 2 pièces 33 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-02T01:18+04:00"
+ },
+ {
   "id": "zimo-01a217e8-4ee0-77e4-ae19-9dcf565e571e",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/appartement-2-pieces-52-m2/01a217e8-4ee0-77e4-ae19-9dcf565e571e",
@@ -7883,30 +8020,28 @@
   "vu": "2026-11-27T13:44+04:00"
  },
  {
-  "id": "ep-22843763",
-  "source": "EntreParticuliers",
-  "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-2-pieces-52-m2/ref-22843763",
-  "titre": "Appartement 2 pièces 52 m² — Saint-Denis",
+  "id": "figaro-111510655",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111510655.html",
+  "titre": "Location meublée appartement 2 pièces 52.01 m² à Saint denis chaudron (97490), 707 €",
   "prix": 707.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
   "pieces": 2,
   "type": "T2",
-  "surface": 52.0,
+  "surface": 52.01,
   "meuble": true,
   "photos": [
-   "https://www.entreparticuliers.com/media/epc-photos/photo_b83f51ef-4970-4b7b-9457-5ed23d5a688a.jpg"
+   "https://lh3.googleusercontent.com/EEf2g9lFEi-7K6chXkcjNCVkLnyMYpqmScGEJcn1vJ7yvoIk58WBu2NirR2wEyXcGqZsZbGJZ7CAPeQDJh24ARNrbG1gICthmKj5=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/Bn37h0tILM1OjgeEWlAN_ZW1iOZhlZ9U-WDWWLzk3u03MIcCzYvTKK263f-4cV8EMmEyh0mez_pqHgqxYfSoUqBwaXXMuj5boUxGaGU=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/CYIUUvtENsFs6L_V_E7wfB2ispWfQKPPZhHnlmu9PDODL-r1vwQ1L0JpcPgJuaE3wNJgOShMVsnO0QVqiSoeSDGMWGiMJm2_j1FZ=rw-w940-h605-l80"
   ],
-  "description": "T2 meublé à louer à Saint-Denis\nEmplacement idéal dans le Nord de\nl'île de La Réunion !\nDisponible immédiatement\nNous vous proposons en exclusivité ce superbe appartement T2\nen RDC de 59.36 m2 total (52.01 m2 loi Carrez)\nEntièrement meublé & équipé.\nIl ne manque rien pour vous installer\nconfortablement !\nNombreuses commodités à proximité dont:\n- À 2 min des axes rapides\n- A 5 min de la faculté de SAINT DENIS\nComposition du bien :\n- Cuisine entièrement équipée\n- Séjour spacieux\n- Salle de bain / WC\n- Chambre climatisé avec placard intégré\n- Terrasse donnant sur l'arrière de la résidence\n- Une place de parking sécurisée et privée\nLoyer : 705.89 EUR / mois Charges comprises*\n*Internet,Eau & Électricité : non inclus\nProvisions sur charges : 45EUR / mois\n(charges de copropriété)\nLoyer Hors Charges: 661.89EUR / mois\nHonoraires d'agence : 682.37 EUR TTC\n(incluant 157.59 EUR TTC pour l'état des lieux)\nDépôt de garantie : 1 200 EUR\nSoit 2 mois de loyer hors charges\nRéf. annonce : LAP1030007014\nMandat exclusif no _6727_\nInfos & réservations, Contactez :\nM. KRAFT Yannick\nConseiller Winkey Immobilier\nRSAC Saint-Denis No 879 118 289\nDate de construction : 2007\nNon soumis au DPE\nAssainissement : Tout à l'égout\nConsommation énergie primaire : Non communiquée.\nConsommation énergie finale : Non communiquée.\nCette annonce vous est proposée par - EI - NoRSAC: 879 118 289, Enregistré à Greffe du tribunal de commerce de La présente annonce immobilière a été rédigée sous la responsabilité éditoriale de l'agent mandataire.  ément à l'article l.561-5 et suivants du code monétaire et financier, il vous sera demandé de nous présenter une pièce d'identité avant chaque visite. - Annonce rédigée et publiée par un Agent Mandataire -",
+  "description": "T2 meublé à louer à Saint-Denis\n\nEmplacement idéal dans le Nord de\nl'île de La Réunion !\n\nDisponible immédiatement\n\nNous vous proposons en exclusivité ce superbe appartement T2\nen RDC de 59.36 m2 total (52.01 m2 loi Carrez)\n\nEntièrement meublé & équipé.\nIl ne manque rien pour vous installer\nconforta",
   "caracteristiques": [
-   "Meublé",
-   "Varangue / balcon",
-   "Parking",
-   "Climatisation",
-   "Résidence sécurisée"
+   "Meublé"
   ],
   "date": "",
-  "annonceur": "Particulier",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
@@ -7916,7 +8051,12 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "EntreParticuliers",
+    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-2-pieces-52-m2/ref-22843763"
+   }
+  ],
   "vu": "2026-11-26T19:23+04:00"
  },
  {
@@ -8168,6 +8308,43 @@
    }
   ],
   "vu": "2026-11-25T17:04+04:00"
+ },
+ {
+  "id": "figaro-111375711",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111375711.html",
+  "titre": "Location  appartement 1 pièce 29 m² à Saint-Denis (97400), 730 €",
+  "prix": 730.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 29.0,
+  "meuble": true,
+  "photos": [
+   "https://lh3.googleusercontent.com/jZ1rUOHXNrcvWlmA1DnZwaYibKuLDVkPX7utW8G-SGdT_vLDZjWZODvnoldxiLPwfsD9wRqHiopa8b8w77Lp3mtKKC3L2CRs9pRxOg=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/3u0ZgZHYWb-pFntGSl30-BzOsbXfgK-7c8TMQTci48gt9Z4jKpUe_NJge1zxgmJPJ6DmAkd41qeHMZwhNrhrOlaLAho8JIifx92j=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/dltRBA7fkPBJwWnVhkJA5r8R1OGrLBHtVm0qL3bDGp-JIABYUoLj9aAyh-Ok31Okl_WztPxoXa-Cr3qaNhgdT1JALfzDq-yabpGZxg=rw-w940-h605-l80"
+  ],
+  "description": "Mandat no 4419\nRUN INVEST vous propose à la location ce studio meublé situé à Saint-Denis, au sein de la résidence Botania.\nSitué au premier étage, cet appartement dispose d'une surface habitable de 29,52 m².\nLe logement se compose d'une pièce de vie avec coin cuisine ainsi que d'une salle de bains avec baignoire et WC.\nÀ l'extérieur, vous profiterez d'une varangue de 2,37 m² permettant d'aménager un petit espace détente.\nDes places de stationnement non attitrées sont également disponibles au sein de la résidence.\nLoyer : 730 EUR / mois charges comprises, dont 50 EUR de provision sur charges.\nDépôt de garantie : 680 EUR, correspondant à un mois de loyer hors charges.\nHonoraires à la charge du locataire : 383,76 EUR TTC, comprenant les visites, la constitution du dossier et la rédaction du bail (10 EUR / m2 de surface habitable), ainsi que l'établissement de l'état des lieux d'entrée (3 EUR / m2 de surface habitable), conformément à la réglementation applicable.\nPour tout renseignement complémentaire ou pour organiser une visite, contactez RUN INVEST au 02 62 46 90 26.\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.Informations LOI ALUR :\nDépôt de garantie : 680 €. Surface (arrondie) : 29 m². (gedeon_90742_34265016)",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Parking"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0262 46 90 26",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-28T06:45+04:00"
  },
  {
   "id": "zimo-01a152cd-c740-7666-bde6-114b192f5824",
