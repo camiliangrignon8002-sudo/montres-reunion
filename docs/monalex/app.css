@@ -1467,3 +1467,9 @@ html.leger .em-shine::after{display:none!important}
 .em-couronne{height:44px!important}
 @media (max-width:640px){.em-couronne{height:36px!important}}
 .ov-foot img,.cp-foot img{height:auto;max-width:120px}
+
+/* En-tête qui se cache en descendant et revient en remontant */
+.top{transition:transform .35s cubic-bezier(.2,.7,.2,1),background .3s!important;will-change:transform}
+body.cache-top .top{transform:translate3d(0,-100%,0)}
+.zones-bar{transition:top .35s cubic-bezier(.2,.7,.2,1)}
+body.cache-top .zones-bar{top:0!important}

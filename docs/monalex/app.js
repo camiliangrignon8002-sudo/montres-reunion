@@ -1661,7 +1661,16 @@ async function start() {
       const pt = Math.min(1, p * 1.5);
       txt.style.opacity = (1 - pt).toFixed(3); txt.style.transform = `translate3d(${(-pt * 2).toFixed(2)}vw,${(-pt * 14).toFixed(2)}vh,0)`;
     };
-    addEventListener("scroll", () => { if (!tic) { tic = true; requestAnimationFrame(fondu); } }, { passive: true }); fondu(); }
+    addEventListener("scroll", () => { if (!tic) { tic = true; requestAnimationFrame(fondu); } }, { passive: true }); fondu();
+    // l'en-tête disparaît quand on descend, réapparaît dès qu'on remonte
+    let dernier = scrollY, ticH = false;
+    addEventListener("scroll", () => { if (ticH) return; ticH = true; requestAnimationFrame(() => {
+      ticH = false; const y = scrollY, d = y - dernier;
+      if (y < 90) document.body.classList.remove("cache-top");
+      else if (d > 6) document.body.classList.add("cache-top");
+      else if (d < -6) document.body.classList.remove("cache-top");
+      if (Math.abs(d) > 6 || y < 90) dernier = y;
+    }); }, { passive: true }); }
   vitrineAccueil();
   $("#annee").textContent = new Date().getFullYear();
   $("#searchEmblem").innerHTML = $("#homeLink").innerHTML;
