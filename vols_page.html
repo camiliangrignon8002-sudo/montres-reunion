@@ -659,7 +659,19 @@ function liste() {
 function meilleur() {
   const l = trier(filtres(true));
   const b = $("#meilleur");
-  if (!l.length) { b.hidden = true; return; }
+  if (!l.length) {
+    // rien dans ce sens (relevé en cours ou filtres trop serrés) : le bloc reste là et montre
+    // le moins cher de l'autre sens, un toucher pour y aller
+    const autre = F.sens === "aller" ? "retour" : "aller";
+    const w = VOLS.filter(x => sensDe(x) === autre && x.jour >= F.depuis).map(x => Object.assign(x, {_t: calcul(x).total}))
+      .sort((x, y) => x._t - y._t)[0];
+    const vide = !VOLS.some(base);
+    b.hidden = false;
+    b.innerHTML = `<svg class="ic" style="width:34px;height:34px"><use href="#i-avion"/></svg><span style="flex:1"><small>${vide ? "Vols " + (F.sens === "aller" ? "France → La Réunion" : "La Réunion → France") + " : relevé en cours, les prix arrivent d'ici 1 heure" : "Aucun vol avec ces filtres"}</small>` +
+      (w ? `<b style="font-size:17px">Le moins cher ${autre === "aller" ? "France → La Réunion" : "La Réunion → France"} : ${esc(dateLongue(w.jour))} · ${esc(court(w.de))} → ${esc(court(vers(w)))}</b><small>${esc(w.compagnie)} ${esc(w.num)} · toucher pour voir</small></span><span class="gros">${euros(w._t)}</span>` : `</span>`);
+    b.onclick = w ? () => { F.sens = autre; F.jour = null; moisCal = null; enregistrer(); nbAffiches = 30; tout(); window.scrollTo({top: 0, behavior: "smooth"}); } : null;
+    return;
+  }
   const v = l.slice().sort((a, b) => a._t - b._t)[0];
   b.hidden = false;
   b.innerHTML = `<svg class="ic" style="width:34px;height:34px"><use href="#i-avion"/></svg><span style="flex:1"><small>Le moins cher${F.mois !== "tous" ? " en " + MOIS[+F.mois.slice(5) - 1] : " à partir du " + esc(dateLongue(F.depuis))}</small><b style="font-size:17px">${esc(dateLongue(v.jour))} · ${esc(v.dep)} · ${esc(court(v.de))} → ${esc(court(vers(v)))}</b><small>${esc(v.compagnie)} ${esc(v.num)}</small></span><span class="gros">${euros(v._t)}</span>`;
