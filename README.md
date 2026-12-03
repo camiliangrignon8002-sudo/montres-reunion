@@ -104,13 +104,13 @@ version la moins chère. Pour Microstor et ParuVendu, la carte montre la commune
 
 ---
 
-# ✈️ Vols 974 – vols directs France → La Réunion
+# ✈️ Vols 974 – vols directs La Réunion ⇄ France
 
 Appli : https://camiliangrignon8002-sudo.github.io/montres-reunion/vols/
 
-**Toutes les 2 heures, jour et nuit**, GitHub relève sur **Google Flights** les **vols sans escale** de la France
-vers La Réunion (Saint-Denis Roland-Garros), **aller simple**, sur toutes les compagnies (Air France, Air Austral,
-Corsair, French bee…), jour par jour sur environ 11 mois, au départ de Paris-CDG, Paris-Orly, Lyon, Marseille,
+**Toutes les 2 heures, jour et nuit**, GitHub relève sur **Google Flights** les **vols sans escale** entre La Réunion
+(Saint-Denis Roland-Garros) et la France, **dans les deux sens** (Réunion → France et France → Réunion), **aller simple**, sur toutes les compagnies (Air France, Air Austral,
+Corsair, French bee…), jour par jour sur environ 11 mois, avec Paris-CDG, Paris-Orly, Lyon, Marseille,
 Bordeaux, Toulouse, Nantes, Montpellier, Nice, Lille et Strasbourg. Les prix demandés comprennent
 **1 valise en soute et 1 valise cabine** par personne.
 
@@ -118,8 +118,10 @@ Bordeaux, Toulouse, Nantes, Montpellier, Nice, Lille et Strasbourg. Les prix dem
   et la baisse ou la hausse depuis le relevé précédent.
 - **Qui part ?** : âge de chaque voyageur (adulte, enfant 2-11 ans, bébé), valises en plus, animaux (chat, chien,
   poids : cabine jusqu'à 8 kg avec le sac, soute au-delà). L'appli calcule le **prix total** pour tout le groupe.
-- **French bee** est la compagnie affichée par défaut (puce « Toutes » pour voir les autres).
-- **Calendrier** des prix (vert = moins cher), « le moins cher » en haut, filtres départ, compagnie, mois,
+- Choix du **sens** en haut (La Réunion → France par défaut) et date **« Vols à partir du »** (16 décembre par défaut).
+- **Le meilleur prix de chaque compagnie** : le vol le moins cher de chaque compagnie, du moins cher au plus cher
+  (toucher une compagnie pour ne voir qu'elle).
+- **Calendrier** des prix (vert = moins cher), « le moins cher » en haut, filtres aéroport en France, compagnie, mois,
   heure de départ, tri par prix, date, heure ou durée.
 - **Favoris** (cœur) et **panier** (total des vols choisis), gardés sur le téléphone. **Actualiser** avec le bouton
   ou en tirant la page vers le bas.

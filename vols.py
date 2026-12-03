@@ -1,7 +1,8 @@
-"""Vols directs France → La Réunion (aller simple), les moins chers, avec 1 bagage en soute et 1 bagage cabine.
+"""Vols directs entre la France et La Réunion, dans les deux sens (aller simple), les moins chers,
+avec 1 bagage en soute et 1 bagage cabine.
 
-Interroge Google Flights (via fast-flights) jour par jour, pour chaque aéroport français qui a des vols
-sans escale vers Roland-Garros (RUN), toutes compagnies confondues. Les prix demandés comprennent les frais
+Interroge Google Flights (via fast-flights) jour par jour, pour chaque aéroport français, dans les deux sens :
+France → Roland-Garros (RUN) et Roland-Garros → France, vols sans escale, toutes compagnies confondues. Les prix demandés comprennent les frais
 estimés d'un bagage en soute et d'un bagage cabine, pour 1 adulte : l'appli calcule ensuite le total selon les
 voyageurs, leurs âges, les bagages en plus et les animaux.
 
@@ -28,13 +29,15 @@ CACHE_FILE = ROOT / "data" / "vols_cache.json"
 OUT_DIR = ROOT / "docs" / "vols"
 REUNION = timezone(timedelta(hours=4))
 
-ARRIVEE = "RUN"  # Saint-Denis Roland-Garros
-DEPARTS = {
+REUNION_AERO = "RUN"  # Saint-Denis Roland-Garros
+DEPARTS = {  # aéroports français
     "CDG": "Paris-Charles-de-Gaulle", "ORY": "Paris-Orly",
     "LYS": "Lyon", "MRS": "Marseille", "BOD": "Bordeaux", "TLS": "Toulouse", "NTE": "Nantes",
     "MPL": "Montpellier", "NCE": "Nice", "LIL": "Lille", "SXB": "Strasbourg",
 }
 PARIS = {"CDG", "ORY"}  # vols tous les jours : relus plus souvent
+# chaque trajet : (départ, arrivée) ; d'abord France → Réunion, puis Réunion → France
+TRAJETS = [(a, REUNION_AERO) for a in DEPARTS] + [(REUNION_AERO, a) for a in DEPARTS]
 JOURS = int(os.environ.get("JOURS", "330"))                 # les compagnies vendent environ 11 mois à l'avance
 REQUETES_MAX = int(os.environ.get("REQUETES_MAX", "1500"))   # questions à Google par passage
 DUREE_MAX = int(os.environ.get("DUREE_MAX", "35")) * 60     # secondes
@@ -71,9 +74,9 @@ class PageIllisible(Exception):
 
 # ---------------------------------------------------------------- lecture de Google Flights
 
-def requete(aeroport, jour):
+def requete(de, vers, jour):
     return create_query(
-        flights=[FlightQuery(date=jour, from_airport=aeroport, to_airport=ARRIVEE, max_stops=0)],
+        flights=[FlightQuery(date=jour, from_airport=de, to_airport=vers, max_stops=0)],
         trip="one-way", seat="economy", passengers=Passengers(adults=1),
         language="fr", currency="EUR", carry_on_bags=1, checked_bags=1)
 
@@ -89,7 +92,7 @@ def jour_iso(valeur):
     return f"{a:04d}-{m:02d}-{j:02d}"
 
 
-def lire_page(page, aeroport):
+def lire_page(page, de, vers):
     script = LexborHTMLParser(page).css_first(r"script.ds\:1")
     if script is None:
         titre = LexborHTMLParser(page).css_first("title")
@@ -113,7 +116,7 @@ def lire_page(page, aeroport):
             continue
         for k in bloc[0]:
             try:
-                vol = lire_vol(k, aeroport, noms)
+                vol = lire_vol(k, de, vers, noms)
             except (IndexError, TypeError, ValueError, KeyError):
                 continue
             if vol and (vol["num"] not in vols or vol["prix"] < vols[vol["num"]]["prix"]):
@@ -121,13 +124,13 @@ def lire_page(page, aeroport):
     return sorted(vols.values(), key=lambda v: (v["prix"], v["dep"]))
 
 
-def lire_vol(k, aeroport, noms):
+def lire_vol(k, de, vers, noms):
     itineraire, prix = k[0], k[1][0][1]
     segments = itineraire[2]
     if len(segments) != 1 or not prix:
         return None  # pas un vol direct, ou pas de prix
     s = segments[0]
-    if s[3] != aeroport or s[6] != ARRIVEE:
+    if s[3] != de or s[6] != vers:
         return None
     code, numero = "", ""
     if isinstance(s[22], list) and s[22]:
@@ -140,22 +143,23 @@ def lire_vol(k, aeroport, noms):
     return {
         "cie": code, "compagnie": nom,
         "num": f"{code} {numero}".strip() if numero else f"{nom} {heure(s[8])}",
-        "de": aeroport, "jour": jour_iso(s[20]), "dep": heure(s[8]),
+        "de": de, "vers": vers, "jour": jour_iso(s[20]), "dep": heure(s[8]),
         "jarr": jour_iso(s[21]), "arr": heure(s[10]), "duree": s[11], "avion": s[17] or "",
         "prix": int(prix),
     }
 
 
-def chercher(aeroport, jour):
-    page = fetch_flights_html(requete(aeroport, jour))
-    return lire_page(page, aeroport)
+def chercher(de, vers, jour):
+    page = fetch_flights_html(requete(de, vers, jour))
+    return lire_page(page, de, vers)
 
 
 # ---------------------------------------------------------------- calendrier à relire
 
 def importance(cle, entree, maintenant, aujourdhui):
     """Plus c'est grand, plus il faut relire ce jour. Au-dessus de 1, il est temps."""
-    aeroport, jour = cle.split("|")
+    trajet, jour = cle.split("|")
+    aeroport = francais(trajet)
     dans = (date.fromisoformat(jour) - aujourdhui).days
     if entree is None:  # jamais lu : Paris d'abord, les dates proches d'abord
         return 1000 + (500 if aeroport in PARIS else 0) - dans
@@ -169,8 +173,14 @@ def importance(cle, entree, maintenant, aujourdhui):
     return age / intervalle
 
 
+def francais(trajet):
+    """L'aéroport français d'un trajet « CDG-RUN » ou « RUN-CDG »."""
+    de, vers = trajet.split("-")
+    return vers if de == REUNION_AERO else de
+
+
 def a_relire(cache, maintenant, aujourdhui):
-    cles = [f"{a}|{aujourdhui + timedelta(days=d)}" for a in DEPARTS for d in range(1, JOURS + 1)]
+    cles = [f"{de}-{vers}|{aujourdhui + timedelta(days=d)}" for de, vers in TRAJETS for d in range(1, JOURS + 1)]
     notes = [(importance(c, cache.get(c), maintenant, aujourdhui), c) for c in cles]
     return [c for n, c in sorted(notes, reverse=True) if n >= 1][:REQUETES_MAX]
 
@@ -182,9 +192,9 @@ def relire(cache, cles, maintenant):
     def une(cle):
         if time.monotonic() - debut > DUREE_MAX or etat["suite"] >= ERREURS_MAX:
             return
-        aeroport, jour = cle.split("|")
+        trajet, jour = cle.split("|")
         try:
-            vols = chercher(aeroport, jour)
+            vols = chercher(*trajet.split("-"), jour)
         except Exception as e:
             with verrou:
                 etat["erreurs"] += 1
@@ -220,8 +230,14 @@ def main():
     maintenant = datetime.now(timezone.utc)
     aujourdhui = datetime.now(REUNION).date()
     cache = json.loads(CACHE_FILE.read_text()) if CACHE_FILE.exists() else {}
-    # on oublie les jours passés
-    cache = {c: e for c, e in cache.items() if c.split("|")[1] > str(aujourdhui) and c.split("|")[0] in DEPARTS}
+    # anciennes clés « CDG|jour » (France → Réunion seulement) : elles deviennent « CDG-RUN|jour »
+    cache = {(c if "-" in c.split("|")[0] else c.replace("|", f"-{REUNION_AERO}|", 1)): e for c, e in cache.items()}
+    for cle, e in cache.items():
+        for v in e["vols"]:
+            v.setdefault("vers", cle.split("|")[0].split("-")[1])
+    # on oublie les jours passés et les trajets qui ne sont plus suivis
+    suivis = {f"{de}-{vers}" for de, vers in TRAJETS}
+    cache = {c: e for c, e in cache.items() if c.split("|")[1] > str(aujourdhui) and c.split("|")[0] in suivis}
     cles = a_relire(cache, maintenant, aujourdhui)
     print(f"{len(cles)} jours à relire")
     etat = relire(cache, cles, maintenant)
@@ -230,8 +246,8 @@ def main():
 
     vols, couverture = [], {}
     for cle, entree in cache.items():
-        aeroport, jour = cle.split("|")
-        c = couverture.setdefault(aeroport, {"lus": 0, "vols": 0})
+        trajet, jour = cle.split("|")
+        c = couverture.setdefault(trajet, {"lus": 0, "vols": 0})
         if not entree.get("erreur") or entree["vols"]:
             c["lus"] += 1
         for v in entree["vols"]:
@@ -243,9 +259,9 @@ def main():
         sys.exit(1)
     par = {}
     for v in vols:
-        par[(v["de"], v["compagnie"])] = par.get((v["de"], v["compagnie"]), 0) + 1
-    for (a, c), n in sorted(par.items()):
-        print(f"  {a} {c:14} {n} vols")
+        par[(v["de"], v["vers"], v["compagnie"])] = par.get((v["de"], v["vers"], v["compagnie"]), 0) + 1
+    for (de, vers, c), n in sorted(par.items()):
+        print(f"  {de} → {vers} {c:14} {n} vols")
 
     vues = {v["cie"] or v["compagnie"] for v in vols}
     compagnies = {code: {**PAR_DEFAUT, **regles} for code, regles in COMPAGNIES.items()}
@@ -256,8 +272,8 @@ def main():
     jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
     maj = f"{jours[local.weekday()]} {local:%d/%m à %Hh%M} (heure de La Réunion)"
     donnees = {
-        "maj": maj, "maj_iso": maintenant.isoformat(timespec="minutes"), "arrivee": ARRIVEE,
-        "aeroports": DEPARTS, "jours": JOURS,
+        "maj": maj, "maj_iso": maintenant.isoformat(timespec="minutes"), "reunion": REUNION_AERO,
+        "aeroports": {**DEPARTS, REUNION_AERO: "Saint-Denis Roland-Garros"}, "jours": JOURS,
         "compagnies": {c: r for c, r in compagnies.items() if c in vues or c in COMPAGNIES},
         "couverture": {a: {**c, "total": JOURS} for a, c in couverture.items()},
         "vols": vols,

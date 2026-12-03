@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>La Réunion en famille</title>
-<meta name="description" content="Les vols directs les moins chers de la France vers La Réunion, aller simple, avec une valise en soute et une valise cabine.">
+<meta name="description" content="Les vols directs les moins chers entre La Réunion et la France, dans les deux sens, aller simple, avec une valise en soute et une valise cabine.">
 <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -75,6 +75,22 @@ h1{font-size:32px;line-height:1.1;margin:4px 0 6px;letter-spacing:-.02em}
 .inclus span{font-size:13px;background:var(--vert-doux);color:var(--vert);border-radius:999px;padding:4px 10px;font-weight:600}
 
 /* Le moins cher */
+/* Sens du voyage et date de départ */
+.sens{display:flex;background:var(--champ);border-radius:14px;padding:4px;gap:4px;margin:0 0 12px}
+.sens button{flex:1;border:0;background:none;border-radius:10px;padding:10px 6px;font-size:15px;font-weight:600;color:var(--doux)}
+.sens button.on{background:var(--carte);color:var(--texte);box-shadow:var(--ombre)}
+.depuis{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:600}
+.depuis input{border:0;background:var(--champ);border-radius:10px;padding:9px 10px;font-size:16px}
+/* Meilleur prix de chaque compagnie */
+.ligne-cie{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;padding:10px 0;text-align:left;border-top:.5px solid var(--ligne)}
+.ligne-cie:first-of-type{border-top:0}
+.ligne-cie i{width:6px;align-self:stretch;border-radius:3px;flex:none}
+.ligne-cie .txt{flex:1;min-width:0}
+.ligne-cie .txt b{display:block;font-size:16px}
+.ligne-cie .txt span{color:var(--doux);font-size:13px}
+.ligne-cie .p{font-size:19px;font-weight:700;white-space:nowrap}
+.ligne-cie.on .txt b{color:var(--bleu)}
+.ligne-cie.top .p{color:var(--bleu)}
 .meilleur{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#0a84ff,#30b0c7);color:#fff;border-radius:var(--r);padding:16px;margin:0 0 14px;box-shadow:var(--ombre);border:0;width:100%;text-align:left}
 .meilleur .gros{font-size:30px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
 .meilleur small{display:block;opacity:.9;font-size:14px}
@@ -318,7 +334,11 @@ h1{font-size:32px;line-height:1.1;margin:4px 0 6px;letter-spacing:-.02em}
 </header>
 
 <main class="page">
-  <h1>France → La Réunion</h1>
+  <h1 id="titre">La Réunion → France</h1>
+  <div class="sens" id="f-sens">
+    <button data-sens="retour">La Réunion → France</button>
+    <button data-sens="aller">France → La Réunion</button>
+  </div>
   <p class="sous">Vols directs, aller simple, toutes compagnies. Les prix comprennent <b>1 valise en soute et 1 valise cabine</b> par personne.<br><span class="maj">Relevé : <span id="maj">jeudi 03/12 à 02h02 (heure de La Réunion)</span></span></p>
 
   <section class="bloc">
@@ -330,9 +350,18 @@ h1{font-size:32px;line-height:1.1;margin:4px 0 6px;letter-spacing:-.02em}
     <div class="inclus"><span>✓ Sans escale</span><span>✓ Valise soute 23 kg</span><span>✓ Valise cabine</span><span>✓ Aller simple</span></div>
   </section>
 
+  <section class="bloc">
+    <label class="depuis">Vols à partir du <input type="date" id="f-depuis"></label>
+  </section>
+
   <button class="meilleur" id="meilleur" hidden></button>
 
-  <div class="titre-puces">Départ</div>
+  <section class="bloc" id="par-cie" hidden>
+    <h2>Le meilleur prix de chaque compagnie</h2>
+    <div id="liste-cies"></div>
+  </section>
+
+  <div class="titre-puces">Aéroport en France</div>
   <div class="puces" id="f-depart"></div>
   <div class="titre-puces">Compagnie</div>
   <div class="puces" id="f-cie"></div>
@@ -414,9 +443,14 @@ let animaux = lire("vols974:animaux", []);
 let favoris = lire("vols974:favoris", {});
 let panier = lire("vols974:panier", {});
 // French bee est la compagnie choisie par défaut (v: 2 = réglages enregistrés après ce choix)
+// v: 3 = réglages enregistrés depuis l'ajout des deux sens : on repart sur toutes les compagnies,
+// le sens Réunion → France et les vols à partir du 16 décembre
 const anciens = lire("vols974:filtres", {});
-if (!anciens.v) anciens.cie = "BF";
-const F = Object.assign({depart: "tous", cie: "BF", mois: "tous", moment: "tous", jour: null, tri: "prix"}, anciens, {v: 2});
+if ((anciens.v || 0) < 3) Object.assign(anciens, {cie: "toutes", sens: "retour", depuis: "2026-12-16", mois: "tous"});
+const F = Object.assign({depart: "tous", cie: "toutes", mois: "tous", moment: "tous", jour: null, tri: "prix", sens: "retour", depuis: "2026-12-16"},
+  anciens, {v: 3});
+const aujourdhui = () => new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 10);  // date à La Réunion
+if (!F.depuis || F.depuis < aujourdhui()) F.depuis = aujourdhui() > "2026-12-16" ? aujourdhui() : "2026-12-16";
 F.jour = null;
 let nbAffiches = 30, moisCal = null;
 
@@ -468,7 +502,7 @@ function pb() {
 function lienGoogle(v) {
   const aero = code => { const m = pb(); m.texte(2, code); return m.o; };
   const vol = pb();
-  vol.texte(2, v.jour); vol.nombre(5, 0); vol.octets(13, aero(v.de)); vol.octets(14, aero("RUN"));
+  vol.texte(2, v.jour); vol.nombre(5, 0); vol.octets(13, aero(v.de)); vol.octets(14, aero(vers(v)));
   const cats = voyageurs.map(p => categorie(Number(p.age)));
   let adultes = cats.filter(c => c === "adulte").length;
   const passagers = cats.map(c => c === "adulte" ? 1 : c === "enfant" ? 2 : (adultes-- > 0 ? 4 : 3)).slice(0, 9);
@@ -483,7 +517,15 @@ function lienGoogle(v) {
 
 function dateLongue(j) { const d = new Date(j + "T12:00:00"); return d.toLocaleDateString("fr-FR", {weekday: "short", day: "numeric", month: "short"}); }
 function duree(m) { return `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}`; }
-function nomAero(c) { return D.aeroports[c] || c; }
+function nomAero(c) { return D.aeroports[c] || (c === "RUN" ? "Saint-Denis Roland-Garros" : c); }
+// les vols relevés avant l'ajout du retour n'ont pas « vers » : ce sont des France → Réunion
+function vers(v) { return v.vers || "RUN"; }
+function sensDe(v) { return vers(v) === "RUN" ? "aller" : "retour"; }
+function aeroFr(v) { return sensDe(v) === "aller" ? v.de : vers(v); }
+function court(c) { return {ORY: "Orly", CDG: "Roissy CDG", RUN: "La Réunion"}[c] || nomAero(c); }
+// sens choisi et date de départ minimale : la base de tous les affichages
+function base(v) { return sensDe(v) === F.sens && v.jour >= F.depuis; }
+function enregistrer() { ecrire("vols974:filtres", {...F, jour: null}); }
 
 function carteVol(v, opts = {}) {
   const r = regles(v), c = calcul(v), id = v.id;
@@ -501,9 +543,9 @@ function carteVol(v, opts = {}) {
       <div class="trajet">
         <div><div class="h">${esc(v.dep)}</div><div class="a">${esc(v.de)}</div></div>
         <div class="milieu">${duree(v.duree)}<hr>sans escale</div>
-        <div style="text-align:right"><div class="h">${esc(v.arr)}${plus1}</div><div class="a">RUN</div></div>
+        <div style="text-align:right"><div class="h">${esc(v.arr)}${plus1}</div><div class="a">${esc(vers(v))}</div></div>
       </div>
-      <div class="infos">${esc(nomAero(v.de))} → Saint-Denis Roland-Garros${v.avion ? " · " + esc(v.avion) : ""}</div>
+      <div class="infos">${esc(nomAero(v.de))} → ${esc(nomAero(vers(v)))}${v.avion ? " · " + esc(v.avion) : ""}</div>
       ${c.alertes.map(a => `<div class="alerte">${esc(a)}</div>`).join("")}
       ${opts.disparu ? `<div class="alerte">Ce vol n'apparaît plus dans le dernier relevé : il est peut-être complet ou son prix a changé.</div>` : ""}
       <div class="actions">
@@ -519,10 +561,11 @@ function carteVol(v, opts = {}) {
   </article>`;
 }
 
-function filtres(sansJour) {
+function filtres(sansJour, sansCie) {
   return VOLS.filter(v => {
-    if (F.depart === "paris" ? !["CDG", "ORY"].includes(v.de) : F.depart !== "tous" && v.de !== F.depart) return false;
-    if (F.cie !== "toutes" && (v.cie || v.compagnie) !== F.cie) return false;
+    if (!base(v)) return false;
+    if (F.depart === "paris" ? !["CDG", "ORY"].includes(aeroFr(v)) : F.depart !== "tous" && aeroFr(v) !== F.depart) return false;
+    if (!sansCie && F.cie !== "toutes" && (v.cie || v.compagnie) !== F.cie) return false;
     if (F.mois !== "tous" && v.jour.slice(0, 7) !== F.mois) return false;
     if (F.moment !== "tous") { const [, a, b] = MOMENTS[F.moment], h = parseInt(v.dep); if (h < a || h >= b) return false; }
     if (!sansJour && F.jour && v.jour !== F.jour) return false;
@@ -536,21 +579,22 @@ function puces(id, options, cle) {
     const b = e.target.closest(".puce"); if (!b) return;
     F[cle] = b.dataset.val; F.jour = null;
     if (cle === "mois" && F.mois !== "tous") moisCal = F.mois;
-    ecrire("vols974:filtres", {...F, jour: null}); nbAffiches = 30; tout();
+    enregistrer(); nbAffiches = 30; tout();
   };
 }
 
 function construirePuces() {
-  const deps = [...new Set(VOLS.map(v => v.de))].sort((a, b) => (["CDG", "ORY"].includes(b) - ["CDG", "ORY"].includes(a)) || a.localeCompare(b));
+  const dispo = VOLS.filter(base);
+  const deps = [...new Set(dispo.map(aeroFr))].sort((a, b) => (["CDG", "ORY"].includes(b) - ["CDG", "ORY"].includes(a)) || a.localeCompare(b));
   const optsDep = [["tous", "Tous"]];
   if (deps.includes("CDG") && deps.includes("ORY")) optsDep.push(["paris", "Paris (CDG + Orly)"]);
   deps.forEach(d => optsDep.push([d, nomAero(d)]));
   if (!optsDep.some(o => o[0] === F.depart)) F.depart = "tous";
   puces("#f-depart", optsDep, "depart");
-  const cies = [...new Set(VOLS.map(v => v.cie || v.compagnie))].sort((x, y) => (y === "BF") - (x === "BF"));
+  const cies = [...new Set(dispo.map(v => v.cie || v.compagnie))];
   if (!cies.includes(F.cie)) F.cie = "toutes";
   puces("#f-cie", [["toutes", "Toutes"], ...cies.map(c => [c, (D.compagnies[c] || {}).nom || c])], "cie");
-  const mois = [...new Set(VOLS.map(v => v.jour.slice(0, 7)))].sort();
+  const mois = [...new Set(dispo.map(v => v.jour.slice(0, 7)))].sort();
   if (!mois.includes(F.mois)) F.mois = "tous";
   puces("#f-mois", [["tous", "Tous"], ...mois.map(m => [m, MOIS[+m.slice(5) - 1] + " " + m.slice(0, 4)])], "mois");
   puces("#f-moment", [["tous", "Toute la journée"], ...Object.entries(MOMENTS).map(([k, [t, a, b]]) => [k, `${t} (${a}h-${b}h)`])], "moment");
@@ -560,7 +604,7 @@ function calendrier() {
   const liste = filtres(true);
   const parJour = {};
   liste.forEach(v => { const t = calcul(v).total; if (!(v.jour in parJour) || t < parJour[v.jour]) parJour[v.jour] = t; });
-  const mois = [...new Set(VOLS.map(v => v.jour.slice(0, 7)))].sort();
+  const mois = [...new Set(VOLS.filter(base).map(v => v.jour.slice(0, 7)))].sort();
   if (!mois.length) { $("#bloc-cal").hidden = true; return; }
   $("#bloc-cal").hidden = false;
   // par défaut, le mois du vol le moins cher
@@ -618,7 +662,7 @@ function meilleur() {
   if (!l.length) { b.hidden = true; return; }
   const v = l.slice().sort((a, b) => a._t - b._t)[0];
   b.hidden = false;
-  b.innerHTML = `<svg class="ic" style="width:34px;height:34px"><use href="#i-avion"/></svg><span style="flex:1"><small>Le moins cher${F.mois !== "tous" ? " en " + MOIS[+F.mois.slice(5) - 1] : ""}</small><b style="font-size:17px">${esc(dateLongue(v.jour))} · ${esc(v.dep)} · ${esc(v.de === "ORY" ? "Orly" : v.de === "CDG" ? "Roissy CDG" : nomAero(v.de))}</b><small>${esc(v.compagnie)} ${esc(v.num)}</small></span><span class="gros">${euros(v._t)}</span>`;
+  b.innerHTML = `<svg class="ic" style="width:34px;height:34px"><use href="#i-avion"/></svg><span style="flex:1"><small>Le moins cher${F.mois !== "tous" ? " en " + MOIS[+F.mois.slice(5) - 1] : " à partir du " + esc(dateLongue(F.depuis))}</small><b style="font-size:17px">${esc(dateLongue(v.jour))} · ${esc(v.dep)} · ${esc(court(v.de))} → ${esc(court(vers(v)))}</b><small>${esc(v.compagnie)} ${esc(v.num)}</small></span><span class="gros">${euros(v._t)}</span>`;
   b.onclick = () => { F.jour = v.jour; moisCal = v.jour.slice(0, 7); calendrier(); liste(); $("#tri").scrollIntoView({behavior: "smooth", block: "start"}); };
 }
 
@@ -643,7 +687,54 @@ function compteurs() {
   $("#nb-panier").hidden = !np; $("#nb-panier").textContent = np;
 }
 
-function tout() { construirePuces(); resume(); meilleur(); calendrier(); liste(); compteurs(); }
+// le vol le moins cher de chaque compagnie, avec les filtres sauf celui de la compagnie
+function parCompagnie() {
+  const meilleurs = {};
+  filtres(true, true).forEach(v => {
+    const c = v.cie || v.compagnie, t = calcul(v).total;
+    if (!meilleurs[c] || t < meilleurs[c].t) meilleurs[c] = {v, t};
+  });
+  const l = Object.entries(meilleurs).sort((a, b) => a[1].t - b[1].t);
+  $("#par-cie").hidden = !l.length;
+  $("#liste-cies").innerHTML = l.map(([c, {v, t}], i) => `<button class="ligne-cie${F.cie === c ? " on" : ""}${i === 0 ? " top" : ""}" data-cie="${esc(c)}">
+    <i style="background:${esc(regles(v).couleur || "#888")}"></i>
+    <span class="txt"><b>${esc(regles(v).nom || v.compagnie)}</b><span>${esc(dateLongue(v.jour))} · ${esc(v.dep)} · ${esc(court(v.de))} → ${esc(court(vers(v)))}</span></span>
+    <span class="p">${euros(t)}</span></button>`).join("");
+}
+$("#liste-cies").onclick = e => {
+  const b = e.target.closest(".ligne-cie"); if (!b) return;
+  F.cie = F.cie === b.dataset.cie ? "toutes" : b.dataset.cie; F.jour = null; moisCal = null;
+  enregistrer(); nbAffiches = 30; tout();
+  $("#tri").scrollIntoView({behavior: "smooth", block: "start"});
+};
+
+function sens() {
+  $("#titre").textContent = F.sens === "aller" ? "France → La Réunion" : "La Réunion → France";
+  document.querySelectorAll("#f-sens button").forEach(b => b.classList.toggle("on", b.dataset.sens === F.sens));
+  $("#f-depuis").value = F.depuis; $("#f-depuis").min = aujourdhui();
+  couverture();
+}
+$("#f-sens").onclick = e => {
+  const b = e.target.closest("button"); if (!b || b.dataset.sens === F.sens) return;
+  F.sens = b.dataset.sens; F.jour = null; moisCal = null; enregistrer(); nbAffiches = 30; tout();
+};
+$("#f-depuis").onchange = () => {
+  F.depuis = $("#f-depuis").value && $("#f-depuis").value >= aujourdhui() ? $("#f-depuis").value : aujourdhui();
+  F.jour = null; moisCal = null; enregistrer(); nbAffiches = 30; tout();
+};
+
+// aéroports français sans vol direct, ou encore en cours de relevé, dans le sens choisi
+function couverture() {
+  const t = Object.entries(D.couverture || {}).map(([k, c]) => [k.includes("-") ? k : k + "-RUN", c])
+    .filter(([k]) => (k.endsWith("-RUN") ? "aller" : "retour") === F.sens);
+  const fr = k => nomAero(k.split("-").find(a => a !== "RUN"));
+  const vides = t.filter(([, c]) => !c.vols && c.lus >= c.total * .8).map(([k]) => fr(k));
+  const encours = t.filter(([, c]) => c.lus < c.total * .8).map(([k]) => fr(k));
+  $("#couverture").innerHTML = (vides.length ? `<b>Pas de vol direct trouvé</b> pour : ${esc(vides.join(", "))}. ` : "") +
+    (encours.length ? `<b>Calendrier encore en cours de relevé</b> pour : ${esc(encours.join(", "))}.` : "");
+}
+
+function tout() { sens(); construirePuces(); resume(); meilleur(); parCompagnie(); calendrier(); liste(); compteurs(); }
 
 // ---------------------------------------------------------------- voyageurs et animaux
 
@@ -746,17 +837,13 @@ document.addEventListener("click", e => {
   if (ouverte && ouverte.id === "f-panier") afficherPanier();
 });
 $("#tri").value = F.tri;
-$("#tri").onchange = () => { F.tri = $("#tri").value; ecrire("vols974:filtres", {...F, jour: null}); nbAffiches = 30; liste(); };
+$("#tri").onchange = () => { F.tri = $("#tri").value; enregistrer(); nbAffiches = 30; liste(); };
 
 // ---------------------------------------------------------------- données et actualisation
 
 function charger(d) {
   D = d; VOLS = d.vols || []; PAR_ID = new Map(VOLS.map(v => [v.id, v]));
   if (d.maj) $("#maj").textContent = d.maj;
-  const vides = Object.entries(d.couverture || {}).filter(([a, c]) => !c.vols && c.lus >= c.total * .8).map(([a]) => nomAero(a));
-  const encours = Object.entries(d.couverture || {}).filter(([a, c]) => c.lus < c.total * .8).map(([a]) => nomAero(a));
-  $("#couverture").innerHTML = (vides.length ? `<b>Pas de vol direct trouvé</b> au départ de : ${esc(vides.join(", "))}. ` : "") +
-    (encours.length ? `<b>Calendrier encore en cours de relevé</b> pour : ${esc(encours.join(", "))}.` : "");
   tout();
   if (ouverte && ouverte.id === "f-favoris") afficherFavoris();
   if (ouverte && ouverte.id === "f-panier") afficherPanier();
@@ -797,7 +884,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && Da
 
 $("#liste").innerHTML = `<div class="squelette"></div>`.repeat(4);
 resume(); compteurs();
-fetch("vols.json?v=202612030202").then(r => r.json()).then(charger).catch(() => actualiser(true));
+fetch("vols.json?v=202612031157").then(r => r.json()).then(charger).catch(() => actualiser(true));
 </script>
 </body>
 </html>
