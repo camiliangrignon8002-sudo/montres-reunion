@@ -5757,34 +5757,45 @@
   "vu": "2026-11-09T23:12+04:00"
  },
  {
-  "id": "zimo-01a20ca5-6f53-7dd4-89ec-20b8455aac56",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-1-piece-32-m2/01a20ca5-6f53-7dd4-89ec-20b8455aac56",
-  "titre": "Studio 1 pièce 32 m²",
+  "id": "figaro-111245325",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111245325.html",
+  "titre": "Location  appartement 1 pièce 31.96 m² à Saint denis chaudron (97490), 650 €",
   "prix": 650.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
   "pieces": 1,
   "type": "Studio",
-  "surface": 32.0,
+  "surface": 31.96,
   "meuble": null,
   "photos": [
-   "https://img.e-xiste.com/o7x24eK_YWFRT9puatXiC0mMuGDSrgmgJijScIPzl6c/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_20a4b995-aa28-48ba-b524-787bcfed09c2.jpg"
+   "https://lh3.googleusercontent.com/--qRxhISS0lG4OA8X_nwQlmwu8_Jx3Cbzi7XdBWlwJ47rg4tBQ-K_kEdN0XuGVZc8JEoNMKMZ78eLzOdBVio_AkQIWjX5OZ3S2v2Jw=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/nQ76c-aYi605SWpk4v9FTv6la2HhZxq3er6tEh-WuV2w9JckZijKpU2j2PMEQjk4LUoWmWwl3HavRpChDsB9QGi1t_MGs5sRwYzRVF4=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/N-FYEHxEdAPZO8wIhOxP-38mlMUQRO2HLgc5ftsZ85Mw9crPrndcURuR2_ypMc_GHTgiLgmjLvzge-DWZ_6bmbElcwAyJvlAjewN=rw-w940-h605-l80"
   ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 32 m²",
+  "description": "Un studio situé au 1er étage d'une superficie de 32m2 composé d'une entrée, d'un séjour, d'une kitchenette et d'une salle de bains/WC.\nDisponible dès maintenant.\nEau, EDF inclus dans le loyer.\nLoyer avec charges : 650.00 €, dont :\n- provision pour charges : 40.00 €\n- Provision pour TEOM : 10.00 €\nDépôt de garantie : 600.00 €\nHonoraires de location : 415.00 € (10€/m² : visite, rédaction bail - 3€/m² : état des lieux)\nMVS ORPI : 02.62.51.74.74",
   "caracteristiques": [],
   "date": "",
-  "annonceur": "Pro · via Orpi",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "",
+  "tel": "0262 51 74 74",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio-1-piece-32-m2/01a20ca5-6f53-7dd4-89ec-20b8455aac56"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/location-d-un-appartement/01a1a1ee-3cba-79eb-8309-00150257a716"
+   }
+  ],
   "vu": "2026-11-03T19:05+04:00"
  },
  {
@@ -6233,6 +6244,10 @@
   "caf": false,
   "aussi": [
    {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-108903751.html"
+   },
+   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-1-piece-22-m2/01a1f738-9f3f-7505-b864-74cd81186910"
    }
@@ -6465,6 +6480,46 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-03T23:11+04:00"
+ },
+ {
+  "id": "figaro-108763619",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-108763619.html",
+  "titre": "Location  appartement 1 pièce 22.88 m² à Sainte Clotilde (97490), 660 €",
+  "prix": 660.0,
+  "commune": "Saint-Denis",
+  "quartier": "Sainte Clotilde",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 22.88,
+  "meuble": true,
+  "photos": [
+   "https://lh3.googleusercontent.com/QWqeT3VAHwJ0LkPn9OPQIzFhFEaBvkg_odmzK9ElOkQoKxEuFInsf5YsGj-9TgaOpg0GxgPrjsfvhyWWQXfEBu5GpVSnyTCU9rXm0sc=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/L4lJ-wVPt78puF_t46BOeMKDM1_xLffzcBWmBQTxcSou4ik79XimYC-tYYzBsm8MNnS-g1UDyjPClHcbUDkPjCzpG1n93m8YVWKjpw=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/xEaKqjza4PaiwR0B_GQUKG_LrTHah88_DgwbvVvpyRKDMVqKP8vi21sOzcg0qT_rp8bssrhC0oPhKkWnJUblkDc2-iJqUDFpqP0W=rw-w940-h605-l80"
+  ],
+  "description": "Venez visiter ce charmant studio meublé très bien agencé situé dans la résidence le Rembrand proche de la clinique et de la faculté comprenant une entrée, une pièce à vivre climatisée, une cuisine aménagée avec placards haut et bas et équipée d'un réfrigérateur, micro ondes, évier, plaque de cuisson...... , une salle d'eau avec douche et toilette et une varangue donnant sur le jardin de la résidence.\nUne place de parking est attribuée à ce logement.\nce logement est disponible de suite.\nLoyer mensuel 660 € dont 20 € de provision pour charges de copropriété\nDépôt de garantie 1260 € soit deux mois de loyer hors charges\nHonoraires locataires 13 € du m2 soit 286 € dont 66 € pour état des lieux soit 3 € du m2\nPour toute visite contactez David agent commercial du réseau teka Immo au 0692 14 60 00 ou ou par é-mail :david.teka@tekaimmo.fr\nlien vers notre barème :http://www.teka Immo.com/pdf/honoraires.pdf.Annonce rédigée sous la responsabilité éditoriale de l'agent.\n\\r",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Parking",
+   "Climatisation",
+   "Jardin",
+   "Cuisine équipée"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0692 14 60 00",
+  "email": "david.teka@tekaimmo.fr",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-10-21T17:56+04:00"
  },
  {
   "id": "zimo-01a21eab-d798-7043-a829-edb42d98d943",
