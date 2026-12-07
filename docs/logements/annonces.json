@@ -1,42 +1,5 @@
 [
  {
-  "id": "ofim-S-ile-de-la-Reunion-a-louer-studio-Residence-Cap-Master-html",
-  "source": "OFIM",
-  "url": "https://www.ofim.fr/73978/Location-Appartement-SAINT-DENIS-ile-de-la-Reunion-a-louer-studio-Residence-Cap-Master.html",
-  "titre": "À louer studio Résidence Cap Master",
-  "prix": 308.0,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 23.62,
-  "meuble": null,
-  "photos": [
-   "https://www.ofim.fr/media/m/329384/sejour-avec-vue-mer-saint-denis.jpg",
-   "https://www.ofim.fr/media/l-resize/329385/location-appartement-saint-denis.jpg",
-   "https://www.ofim.fr/media/l-resize/329386/balcon-avec-vue-mer-saint-denis.jpg",
-   "https://www.ofim.fr/media/sm/326547/Location-Appartement-SAINTE-CLOTILDE-A-louer-appartement-de-type-F1-sur-la-residence-Les-Orangelles-appt-n-29-a-Sainte-Clotilde.jpg",
-   "https://www.ofim.fr/media/sm/327470/immeuble-saint-paul.jpg"
-  ],
-  "description": "À louer studio 23,62m2 à la Résidence Cap Master, Saint Denis. Calme, avec ascenseur. Loyer 408€/mois charges comprises. Contactez Elodie Zitte au 0692477703.",
-  "caracteristiques": [
-   "Ascenseur"
-  ],
-  "date": "",
-  "annonceur": "OFIM",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 47 77 03",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-02T01:18+04:00"
- },
- {
   "id": "superimmo--annonces-location-appartement-23m-saint-denis-97400-x12lmi6",
   "source": "Superimmo",
   "url": "https://www.superimmo.com/annonces/location-appartement-23m-saint-denis-97400-x12lmi6",
@@ -1913,33 +1876,42 @@
   "vu": "2026-11-04T02:59+04:00"
  },
  {
-  "id": "zimo-01a1a28d-46dc-72a3-8b45-667450f619e3",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio/01a1a28d-46dc-72a3-8b45-667450f619e3",
-  "titre": "Appartement Location Saint-Denis 1p 20m² 500€",
+  "id": "figaro-98661035",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-98661035.html",
+  "titre": "Location  appartement 1 pièce 20 m² à Moufia (97490), 500 €",
   "prix": 500.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "Moufia",
   "pieces": 1,
   "type": "Studio",
   "surface": 20.0,
   "meuble": null,
-  "photos": [],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 20 m²",
-  "caracteristiques": [],
+  "photos": [
+   "https://lh3.googleusercontent.com/4AmR21oczw3d0xwlGeqTEe3VHkaEfugPmyOtPv01WvX2-UFQUQEW6BuTRJgF2j-X-KNoI38Fn2lfPo2SbofEZd9WLgAqD1pSSGmqGA=rw-w700-h660-l80"
+  ],
+  "description": "A louer studio comprenant :\n1 kitchenette\n1 pièce principale climatisée\n1 SDE + WC\nPlacards aménagés",
+  "caracteristiques": [
+   "Climatisation"
+  ],
   "date": "",
-  "annonceur": "Particulier · via leboncoin",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
-  "pro": false,
+  "pro": true,
   "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
-  "vu": "2026-11-03T22:03+04:00"
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio/01a1a28d-46dc-72a3-8b45-667450f619e3"
+   }
+  ],
+  "vu": "2026-10-21T13:51+04:00"
  },
  {
   "id": "herren-immobilier-mobilier-com-location-appartement-7996-2222222222222222222_2",
@@ -3440,6 +3412,10 @@
     "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/hektor-lanouvelleagence-1119"
    },
    {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-111620729.html"
+   },
+   {
     "source": "EntreParticuliers",
     "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/t1-meuble-au-coeur-du-centre-ville-de-saint-denis/ref-22884188"
    },
@@ -3803,11 +3779,54 @@
   "caf": false,
   "aussi": [
    {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-111708577.html"
+   },
+   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-t2-28m2-centre-ville-saint-denis/01a24097-85b6-71c5-a28a-d99c57ba02b9"
    }
   ],
   "vu": "2026-12-04T14:18+04:00"
+ },
+ {
+  "id": "bienici-immo-facile-18132271",
+  "source": "Bien'ici",
+  "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/immo-facile-18132271",
+  "titre": "T1 Sainte Clotilde - 41 m2",
+  "prix": 579.31,
+  "commune": "Saint-Denis",
+  "quartier": "Bois de Nèfles - Sainte-Clotilde",
+  "pieces": 1,
+  "type": "T1",
+  "surface": 41.69,
+  "meuble": false,
+  "photos": [
+   "https://file.bienici.com/photo/immo-facile-18132271_media.immo-facile.com_office2_pagesimmoweb_137430_137431_137_catalog_images_pr_p_1_8_1_3_2_2_7_1_18132271a.jpg_DATEMAJ_22_09_2026-07_30_34",
+   "https://file.bienici.com/photo/immo-facile-18132271_media.immo-facile.com_office2_pagesimmoweb_137430_137431_137_catalog_images_pr_p_1_8_1_3_2_2_7_1_18132271c.jpg_DATEMAJ_22_09_2026-07_30_34",
+   "https://file.bienici.com/photo/immo-facile-18132271_media.immo-facile.com_office2_pagesimmoweb_137430_137431_137_catalog_images_pr_p_1_8_1_3_2_2_7_1_18132271d.jpg_DATEMAJ_22_09_2026-07_30_34"
+  ],
+  "description": "A louer bel appartement T1 proche du palais de justice à Champ-Fleuri accès rapide aux 2 voies principales de Saint-Denis. Proche des écoles et de toutes commodités, supermarché, station services, restaurant, boulangerie<br>1 place de parking <br>libre fin octobre<br>Loyer hors charges  : 535.44€<br>Charges : 43,87€<br>TEOM  : 31.25€<br>loyer mensuel : 610.56<br>Honoraires:  541.97€ (Rédaction Bail 10€/m² &amp; Etat des Lieux 3€/m²)<br>Dépôt de garantie : 535.44€<br>Contactez votre commercial référent monsieur Moutounaick Radjan au <span class=\"importDescriptionDecorator\" data-type=\"phone\">0692 865 186</span><br>Conditions de solvabilité en agence.<br>Barème des honoraires : <span class=\"importDescriptionDecorator\" data-url=\"https://www.getim.com/fr/honoraires.htm\" data-type=\"agencyFeeUrl\">https://www.getim.com/fr/honoraires.htm</span><br>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site www.georisques.gouv.fr<br>",
+  "caracteristiques": [
+   "Ascenseur",
+   "Balcon / varangue",
+   "Parking (1)",
+   "3e étage",
+   "Parking"
+  ],
+  "date": "2026-12-07T06:34:53.809Z",
+  "annonceur": "GETIM NORD",
+  "lat": -20.903766625521975,
+  "lon": 55.47216071659981,
+  "charges": 43.87,
+  "pro": true,
+  "tel": "0692 86 51 86",
+  "email": "",
+  "adresse": "4, AVENUE DE LA VICTOIRE, 97400 Saint-Denis",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-07T17:41+04:00"
  },
  {
   "id": "zimo-01a24209-76b6-7689-ae63-9cc4408afaff",
@@ -4069,10 +4088,6 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
-   {
-    "source": "Superimmo",
-    "url": "https://www.superimmo.com/annonces/location-appartement-21m-saint-denis-97490-x12lz6s"
-   },
    {
     "source": "Bien'ici",
     "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/hektor-lanouvelleagence-1644"
@@ -5187,6 +5202,48 @@
   "vu": "2026-11-04T02:00+04:00"
  },
  {
+  "id": "ep-22901854",
+  "source": "EntreParticuliers",
+  "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-1-piece-21-m2/ref-22901854",
+  "titre": "Studio 1 pièce 21 m² — Saint-Denis",
+  "prix": 630.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 21.0,
+  "meuble": true,
+  "photos": [
+   "https://www.entreparticuliers.com/media/epc-photos/photo_07568294-9850-4d03-932b-f5701781ce86.jpg"
+  ],
+  "description": "Découvrez ce charmant studio meublé de 21,29 m², idéalement situé au dans la résidence LE MISTRAL à Saint-Denis (97400).\nLe logement se compose d'une lumineuse pièce à vivre avec cuisine avec un placard, un dégagement, une salle de douche avec WC d'une agréable varangue de 8m². Le tout rénové avec goût en 2021.\nSes plus :\n- une place de parking privative et sécurisée.\n- Arrêts de bus du réseau Citalis accessibles à pied\n- Proximité du parc de la Trinité et des équipements sportifs\n- Accès facile aux axes routiers\nDISPONIBLE A PARTIR DU 17 DECEMBRE\n💰 Loyer : 630 €/ mois charges comprises\nDétail du loyer :\n🏠 Loyer hors charges : 580 € / mois\n💧 Charges : 50€ / mois ( charges de copropriété hors taxe des ordures ménagères).\nDépôt de garantie réduit : 870€\nEtude de solvabilité systématique avant toute visites.\nVeuillez contacter Laura Céline Cachia Reloc By Laura",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Parking",
+   "Résidence sécurisée",
+   "Proche transports"
+  ],
+  "date": "",
+  "annonceur": "Particulier",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio-1-piece-21-m2/01a24f92-58e4-7280-aa3f-5bfcd7abf53a"
+   }
+  ],
+  "vu": "2026-12-07T17:41+04:00"
+ },
+ {
   "id": "zimo-01a21989-aa1a-7cb8-9ce9-99a83c5cb009",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/a-louer-studio/01a21989-aa1a-7cb8-9ce9-99a83c5cb009",
@@ -5643,35 +5700,36 @@
   "vu": "2026-12-01T06:21+04:00"
  },
  {
-  "id": "pv-1297840775",
-  "source": "ParuVendu",
-  "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297840775A1KILHAP000",
-  "titre": "Location appartement 1 pièce de 31m2 à Saint denis (97490)",
+  "id": "superimmo--annonces-location-appartement-31m-saint-denis-97490-x12jdl6",
+  "source": "Superimmo",
+  "url": "https://www.superimmo.com/annonces/location-appartement-31m-saint-denis-97490-x12jdl6",
+  "titre": "Location appartement 1 pièce 31 m² Saint-Denis (97490)",
   "prix": 650.0,
   "commune": "Saint-Denis",
-  "quartier": "Sainte-Clotilde",
+  "quartier": "",
   "pieces": 1,
   "type": "Studio",
   "surface": 31.0,
   "meuble": null,
   "photos": [
-   "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/82/7b/Lzk3MTAzMS81NjIzNDU1NjIvcGhvdG9zLzEuanBnPzIwMjYxMTI0MTQ1MjIy_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/16/74/Lzk3MTAzMS81NjIzNDU1NjIvcGhvdG9zLzIuanBnPzIwMjYxMTI0MTQ1MjIy_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/cf/97/Lzk3MTAzMS81NjIzNDU1NjIvcGhvdG9zLzMuanBnPzIwMjYxMTI0MTQ1MjIy_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/cc/8e/Lzk3MTAzMS81NjIzNDU1NjIvcGhvdG9zLzQuanBnPzIwMjYxMTI0MTQ1MjIy_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/d5/55/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2ZpbGlncmFuZS1kb21haW5lX2RlLTE1Mjg5Mjk4MzczODA2NDMyODg0LmpwZz8yMDI2MTEyNDExNDAzMw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/dc/6e/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2ZpbGlncmFuZS1BTUFSQU5URVMtNjc2OTAxNzUwNzYzMTEzOTA0NC5qcGc_MjAyNjExMjQxMTQwMzE_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/29/af/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vMjAyMTAyMThfMTMzMzMwLTUxMDA2ODQ5MjY4NjM1NzY2NDEuanBnPzIwMjYxMTI0MTE0MDI5_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/0d/2d/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2ZpbGlncmFuZS0xLS01OTMyNjcwNTE1ODQ5MzQyNDk5LmpwZz8yMDI2MTEyNDExMzgzOQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/herrenimmo.staticlbi.com/2a/52/L3dhL2ltYWdlcy9iaWVucy8xLzE2YTYwODMyMjgyMDY1OGExZjM3NDM4ZjBmNDkzZmUxL3Bob3RvX2EzOTYwNDJjZTU5NDliMTdiMmEwZTRhYTJhZTcyZDI1LmpwZz8yMDI2MTEyNDA1MTUwNw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/f2/63/LzM0MDM2OS81MTI3MDM2ODAvcGhvdG9zLzEuanBnPzIwMjYxMTI0MDQwNTI1_rct?func=crop&w=1000&gravity=auto"
+   "https://photo.superimmo.com/whm67m5k0jzu6ix0zia3z634opou",
+   "https://photo.superimmo.com/cpmbbw8eo3stg5bugg3uo6qti5c2",
+   "https://photo.superimmo.com/2ro4w0uvxs847ex3o877x7nnkdnn",
+   "https://photo.superimmo.com/epuyjwe2pvqd8v4hkzcpniqj442a",
+   "https://photo.superimmo.com/q54i3sbt77gzmt34z3maks4konvd",
+   "https://photo.superimmo.com/vsrarye7b2pyusi3njg7jlun8ff6",
+   "https://photo.superimmo.com/w8v7fzlx6p2fh981ybyz0109tnc8",
+   "https://photo.superimmo.com/if6t864mxvmhoo2i6yayo19qutrr",
+   "https://photo.superimmo.com/2hv5alium3batuj8j4aj1gq7xlnu",
+   "https://photo.superimmo.com/8lh07lbve55w45d65jbw42897s0q",
+   "https://photo.superimmo.com/buuxsm93y2akect35wwpvqp89cp9",
+   "https://photo.superimmo.com/c5jhnpijnz5ff95ejspp6zl2rncq",
+   "https://photo.superimmo.com/2e0f6p6wl2r21ylzy804oiada365"
   ],
-  "description": "Studio spacieux de 32m2 au 1er étage, idéalement situé à Saint Denis. Inclus dans le loyer : eau et EDF. Disponible dès maintenant.\nUn studio situé au 1er étage d'une superficie de 32m2 composé d'une entrée, d'un séjour, d'une kitchenette et d'une salle de bains/WC.\nDisponible dès maintenant.\nEau, EDF inclus dans le loyer.\nLoyer avec charges : 650.00 €, dont :\n- provision pour charges : 40.00 €\n- Provision pour TEOM : 10.00 €\nDépôt de garantie : 600.00 €\nHonoraires de location : 415.00 € (10€/m² : visite, rédaction bail - 3€/m² : état des lieux)\nMVS ORPI :\nNom du négociateur : MANDER Eric\nHonoraires d'état des lieux : 415 €\nBien situé dans une ville soumis à l'encadrement des loyers :\nLoyer de Référence Majoré : 600 €\nMontant du complément de loyer : 10 €\nAdresse : 6, Rue des Jacinthes\nApt 18 - Rés Central fac 3, Saint Denis, DOM-TOM (97)",
-  "caracteristiques": [
-   "Proche université"
-  ],
+  "description": "Annonce appartement location 31 m² 1 pièce à Saint-Denis Un studio situé au 1er étage d'une",
+  "caracteristiques": [],
   "date": "",
-  "annonceur": "ORPI MVS SAINT GILLES LES BAINS",
+  "annonceur": "Superimmo",
   "lat": null,
   "lon": null,
   "charges": null,
@@ -5682,6 +5740,10 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
+   {
+    "source": "ParuVendu",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297840775A1KILHAP000"
+   },
    {
     "source": "Bien'ici",
     "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/ag971031-562345562"
@@ -5865,34 +5927,48 @@
   "vu": "2026-11-19T22:06+04:00"
  },
  {
-  "id": "zimo-01a1ef96-da45-7550-86d4-7e478ae3c1bb",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-1-piece-22-m2/01a1ef96-da45-7550-86d4-7e478ae3c1bb",
-  "titre": "Studio 1 pièce 22 m²",
+  "id": "figaro-111048899",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111048899.html",
+  "titre": "Location meublée appartement 1 pièce 22.17 m² à Saint-Denis (97400), 650 €",
   "prix": 650.0,
   "commune": "Saint-Denis",
   "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "Studio",
-  "surface": 22.0,
-  "meuble": null,
+  "surface": 22.17,
+  "meuble": true,
   "photos": [
-   "https://img.e-xiste.com/JQcDK1CPdkTaDN3KMq51NGkyem3ISmwWz4yM0eyP2as/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_b0218937-9699-41a2-8161-e2c0698d75d0.jpg"
+   "https://lh3.googleusercontent.com/7kmhnTwwJ92YhkPhloJPGSUq4LTImR7LEFXEoQQbRsO88ULTihT_9wD6vk5kdtNqqbgSRvLw_E3CieX7uz1iB_HxAIfbltXYXGB0Vg=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/ZIyV8mALwtY1AAoX4EG_iRrMS4mNyRJAzsLGB5LfPKbJThdFTY-JnEQ9_7a5hG5Ln_riK-ksVS1SQRVTKvEv2tKLobfACzm6Fiv4=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/TKbyjcVL1h_ut7OHP8uOBjZsFajpqVK5pr2hMealkh9k-RVQFz2Dh3kO1h7Z8PAW_s_yo3sX7TDQf_OqtH3FhUGCKbMFvVoisaobDQ=rw-w940-h605-l80"
   ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 22 m²",
-  "caracteristiques": [],
+  "description": "ENEZ Immobilier vous propose ce studio meublé de 22,17m2 situé Résidence Oiseau de Paradis, 215 Boulevard Jean Jaurès.\nEntrée avec placard, salon séjour avec kitchenette aménagée et équipée, salle d'eau avec WC.\nLe studio est complété par une varangue.\nL'appartement est disponible de suite\nAppelez-nous vite au 0693228334 pour organiser une visite !",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon"
+  ],
   "date": "",
-  "annonceur": "Pro · via leboncoin",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "",
+  "tel": "0693 22 83 34",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio-1-piece-22-m2/01a1ef96-da45-7550-86d4-7e478ae3c1bb"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/loue-studio-vue-sur-saint-denis/01a1e9f1-2a7e-7904-9fd1-c5c28db9b570"
+   }
+  ],
   "vu": "2026-11-17T19:09+04:00"
  },
  {
@@ -6244,10 +6320,6 @@
   "caf": false,
   "aussi": [
    {
-    "source": "Figaro Immobilier",
-    "url": "https://immobilier.lefigaro.fr/annonces/annonce-108903751.html"
-   },
-   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-1-piece-22-m2/01a1f738-9f3f-7505-b864-74cd81186910"
    }
@@ -6482,46 +6554,6 @@
   "vu": "2026-11-03T23:11+04:00"
  },
  {
-  "id": "figaro-108763619",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-108763619.html",
-  "titre": "Location  appartement 1 pièce 22.88 m² à Sainte Clotilde (97490), 660 €",
-  "prix": 660.0,
-  "commune": "Saint-Denis",
-  "quartier": "Sainte Clotilde",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 22.88,
-  "meuble": true,
-  "photos": [
-   "https://lh3.googleusercontent.com/QWqeT3VAHwJ0LkPn9OPQIzFhFEaBvkg_odmzK9ElOkQoKxEuFInsf5YsGj-9TgaOpg0GxgPrjsfvhyWWQXfEBu5GpVSnyTCU9rXm0sc=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/L4lJ-wVPt78puF_t46BOeMKDM1_xLffzcBWmBQTxcSou4ik79XimYC-tYYzBsm8MNnS-g1UDyjPClHcbUDkPjCzpG1n93m8YVWKjpw=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/xEaKqjza4PaiwR0B_GQUKG_LrTHah88_DgwbvVvpyRKDMVqKP8vi21sOzcg0qT_rp8bssrhC0oPhKkWnJUblkDc2-iJqUDFpqP0W=rw-w940-h605-l80"
-  ],
-  "description": "Venez visiter ce charmant studio meublé très bien agencé situé dans la résidence le Rembrand proche de la clinique et de la faculté comprenant une entrée, une pièce à vivre climatisée, une cuisine aménagée avec placards haut et bas et équipée d'un réfrigérateur, micro ondes, évier, plaque de cuisson...... , une salle d'eau avec douche et toilette et une varangue donnant sur le jardin de la résidence.\nUne place de parking est attribuée à ce logement.\nce logement est disponible de suite.\nLoyer mensuel 660 € dont 20 € de provision pour charges de copropriété\nDépôt de garantie 1260 € soit deux mois de loyer hors charges\nHonoraires locataires 13 € du m2 soit 286 € dont 66 € pour état des lieux soit 3 € du m2\nPour toute visite contactez David agent commercial du réseau teka Immo au 0692 14 60 00 ou ou par é-mail :david.teka@tekaimmo.fr\nlien vers notre barème :http://www.teka Immo.com/pdf/honoraires.pdf.Annonce rédigée sous la responsabilité éditoriale de l'agent.\n\\r",
-  "caracteristiques": [
-   "Meublé",
-   "Varangue / balcon",
-   "Parking",
-   "Climatisation",
-   "Jardin",
-   "Cuisine équipée"
-  ],
-  "date": "",
-  "annonceur": "",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 14 60 00",
-  "email": "david.teka@tekaimmo.fr",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-10-21T17:56+04:00"
- },
- {
   "id": "zimo-01a21eab-d798-7043-a829-edb42d98d943",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-1-piece-20-m2/01a21eab-d798-7043-a829-edb42d98d943",
@@ -6646,37 +6678,62 @@
   "vu": "2026-11-04T05:23+04:00"
  },
  {
-  "id": "zimo-01a15fc1-d58f-77b9-af88-90175ff835bc",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/meuble-terrasse-privative-studio-23-m2-7-m2-de-terras/01a15fc1-d58f-77b9-af88-90175ff835bc",
-  "titre": "Meublé & Terrasse Privative — Studio 23 m² + 7 m² de terras",
-  "prix": 675.0,
+  "id": "bienici-hektor-ag970907-35",
+  "source": "Bien'ici",
+  "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/1pieces/hektor-ag970907-35",
+  "titre": "Meublé & Terrasse Privative EXCLUSIVEMENT ÉTUDIANT -- Studio",
+  "prix": 675,
   "commune": "Saint-Denis",
   "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "Studio",
-  "surface": 23.0,
+  "surface": 23,
   "meuble": true,
   "photos": [
-   "https://img.e-xiste.com/l7RnTZIc7d3iIVzta075o7GgN0zHTxKiN8YS1NzlBvE/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_e7145372-8d9c-4d39-9012-fe0fba854f25.jpg"
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_9af039947949a3803207adfa11625f4f.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_8f577b364db2a2966bc06d4038710ea9.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_7977d4f0bf45dc7d4f67f06af5110788.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_1a62218e543a335401cd7f09b64e570d.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_54e077c58e20b575eee03d59094165f5.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_38596093ac249f358544c3b1a2bed48e.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_983da7f85902be72d1d19504d7275136.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_e5f60b6071ccb9e3f4d99d07f3ec7b01.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_3a338f5fb952b2fbbb6245681b300a4f.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_8f955a72c5e8e58485ad95f6bf7751e6.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_fc5e2307de7a8950be85d1b055ba4ce2.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_505f1a16ef007caf95e8c8155de38b37.jpg",
+   "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_9a9ef2a45f0160816c87190d111d68e4.jpg"
   ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 23 m²",
+  "description": "« LE STUDIO DU CAMPUS » :<br> .<br>    o Studio meublé de 23 m2 habitables, une pièce à vivre.<br>   o Terrasse privative de 7 m2 en prolongement.<br>   o Premier étage avec ascenseur, résidence avec piscine et salle de sport.<br>   o À Sainte-Clotilde, université et commerces à pied.<br>   o Location meublée, bail d'un an.<br> .<br> EN PRIME : les 7 m2 de terrasse, que presque aucun studio de ce segment ne propose.<br> .<br> À Sainte-Clotilde, le campus à côté, Le Studio du Campus, déjà tout meublé.<br> .<br> Les 3 Atouts qui font la différence :<br> .<br>    o MEUBLÉ ET PRÊT À VIVRE -- cuisine équipée, lave-linge, placards intégrés, climatisation complète. Vous arrivez avec une valise et vous vivez le soir même, sans un meuble à acheter ni un abonnement à monter.<br>   o 7 M2 DE TERRASSE PRIVATIVE -- un extérieur à soi quand la quasi-totalité des studios du secteur n'offre qu'une fenêtre. De quoi prendre le café dehors et faire respirer les 23 m2.<br>   o PISCINE ET SALLE DE SPORT DANS LA RÉSIDENCE -- deux équipements collectifs déjà là, entretenus, inclus dans le quotidien. Ce sont des services réels, pas une promesse de plaquette.<br> .<br> Le Confort d'un bien prêt à vivre :<br> .<br>    o Cuisine ouverte et équipée, pensée pour un usage quotidien simple.<br>   o Climatisation complète sur l'ensemble du logement.<br>   o Placards intégrés : le rangement ne mange pas la surface.<br>   o Lave-linge installé, dans son renfoncement près de l'entrée.<br>   o Salle d'eau avec douche, vasque, grand miroir et WC.<br>   o Premier étage desservi par ascenseur, très bon état général.<br> .<br> POURQUOI AGIR VITE ?<br> .<br> Un studio meublé, avec terrasse privative, à moins de dix minutes à pied de l'université et des commerces : sur Sainte-Clotilde, cette combinaison part généralement en quelques jours à la rentrée comme en cours d'année.<br> .<br> ÉTAT GÉNÉRAL<br>Le studio est en très bon état et ne demande aucun travaux. Carrelage beige clair, murs blancs, menuiseries en bon état : l'ensemble est sain et immédiatement habitable.<br> .<br> UNE PIÈCE DE 23 M2 ORGANISÉE<br>La pièce principale est meublée et prête à vivre : canapé d'angle, table avec ses bancs, téléviseur. Le volume est régulier, la lumière traverse, et la baie coulissante donne directement sur la terrasse.<br> .<br> CUISINE OUVERTE ET ÉQUIPÉE<br>La cuisine est ouverte sur la pièce et déjà équipée : évier inox, plaque de cuisson, hotte, réfrigérateur, micro-ondes, rangements hauts et bas. Tout est en place, il n'y a rien à acheter.<br> .<br> SALLE D'EAU<br>La salle d'eau réunit une cabine de douche avec paroi coulissante et pommeau de pluie, une vasque sur meuble à tiroirs, un grand miroir éclairé et des étagères. Le WC est dans la même pièce.<br> .<br> CLIMATISATION, RANGEMENTS ET LAVE-LINGE<br>La climatisation couvre tout le logement. Les placards sont intégrés : ils libèrent le sol et évitent d'ajouter une armoire dans une pièce unique. Un lave-linge est installé dans son renfoncement, près de l'entrée : pas de laverie à chercher, pas de machine à acheter.<br> .<br> PISCINE ET SALLE DE SPORT<br>La résidence met à disposition une piscine et une salle de sport. Deux équipements qui changent le quotidien d'un studio et que l'on ne retrouve pas sur ce segment de loyer.<br> .<br> À PIED : UNIVERSITÉ, COMMERCES, BUS<br>L'université est à environ 500 mètres, la pharmacie et le médecin à 200 mètres, l'arrêt de bus en bas de la résidence. La boulangerie et la mairie annexe sont à 600 mètres, les commerces à un kilomètre.<br> .<br> 7 M2 DE TERRASSE PRIVATIVE<br>C'est ce qui distingue ce studio : une terrasse à soi, en prolongement direct de la pièce. Sur une surface de 23 m2, ces 7 m2 d'extérieur ne sont pas un supplément -- ils changent la façon d'habiter.<br> .<br> ASCENSEUR ET PREMIER ÉTAGE<br>Le studio est au premier étage, desservi par ascenseur. L'accès reste simple avec des cours<br>",
   "caracteristiques": [
+   "Ascenseur",
+   "Climatisation",
+   "Terrasse",
+   "1e étage",
    "Meublé",
-   "Varangue / balcon"
+   "Varangue / balcon",
+   "Piscine",
+   "Cuisine équipée",
+   "Proche transports",
+   "Proche université"
   ],
-  "date": "",
-  "annonceur": "Pro · via bien'ici",
-  "lat": null,
-  "lon": null,
+  "date": "2026-12-07T11:57:57.892Z",
+  "annonceur": "Agence IMMO TRANSAC RÉUNION",
+  "lat": -20.87998885,
+  "lon": 55.448136944,
   "charges": null,
   "pro": true,
   "tel": "",
   "email": "",
-  "adresse": "",
+  "adresse": "12 RUE MAXIME GORKI RIVIERE DES GALETS, 97420 le port",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/meuble-terrasse-privative-studio-23-m2-7-m2-de-terras/01a15fc1-d58f-77b9-af88-90175ff835bc"
+   }
+  ],
   "vu": "2026-11-18T13:22+04:00"
  },
  {
@@ -6709,7 +6766,7 @@
   "caracteristiques": [
    "Proche université"
   ],
-  "date": "2026-11-16T11:23:40.148Z",
+  "date": "2026-12-07T08:56:53.986672+00:00",
   "annonceur": "Immo Transac",
   "lat": null,
   "lon": null,
@@ -7111,6 +7168,48 @@
   "vu": "2026-12-06T16:02+04:00"
  },
  {
+  "id": "ep-22901951",
+  "source": "EntreParticuliers",
+  "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-meuble-saint-denis/ref-22901951",
+  "titre": "Studio meublé Saint Denis — Saint-Denis",
+  "prix": 690.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 27.0,
+  "meuble": true,
+  "photos": [
+   "https://www.entreparticuliers.com/media/epc-photos/photo_e844f549-c008-4515-a0ba-5b4ad695e6a1.jpg"
+  ],
+  "description": "LNA, vous propose un studio meublé d'environ 27 m² sur Saint-Denis (la Bretagne). Elle est composé d'une cuisine équipé ouverte sur la pièce principale, d'un salle d'eau avec un meuble salle de bain et wc, vous disposerez d'un varangue d'environ 5 m² et un place de parking sécurisé. Proche de toutes commodités et transports commun. LNA, service immobilier sur-mesure ! Info et visite : Pascal Malet : 06.92. 2.69.95.",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Parking",
+   "Résidence sécurisée",
+   "Proche transports"
+  ],
+  "date": "",
+  "annonceur": "Particulier",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio-meuble-saint-denis/01a25004-e3be-7520-9660-140924240406"
+   }
+  ],
+  "vu": "2026-12-07T17:41+04:00"
+ },
+ {
   "id": "zimo-01a24a07-73b9-7a22-a07b-ffc80b8b36fe",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-1-piece-21-m2/01a24a07-73b9-7a22-a07b-ffc80b8b36fe",
@@ -7355,6 +7454,51 @@
   "vu": "2026-11-03T23:11+04:00"
  },
  {
+  "id": "superimmo-nonces-location-appartement-21m-sainte-clotilde-97490-xyxst6",
+  "source": "Superimmo",
+  "url": "https://www.superimmo.com/annonces/location-appartement-21m-sainte-clotilde-97490-xyxst6",
+  "titre": "Location appartement 1 pièce 21,34 m² Sainte-Clotilde (97490)",
+  "prix": 690.0,
+  "commune": "Saint-Denis",
+  "quartier": "",
+  "pieces": 1,
+  "type": "T1",
+  "surface": 21.34,
+  "meuble": true,
+  "photos": [
+   "https://photo.superimmo.com/gv8otqxa6xo73svdfrvfehkdfb05",
+   "https://photo.superimmo.com/1vaadhintmat6dcxvj11c4heabr0",
+   "https://photo.superimmo.com/xgnokhfn0filj87962zd0b03f4p0",
+   "https://photo.superimmo.com/q9gnv4p2093dtd9mmyzpex70hzpc",
+   "https://photo.superimmo.com/3vujeq7onx06h9pu9absqxan0awm",
+   "https://photo.superimmo.com/jwnzkmf5qjqtf069namhta35za8o",
+   "https://photo.superimmo.com/u2mykhw45gp2mm27p6vwohktpuic",
+   "https://photo.superimmo.com/ikn0892ychbet7ihd860ffgrpukh",
+   "https://photo.superimmo.com/kr4qompirrhn5qiph71kt49hfqjb",
+   "https://photo.superimmo.com/2tow6huh2aw537mmr11s8g5a5h28",
+   "https://photo.superimmo.com/nx9c3pi6k5eq4va7qipvfob3bkdt",
+   "https://photo.superimmo.com/yl3qpro0l9do02rgbuwfihf940q9",
+   "https://photo.superimmo.com/b16cke62ssda94v20qws6od0i44c",
+   "https://photo.superimmo.com/pfhd1k6a4cd65zi5ge5qq9pkjr68",
+   "https://photo.superimmo.com/yg0usismdrm37ttj3t3xf87wei5z"
+  ],
+  "description": "Annonce appartement location 21,34 m² 1 pièce à Sainte-Clotilde Premium Immobilier vous propose en location meublée",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Superimmo",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0262 21 78 54",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-07T17:41+04:00"
+ },
+ {
   "id": "superimmo-nnonces-location-appartement-48m-la-possession-97419-x12j7t9",
   "source": "Superimmo",
   "url": "https://www.superimmo.com/annonces/location-appartement-48m-la-possession-97419-x12j7t9",
@@ -7432,51 +7576,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-12-01T06:21+04:00"
- },
- {
-  "id": "superimmo-m-annonces-location-appartement-26m-saint-denis-97400-xyz4me",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-26m-saint-denis-97400-xyz4me",
-  "titre": "Location appartement 1 pièce 26,26 m² Saint-Denis (97400)",
-  "prix": 693.0,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 26.26,
-  "meuble": null,
-  "photos": [
-   "https://photo.superimmo.com/laodnq7i2kh325y7xz31mtdt022r",
-   "https://photo.superimmo.com/1vaadhintmat6dcxvj11c4heabr0",
-   "https://photo.superimmo.com/u4zn0bxlql2k2uq44flthlqwywd2",
-   "https://photo.superimmo.com/0ieyslyboq943jpq5p4x9muyry3u",
-   "https://photo.superimmo.com/ugdajbbu6dtjzpjesmm3su1gj8n2",
-   "https://photo.superimmo.com/xg1sbp97i62s1qfolwsnbb3s0wv5",
-   "https://photo.superimmo.com/k1wvedng5gpygv252y261y9ig9db",
-   "https://photo.superimmo.com/o4hncqhko8d8jrc6d6utna9c2exe",
-   "https://photo.superimmo.com/d43wnedsm3ekqngn9ciedceobj6h",
-   "https://photo.superimmo.com/xcjvfj7601oslrl2pvdye9exi9it",
-   "https://photo.superimmo.com/lfdus60bowgjcyrbavxwado8xwbu",
-   "https://photo.superimmo.com/swqwqyp7q9mutckmn4bw10h9sbc1",
-   "https://photo.superimmo.com/1jf2qpqolampkc5vpzp0wn5xi503",
-   "https://photo.superimmo.com/nt0vfhg8grkzlgnr0bq8lspvei4s",
-   "https://photo.superimmo.com/n7abq281clgb35elbyl25kx6pvia"
-  ],
-  "description": "Annonce appartement location 26,26 m² 1 pièce à Saint-Denis Premium Immobilier vous présente à la location",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Superimmo",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0262 21 78 54",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-02T01:18+04:00"
  },
  {
   "id": "zimo-01a21eb0-4401-7a6f-80db-29d0e536cd9a",
@@ -8060,6 +8159,46 @@
   "vu": "2026-10-21T12:04+04:00"
  },
  {
+  "id": "figaro-110709197",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-110709197.html",
+  "titre": "Location  appartement 2 pièces 42.25 m² à Saint denis chaudron (97490), 715 €",
+  "prix": 715.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 42.25,
+  "meuble": true,
+  "photos": [
+   "https://lh3.googleusercontent.com/RfybwlVKjHT9ifCNkM-m5zctdWR9Ct4J-ijgUFMYj91nOzlwBQEX0Q6-1rvb37-jCYB-47gwMCk_3gYu9-O4Gbua-yGtv0P6Lw6iT3c=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/b2jKmUZKgczq84NdRx7ouVYp_EkVdPBb8eTi0cCLjB6jiUy_LKyqNuK2A67DFpqNpil1hsEWMdM_TRR6cjM8OQv1PrhgSEttNYQE=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/mzFcBa3pWMK7BTbjXUgxF8W9thfpcnY5KtXMOGN-uNBgrgoT8RUtqyCbcmr3wsvd8nI3EnBH4MGe-CxfVYfT-ckw74Q8keFeNTh2=rw-w940-h605-l80"
+  ],
+  "description": "Disponible le 3 décembre / résidence sénior\n.\nSuperbe T2 de 42 m² situé au 1er étage de la résidence seniors calme et sécurisée, Les Patios d'Or Sainte Clotilde, ruelle Magnan.\nLE LOGEMENT\nEntrée avec visiophone\nSéjour lumineux avec baie vitrée\nChambre\nCuisine aménagée avec meubles hauts et bas, évier, plaque de cuisson vitrocéramique, hotte aspirante.\nSalle d'eau adaptée aux séniors : douche au ras du sol, siège rabattable, barres d'appui et de maintien, WC réhaussés.\nLES PLUS\nVarangue exposée ouest\nAscenseur\nRésidence aux normes PMR\neau chaude collective\nLA RESIDENCE\nToutes nos résidences disposent d'un club-house animé par un régisseur. Les résidents peuvent participer quotidiennement à diverses animations (comprises dans les charges) et profiter :\nd'un espace détente,\nd'un espace loisirs,\nd'un espace cuisine.\nAfin de répondre aux besoins de chacun, les services dédiés aux seniors sont proposés à la carte :\nservices à la personne,\ntélésurveillance,\nservices paramédicaux,\nlivraison de repas.\nACCES :\nBus : ligne 10, arrêt Champ fleuri ou lignes n°5,6,7et 8 arrêt Butor.\nLoyer soumis au dispositif Pinel Outre Mer.\nHonoraires de 554,32 € TTC à la charge du locataire comprenant 128,02 € TTC pour l'état des lieux. Loyer de base 589.00 €/mois. Provision sur charges 126 €/mois, régularisation annuelle. Dépôt de garantie 589 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
+  "caracteristiques": [
+   "Varangue / balcon",
+   "Ascenseur",
+   "Cuisine équipée",
+   "Résidence sécurisée",
+   "Proche transports",
+   "Accès handicapé"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-11T01:00+04:00"
+ },
+ {
   "id": "zimo-01a24120-aebc-7326-a02d-96ac24c9ce6b",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/location-studio-meuble-st-denis-centre/01a24120-aebc-7326-a02d-96ac24c9ce6b",
@@ -8284,6 +8423,43 @@
    }
   ],
   "vu": "2026-11-25T17:04+04:00"
+ },
+ {
+  "id": "figaro-111375711",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111375711.html",
+  "titre": "Location  appartement 1 pièce 29 m² à Saint-Denis (97400), 730 €",
+  "prix": 730.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 29.0,
+  "meuble": true,
+  "photos": [
+   "https://lh3.googleusercontent.com/jZ1rUOHXNrcvWlmA1DnZwaYibKuLDVkPX7utW8G-SGdT_vLDZjWZODvnoldxiLPwfsD9wRqHiopa8b8w77Lp3mtKKC3L2CRs9pRxOg=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/3u0ZgZHYWb-pFntGSl30-BzOsbXfgK-7c8TMQTci48gt9Z4jKpUe_NJge1zxgmJPJ6DmAkd41qeHMZwhNrhrOlaLAho8JIifx92j=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/dltRBA7fkPBJwWnVhkJA5r8R1OGrLBHtVm0qL3bDGp-JIABYUoLj9aAyh-Ok31Okl_WztPxoXa-Cr3qaNhgdT1JALfzDq-yabpGZxg=rw-w940-h605-l80"
+  ],
+  "description": "Mandat no 4419\nRUN INVEST vous propose à la location ce studio meublé situé à Saint-Denis, au sein de la résidence Botania.\nSitué au premier étage, cet appartement dispose d'une surface habitable de 29,52 m².\nLe logement se compose d'une pièce de vie avec coin cuisine ainsi que d'une salle de bains avec baignoire et WC.\nÀ l'extérieur, vous profiterez d'une varangue de 2,37 m² permettant d'aménager un petit espace détente.\nDes places de stationnement non attitrées sont également disponibles au sein de la résidence.\nLoyer : 730 EUR / mois charges comprises, dont 50 EUR de provision sur charges.\nDépôt de garantie : 680 EUR, correspondant à un mois de loyer hors charges.\nHonoraires à la charge du locataire : 383,76 EUR TTC, comprenant les visites, la constitution du dossier et la rédaction du bail (10 EUR / m2 de surface habitable), ainsi que l'établissement de l'état des lieux d'entrée (3 EUR / m2 de surface habitable), conformément à la réglementation applicable.\nPour tout renseignement complémentaire ou pour organiser une visite, contactez RUN INVEST au 02 62 46 90 26.\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.Informations LOI ALUR :\nDépôt de garantie : 680 €. Surface (arrondie) : 29 m². (gedeon_90742_34265016)",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Parking"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0262 46 90 26",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-28T06:45+04:00"
  },
  {
   "id": "zimo-01a152cd-c740-7666-bde6-114b192f5824",
