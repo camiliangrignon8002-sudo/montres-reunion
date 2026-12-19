@@ -1050,43 +1050,6 @@
   "vu": "2026-11-04T02:59+04:00"
  },
  {
-  "id": "figaro-111781451",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111781451.html",
-  "titre": "Location  appartement 1 pièce 19.17 m² à Saint denis chaudron (97490), 455 €",
-  "prix": 455.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint denis chaudron",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 19.17,
-  "meuble": null,
-  "photos": [
-   "https://lh3.googleusercontent.com/TjMBW55ZX3fLu7S_kEhbpuD7pbOEybVvqyYUasQrZeTAta2YYfGJP8CkrovVODRNXxvv_pcLcfs90lKbaAcGDydkx_WwpEEK3womVg=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/r7gPDd59NnxRGsXtr3eGLkVjEcpuUbkt4iWyrMLwB0Thssced2kD64Ga4gT6QS-hbAFdXsgtvGpAONMSHBAtg_kYz8XGV6yOF0Z3LA=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/wb9Y76tSJmZ3l6teiWCDKYrvXDed_ZHXGN6KNl01uXvS4hIhtYwl3BjAXIj4O9TUhsn9iAAhdUQ0fiVfxqziYxgn08q64wWKuSyW=rw-w940-h605-l80"
-  ],
-  "description": "RUNIMMO vous propose en location un appartement studio pour étudiant de 19,17 m2, situé à Sainte-Clotilde, rue des jacinthes. Ce bien se compose d'une entrée donnant sur une kitchenette, une pièce principale climatisée avec placard, une salle de bains avec wc et un emplacement de parking en sous-sol.\nPour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 249 € TTC à la charge du locataire comprenant 58 € TTC pour l'état des lieux. Loyer de base 400 €/mois. Provision sur charges 55 €/mois, régularisation annuelle. Dépôt de garantie 400 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
-  "caracteristiques": [
-   "Parking",
-   "Climatisation",
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 26 92 05",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-09T05:54+04:00"
- },
- {
   "id": "zimo-01a1a3fc-f32a-76d8-a1ce-12bb06642526",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/loue-t2-de-36-m2-a-bellepierre-saint-denis-reunion/01a1a3fc-f32a-76d8-a1ce-12bb06642526",
@@ -1873,44 +1836,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-04T02:59+04:00"
- },
- {
-  "id": "herren-immobilier-mobilier-com-location-appartement-7996-2222222222222222222_2",
-  "source": "Herren Immobilier",
-  "url": "https://www.herren-immobilier.com/location/appartement/7996-2222222222222222222_2",
-  "titre": "Chambres meublées à Ste Clotilde",
-  "prix": 500.0,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 71.0,
-  "meuble": true,
-  "photos": [
-   "https://www.herren-immobilier.com/images/com_jea/images/7996/main.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7996/preview.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7996/secondary/IMG-20260811-WA0004.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7996/secondary/IMG-20260811-WA0005.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7996/secondary/IMG-20261007-WA0000.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7996/secondary/IMG-20261007-WA0001.jpg",
-   "https://www.herren-immobilier.com/images/stories/snpi.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7968/min.jpg"
-  ],
-  "description": "> Chambres meublées � Ste Clotilde Réf : 1798 � Adresse : 97490 STE CLOTILDE Avantages Proximité Ecole(s) Proximité Commerces Proximité Transp...",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Herren Immobilier",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "herren-location@orange.fr",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-02T21:37+04:00"
  },
  {
   "id": "superimmo--annonces-location-appartement-30m-saint-denis-97400-x10pmrd",
@@ -4368,6 +4293,46 @@
   "vu": "2026-11-04T07:04+04:00"
  },
  {
+  "id": "bienici-citya-immobilier-501991-GES05150093-34",
+  "source": "Bien'ici",
+  "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/2pieces/citya-immobilier-501991-GES05150093-34",
+  "titre": "T2 58 m²",
+  "prix": 604.7,
+  "commune": "Saint-Denis",
+  "quartier": "Le Butor - Champ-Fleuri - Sainte-Clotilde",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 58.88,
+  "meuble": false,
+  "photos": [
+   "https://file.bienici.com/photo/citya-immobilier-501991-GES05150093-34_box.ics.fr_cit_CITYA_STDENIS_tic_location_photo_filigrane-PITAYA-2530912030604643902-7325988515046946692.jpg"
+  ],
+  "description": "À LOUER : Appartement T2 situé à Sainte Clotilde, dans la résidence Pitaya. Ce bien immobilier offre un cadre de vie agréable et fonctionnel, idéal pour un couple ou une personne seule. Avec une superficie de 49.78 m², cet appartement se compose d'un salon lumineux, d'une chambre confortable, ainsi que d'une salle de bain et un WC. \n\nL'appartement est situé au deuxième étage d'un immeuble équipé d'un ascenseur, facilitant ainsi l'accès. La cuisine est aménagée, vous permettant de profiter d'un espace pratique pour préparer vos repas. De plus, le bien est doté d'une climatisation, garantissant un confort optimal durant les périodes chaudes.\n\nVous apprécierez également la terrasse, parfaite pour profiter des journées ensoleillées ou pour vous détendre en extérieur. Pour votre sécurité et votre tranquillité d'esprit, l'immeuble est équipé d'un digicode et d'un visiophone.\n\nCe logement dispose également d'un parking extérieur, vous offrant une solution de stationnement pratique. Situé dans un secteur calme de Sainte Clotilde, cet appartement est proche des commodités nécessaires à votre quotidien.\n\nN'attendez plus pour visiter ce bien qui allie confort et praticité. Contactez-nous pour organiser une visite et découvrir toutes les caractéristiques de cet appartement qui pourrait devenir votre futur chez-vous. \n Loyer de 604,70 euros par mois charges comprises dont 37,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). \n Soit avec Assurance Habitation et Assistance* ( 22.42 euros ) : 627,12 euros. \n Les honoraires charge locataire sont de 772,51 euros ( soit 13,12 euros/m² ) dont 178,41 euros pour état des lieux ( soit 3,03 euros/m² ). \n Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : \n <span class=\"importDescriptionDecorator\" data-url=\"https://www.citya.com/agences-immobilieres/saint-denis-97400/201#bareme-location\" data-type=\"agencyFeeUrl\">https://www.citya.com/agences-immobilieres/saint-denis-97400/201#bareme-location</span> \nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr.  *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.",
+  "caracteristiques": [
+   "Ascenseur",
+   "Climatisation",
+   "Parking (1)",
+   "2e étage",
+   "1 chambre",
+   "Varangue / balcon",
+   "Parking",
+   "Résidence sécurisée"
+  ],
+  "date": "2026-12-19T16:06:25.158Z",
+  "annonceur": "Citya Saint Denis",
+  "lat": -20.896569,
+  "lon": 55.479093,
+  "charges": 37,
+  "pro": true,
+  "tel": "0262 32 43 24",
+  "email": "",
+  "adresse": "45 rue de Paris, 97400 Saint-Denis",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-19T22:30+04:00"
+ },
+ {
   "id": "zimo-01a21542-a1dc-7653-b14c-b02da1331989",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-1-piece-20-m2/01a21542-a1dc-7653-b14c-b02da1331989",
@@ -5748,41 +5713,32 @@
   "vu": "2026-11-14T17:10+04:00"
  },
  {
-  "id": "figaro-111245325",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111245325.html",
-  "titre": "Location  appartement 1 pièce 31.96 m² à Saint denis chaudron (97490), 650 €",
+  "id": "zimo-01a1a1ee-3cba-79eb-8309-00150257a716",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/location-d-un-appartement/01a1a1ee-3cba-79eb-8309-00150257a716",
+  "titre": "Location d'un appartement",
   "prix": 650.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint denis chaudron",
+  "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "Studio",
-  "surface": 31.96,
+  "surface": 32.0,
   "meuble": null,
-  "photos": [
-   "https://lh3.googleusercontent.com/--qRxhISS0lG4OA8X_nwQlmwu8_Jx3Cbzi7XdBWlwJ47rg4tBQ-K_kEdN0XuGVZc8JEoNMKMZ78eLzOdBVio_AkQIWjX5OZ3S2v2Jw=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/nQ76c-aYi605SWpk4v9FTv6la2HhZxq3er6tEh-WuV2w9JckZijKpU2j2PMEQjk4LUoWmWwl3HavRpChDsB9QGi1t_MGs5sRwYzRVF4=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/N-FYEHxEdAPZO8wIhOxP-38mlMUQRO2HLgc5ftsZ85Mw9crPrndcURuR2_ypMc_GHTgiLgmjLvzge-DWZ_6bmbElcwAyJvlAjewN=rw-w940-h605-l80"
-  ],
-  "description": "Un studio situé au 1er étage d'une superficie de 32m2 composé d'une entrée, d'un séjour, d'une kitchenette et d'une salle de bains/WC.\nDisponible dès maintenant.\nEau, EDF inclus dans le loyer.\nLoyer avec charges : 650.00 €, dont :\n- provision pour charges : 40.00 €\n- Provision pour TEOM : 10.00 €\nDépôt de garantie : 600.00 €\nHonoraires de location : 415.00 € (10€/m² : visite, rédaction bail - 3€/m² : état des lieux)\nMVS ORPI : 02.62.51.74.74",
+  "photos": [],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 32 m²",
   "caracteristiques": [],
   "date": "",
-  "annonceur": "",
+  "annonceur": "Particulier · via leboncoin",
   "lat": null,
   "lon": null,
   "charges": null,
-  "pro": true,
-  "tel": "0262 51 74 74",
+  "pro": false,
+  "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/location-d-un-appartement/01a1a1ee-3cba-79eb-8309-00150257a716"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-11-03T19:05+04:00"
  },
  {
@@ -6222,44 +6178,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-03T23:11+04:00"
- },
- {
-  "id": "figaro-111413567",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111413567.html",
-  "titre": "Location meublée appartement 1 pièce 19.81 m² à Saint denis chaudron (97490), 661 €",
-  "prix": 661.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint denis chaudron",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 19.81,
-  "meuble": true,
-  "photos": [
-   "https://lh3.googleusercontent.com/XI12QypuD1FFoBLmPcjV5eGkgI8qLaAAS9iKU1EKKF1j-O0MTxPBNY__VwkNd8tcJbzvs75N3feQDfkv9qg9je31aMjOl-DDKrMOYuQ=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/x_kioLr9ErTREBiVImIXBi8RXyQYWbf50bhPV67e4u3_DY3hzxA8JY8SLsMpzOfsKVkIRTUEuTkSZITQKK7Mv7Ec87tQICQmQ2xvNbA=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/0_2sDaz8dWmy39Tg8uMD2zNliOZOZ8bfKnEb_EOMYwQS_UgUeah0beDvZKQqP44XhrQI3n39tccVfj-4ROy8EHV36YEVmp-2p5Z_t-w=rw-w940-h605-l80"
-  ],
-  "description": "RUNIMMO vous propose à la location à Sainte-Clotilde, proche de l'université dans une résidence récente, un studio meublé pour étudiant, de 19,81m² situé au 3ème étage avec ascenseur comprenant une entrée avec cuisine, une pièce principale lumineuse donnant sur un balcon et une salle de bains avec avec wc. Pour une visite contactez EMILIE au 0692 26 92 05.\nHonoraires de 258 € TTC à la charge du locataire comprenant 59 € TTC pour l'état des lieux. Loyer de base 612 €/mois. Provision sur charges 49 €/mois, régularisation annuelle. Dépôt de garantie 1 224 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
-  "caracteristiques": [
-   "Meublé",
-   "Varangue / balcon",
-   "Ascenseur",
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 26 92 05",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-28T06:45+04:00"
  },
  {
   "id": "zimo-01a26952-bb94-73df-b252-fa98563edee0",
@@ -7409,10 +7327,6 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298645370A1KILHAP000"
    },
    {
-    "source": "Figaro Immobilier",
-    "url": "https://immobilier.lefigaro.fr/annonces/annonce-112007131.html"
-   },
-   {
     "source": "EntreParticuliers",
     "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-meuble-bellepierre/ref-22939264"
    },
@@ -7488,47 +7402,35 @@
   "vu": "2026-11-04T10:18+04:00"
  },
  {
-  "id": "figaro-111352255",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111352255.html",
-  "titre": "Location  appartement 1 pièce 32.97 m² à Saint denis chaudron (97490), 700 €",
+  "id": "zimo-01a2175f-b0a8-7bb8-800f-824da22d5f8c",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-1-piece-33-m2/01a2175f-b0a8-7bb8-800f-824da22d5f8c",
+  "titre": "Appartement 1 pièce 33 m²",
   "prix": 700.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint denis chaudron",
+  "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "Studio",
-  "surface": 32.97,
+  "surface": 33.0,
   "meuble": null,
   "photos": [
-   "https://lh3.googleusercontent.com/4exUesf5hC7EiP2WnsXD4qHbAmRpNdn_-AZ0GDRpj3ZzHz8velYN_aTX4wEjy-x88bgnweiIIUhGrIiwFx5EFzsxwjloZsrqPT8noD8=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/uHr_nYG-j8p0Kt-PTRmVuNNUx-oF-94wkYZD620QVxOwX9hxXVnUpSL-aOxJAxL-Vrw0TEtWFIp4TGzPPn2bGDdgbLt-NJNMRCLZfSE=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/KNwjTU_k3rUyTBVjNpcGFxY2ii3K3DVpbOPiW27_w_WVAQ9FBr4gYwJrBNO9e_X_OHaiyBMfj_KhptlqVHpaA2X7sWmwGLGf3vJh=rw-w940-h605-l80"
+   "https://img.e-xiste.com/utCcNa_Dw4F8cTwHR8g-WkqLPH2LTkQnTrXyOaK_zrM/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_248612fd-3726-44bb-bb45-dddcf30caff0.jpg"
   ],
-  "description": "RUNIMMO vous propose en location un studio de 32,97 m2, situé à Sainte-Clotilde, rue Gaston deffere. Ce bien se compose d'une pièce principale lumineuse, donnant sur une vue mer et dégagée, un coin cuisine aménagée, une salle d'eau avec wc et une place de parking privative. Le petit + : un accès possible à la piscine de la résidence, une localisation idéale : proche des commerces et des commodités. Pour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 429 € TTC à la charge du locataire comprenant 99 € TTC pour l'état des lieux. Loyer de base 650 €/mois. Provision sur charges 50 €/mois, régularisation annuelle. Dépôt de garantie 650 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
-  "caracteristiques": [
-   "Parking",
-   "Piscine",
-   "Vue mer",
-   "Cuisine équipée"
-  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 33 m²",
+  "caracteristiques": [],
   "date": "",
-  "annonceur": "",
+  "annonceur": "Pro · via leboncoin",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "0692 26 92 05",
+  "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-1-piece-33-m2/01a2175f-b0a8-7bb8-800f-824da22d5f8c"
-   }
-  ],
-  "vu": "2026-11-26T19:23+04:00"
+  "aussi": [],
+  "vu": "2026-11-27T13:44+04:00"
  },
  {
   "id": "superimmo-onces-location-appartement-45m-sainte-clotilde-97490-x12dv2z",
