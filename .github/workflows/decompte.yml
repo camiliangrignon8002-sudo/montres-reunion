@@ -1,12 +1,12 @@
-name: Décompte (mémoire)
+name: Décompte (garder en vie)
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # toutes les 6 h : republie l'état du compteur (ntfy oublie après 12 h)
+    - cron: "23 9 * * 1"   # chaque lundi : relit le compteur pour qu'il ne soit jamais effacé
   workflow_dispatch:
 
 jobs:
-  memoire:
+  relire:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

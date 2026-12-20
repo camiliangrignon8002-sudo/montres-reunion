@@ -372,14 +372,19 @@ Trouver une montre **et un détaillant officiel Rolex** à **Monaco**, puis en *
 Appli : https://camiliangrignon8002-sudo.github.io/montres-reunion/decompte/
 
 Un grand compteur « 94 sur 94 ». Chaque personne ouvre le lien sur son téléphone et appuie
-**une seule fois** sur **Oui, c'est fait** : le chiffre baisse **en direct pour tout le monde**.
-Aucun compte, aucune connexion. « Annuler mon oui » corrige une erreur.
+**une seule fois** sur **C'est fait** : le chiffre baisse **en direct pour tout le monde** (moins d'une seconde),
+et il reste enregistré : actualiser ne le remet jamais à 94. Aucun compte, aucune connexion.
+« Annuler » retire son propre « oui ».
 
 - **Remettre à 94** : ouvrir le lien avec `#gerer` à la fin
   (https://camiliangrignon8002-sudo.github.io/montres-reunion/decompte/#gerer). Ce lien n'est pas protégé :
   ne le donne pas.
-- **Changer le total** : `TOTAL` dans `docs/decompte/index.html` (et le texte « sur 94 »).
-- Le compteur passe par ntfy.sh (sujet `decompte974-hfphg66cxew0`), sans compte. ntfy oublie les messages
-  après 12 h : le workflow **Décompte (mémoire)** (`decompte.py`) republie l'état toutes les 6 h.
-- Une personne = un téléphone : le « oui » est lié au navigateur. Effacer les données du navigateur ou
-  changer de téléphone permettrait de compter deux fois.
+- **Changer le total** : `TOTAL` dans `docs/decompte/index.html` (et dans `decompte.py`).
+- Le compteur est hébergé sur **Abacus** (abacus.jasoncameron.dev, gratuit, sans compte), espace
+  `decompte974-hfphg66cxew0`, compteurs `oui` (nombre de « oui ») et `manche` (change à chaque remise à 94).
+  Le workflow **Décompte (garder en vie)** (`decompte.py`) le relit chaque lundi et affiche l'état.
+- Une personne = un téléphone : le « oui » est retenu par le navigateur. Effacer ses données de navigation
+  ou changer de téléphone permettrait de compter deux fois.
+- Les clés de modification du compteur sont dans la page : quelqu'un de très curieux pourrait le fausser.
+- Abacus accepte 30 demandes par 10 s par connexion internet : si tout le monde est sur le même Wi-Fi et
+  appuie à la même seconde, certains « oui » peuvent mettre quelques secondes à passer (la page réessaie toute seule).
