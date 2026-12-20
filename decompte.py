@@ -11,13 +11,15 @@ NS = "decompte974-hfphg66cxew0"  # le même nom que dans docs/decompte/index.htm
 TOTAL = 94
 
 
+def lire(cle):
+    r = requests.get(f"{API}/get/{NS}/{cle}", timeout=30)
+    r.raise_for_status()
+    return r.json()["value"]
+
+
 def main():
-    oui = requests.get(f"{API}/get/{NS}/oui", timeout=30)
-    manche = requests.get(f"{API}/get/{NS}/manche", timeout=30)
-    oui.raise_for_status()
-    manche.raise_for_status()
-    fait = oui.json()["value"]
-    print(f"Manche {manche.json()['value']} : {fait} ont appuyé, il en reste {max(0, TOTAL - fait)} sur {TOTAL}.")
+    fait = lire("plus") - lire("moins")
+    print(f"Tour {lire('tour')} : {fait} ont appuyé, il en reste {max(0, TOTAL - fait)} sur {TOTAL}.")
 
 
 if __name__ == "__main__":
