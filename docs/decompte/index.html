@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Décompte</title>
+<meta name="description" content="Compteur partagé en direct : chacun appuie une fois sur « Oui, c'est fait » et le chiffre baisse pour tout le monde.">
+<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Décompte">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#fbfbfd;--card:#fff;--ink:#1d1d1f;--mute:#6e6e73;--track:#e8e8ed;--blue:#0071e3;--green:#28a745;--red:#ff3b30}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--mute:#98989d;--track:#2c2c2e;--blue:#0a84ff;--green:#30d158;--red:#ff453a}}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+main{min-height:100%;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;gap:clamp(16px,3vh,32px);padding:max(28px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));max-width:560px;margin:0 auto}
+header{text-align:center}
+h1{margin:0;font-size:clamp(32px,8vw,44px);line-height:1.05;font-weight:700;letter-spacing:-.02em}
+header p{margin:8px 0 0;color:var(--mute)}
+#live{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--mute);margin-top:6px}
+#live i{width:8px;height:8px;border-radius:50%;background:var(--track)}
+#live.on i{background:var(--green)}
+#ringbox{position:relative;width:min(78vw,46vh,400px);aspect-ratio:1;align-self:center}
+#ringbox svg{width:100%;height:100%;transform:rotate(-90deg);display:block}
+circle{fill:none;stroke-width:22;stroke-linecap:round}
+#track{stroke:var(--track)}
+#arc{stroke:var(--blue);transition:stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1),stroke .4s}
+.done #arc{stroke:var(--green)}
+#center{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+#num{font-size:clamp(84px,26vw,150px);font-weight:700;line-height:.9;letter-spacing:-.05em;font-variant-numeric:tabular-nums;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+#num.pop{transform:scale(.9)}
+#of{font-size:clamp(20px,5vw,26px);font-weight:600;color:var(--mute);margin-top:6px;font-variant-numeric:tabular-nums}
+#lbl{font-size:15px;color:var(--mute);margin-top:2px}
+footer{width:100%;display:grid;gap:10px;justify-items:center}
+#go{width:100%;min-height:72px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:inherit;font-size:22px;font-weight:600;letter-spacing:-.01em;cursor:pointer;transition:transform .15s,background .3s,opacity .3s}
+#go:active{transform:scale(.97)}
+#go:disabled{opacity:.45;cursor:default}
+#go.ok{background:var(--green);opacity:1}
+#go svg{width:26px;height:26px;vertical-align:-5px;margin-right:8px}
+#go svg path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.link{background:none;border:0;color:var(--blue);font:inherit;font-size:16px;min-height:44px;padding:0 14px;cursor:pointer;border-radius:10px}
+#note{margin:0;font-size:14px;color:var(--mute);text-align:center;min-height:20px}
+#reset{color:var(--red);font-size:15px}
+[hidden]{display:none!important}
+.dlg{position:fixed;inset:0;background:rgba(0,0,0,.35);display:grid;place-items:center;padding:20px;z-index:5}
+.dlg>div{background:var(--card);border-radius:16px;padding:22px 20px 14px;max-width:320px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.dlg h2{margin:0 0 6px;font-size:18px}
+.dlg p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.dlg nav{display:flex;gap:8px}
+.dlg button{flex:1;min-height:44px;border-radius:12px;border:0;font:inherit;font-weight:600;cursor:pointer;background:var(--track);color:var(--ink)}
+.dlg .red{background:var(--red);color:#fff}
+@media (prefers-reduced-motion:reduce){#arc,#num,#go{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Décompte</h1>
+    <p>Appuie une seule fois quand c'est fait.</p>
+    <div id="live"><i></i><span>Connexion…</span></div>
+  </header>
+
+  <div id="ringbox" role="img" aria-label="Compteur">
+    <svg viewBox="0 0 240 240" aria-hidden="true">
+      <circle id="track" cx="120" cy="120" r="104"/>
+      <circle id="arc" cx="120" cy="120" r="104"/>
+    </svg>
+    <div id="center">
+      <div id="num" aria-live="polite">94</div>
+      <div id="of">sur 94</div>
+      <div id="lbl">restent</div>
+    </div>
+  </div>
+
+  <footer>
+    <button id="go" type="button" disabled>Connexion…</button>
+    <button id="undo" class="link" type="button" hidden>Annuler mon « oui »</button>
+    <p id="note"></p>
+    <button id="reset" class="link" type="button" hidden>Remettre à 94</button>
+  </footer>
+</main>
+
+<div id="dlg" class="dlg" hidden>
+  <div>
+    <h2>Tout remettre à 94 ?</h2>
+    <p>Le compteur repartira de zéro pour tout le monde.</p>
+    <nav><button id="no" type="button">Annuler</button><button id="yes" class="red" type="button">Remettre</button></nav>
+  </div>
+</div>
+
+<script>
+{
+// Réglages
+const TOTAL = 94;
+const SERVEUR = 'https://ntfy.sh';
+const SUJET = 'decompte974-hfphg66cxew0';   // le même nom dans decompte.py
+
+/* Le compteur est un journal partagé sur ntfy (aucun compte nécessaire) :
+   {t:"oui",id} une personne a coché, {t:"non",id} elle annule,
+   {t:"zero"} remise à 94, {t:"etat",oui:[…],apres} photo de l'état
+   (publiée toutes les 6 h par decompte.py, car ntfy oublie les messages après 12 h). */
+
+const $ = id => document.getElementById(id);
+const num = $('num'), go = $('go'), undo = $('undo'), note = $('note'), arc = $('arc'), ringbox = $('ringbox'), live = $('live');
+const C = 2 * Math.PI * 104;
+arc.style.strokeDasharray = C;
+const check = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+// Identifiant anonyme de ce téléphone : une personne = un seul « oui »
+let moi;
+try { moi = localStorage.getItem('decompte-id'); } catch (e) {}
+if (!moi) {
+  moi = Array.from(crypto.getRandomValues(new Uint8Array(9)), b => (b % 36).toString(36)).join('');
+  try { localStorage.setItem('decompte-id', moi); } catch (e) {}
+}
+
+const journal = [], vus = new Set();
+let oui = new Set(), attente = null, connecte = false, affiche = TOTAL;
+
+function calcule() {
+  let s = new Set();
+  journal.forEach((m, k) => {
+    if (m.t === 'oui') s.add(m.id);
+    else if (m.t === 'non') s.delete(m.id);
+    else if (m.t === 'zero') s.clear();
+    else if (m.t === 'etat' && Array.isArray(m.oui)) {
+      s = new Set(m.oui.map(String));
+      const j = journal.findIndex(x => x._id === m.apres);
+      for (let i = j + 1; i < k; i++) {
+        const x = journal[i];
+        if (x.t === 'oui') s.add(x.id); else if (x.t === 'non') s.delete(x.id); else if (x.t === 'zero') s.clear();
+      }
+    }
+  });
+  oui = s;
+  if (attente !== null && oui.has(moi) === attente) attente = null;
+}
+
+function dessine() {
+  const coche = attente !== null ? attente : oui.has(moi);
+  const n = oui.size + (attente === true && !oui.has(moi) ? 1 : 0) - (attente === false && oui.has(moi) ? 1 : 0);
+  const reste = Math.max(0, TOTAL - n);
+  if (reste !== affiche) { num.classList.add('pop'); setTimeout(() => num.classList.remove('pop'), 180); affiche = reste; }
+  num.textContent = reste;
+  $('lbl').textContent = reste === 0 ? 'tout le monde a coché' : reste === 1 ? 'reste' : 'restent';
+  arc.style.strokeDashoffset = C * (1 - reste / TOTAL);
+  ringbox.classList.toggle('done', reste === 0);
+  ringbox.setAttribute('aria-label', reste + ' sur ' + TOTAL + ' restent');
+  live.classList.toggle('on', connecte);
+  live.lastChild.textContent = connecte ? 'En direct' : 'Connexion…';
+  if (!connecte && !journal.length) return;
+  go.disabled = coche || attente !== null;
+  go.classList.toggle('ok', coche);
+  go.innerHTML = coche ? check + "C'est noté" : 'Oui, c\u2019est fait';
+  undo.hidden = !coche || attente !== null;
+}
+
+function recoit(d) {
+  if (vus.has(d.id)) return;
+  vus.add(d.id);
+  let m;
+  try { m = JSON.parse(d.message); } catch (e) { return; }
+  if (!m || typeof m !== 'object') return;
+  m._id = d.id;
+  if (m.id != null) m.id = String(m.id);
+  journal.push(m);
+  calcule(); dessine();
+}
+
+function ecoute() {
+  const es = new EventSource(SERVEUR + '/' + SUJET + '/sse?since=all');
+  const lent = setTimeout(() => { if (!connecte) note.textContent = 'Connexion lente… vérifie ton réseau.'; }, 10000);
+  es.onopen = () => { clearTimeout(lent); connecte = true; if (note.textContent.startsWith('Connexion')) note.textContent = ''; dessine(); };
+  es.onmessage = e => { try { const d = JSON.parse(e.data); if (d.event === 'message') recoit(d); } catch (x) {} };
+  es.onerror = () => { connecte = false; dessine(); };
+}
+
+async function envoie(m) {
+  for (let essai = 0; essai < 6; essai++) {
+    try {
+      const r = await fetch(SERVEUR + '/' + SUJET, { method: 'POST', body: JSON.stringify(m) });
+      if (r.ok) return true;
+    } catch (e) {}
+    await new Promise(r => setTimeout(r, 1500 * (essai + 1)));
+  }
+  return false;
+}
+
+async function change(val) {
+  attente = val; dessine();
+  const ok = await envoie({ t: val ? 'oui' : 'non', id: moi });
+  if (!ok) { attente = null; note.textContent = "Ça n'est pas passé. Vérifie ta connexion et réessaie."; }
+  else note.textContent = val ? 'Merci !' : '';
+  // l'écho du serveur confirme ; sans écho après 8 s, on revient à l'état reçu
+  setTimeout(() => { if (attente === val) { attente = null; dessine(); } }, 8000);
+  dessine();
+}
+
+go.addEventListener('click', () => { if (!go.disabled) change(true); });
+undo.addEventListener('click', () => change(false));
+
+// Gestion : ouvrir le lien avec #gerer pour afficher « Remettre à 94 »
+function gestion() { $('reset').hidden = location.hash !== '#gerer'; }
+addEventListener('hashchange', gestion); gestion();
+$('reset').addEventListener('click', () => { $('dlg').hidden = false; $('yes').focus(); });
+$('no').addEventListener('click', () => { $('dlg').hidden = true; });
+$('yes').addEventListener('click', async () => {
+  $('dlg').hidden = true;
+  note.textContent = (await envoie({ t: 'zero' })) ? 'Compteur remis à 94.' : "La remise à 94 n'est pas passée.";
+});
+
+dessine();
+ecoute();
+}
+</script>
+</body>
+</html>

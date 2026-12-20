@@ -364,3 +364,22 @@ Trouver une montre **et un détaillant officiel Rolex** à **Monaco**, puis en *
 3. Dans ce dépôt : Settings → Pages → Custom domain → `monalexcamilian.com` (GitHub crée le fichier `CNAME`), cocher « Enforce HTTPS ».
 4. Chez le vendeur du domaine, ajouter les enregistrements DNS de GitHub Pages : quatre `A` vers 185.199.108.153, 185.199.109.153,
    185.199.110.153, 185.199.111.153, et un `CNAME` `www` vers `camiliangrignon8002-sudo.github.io`.
+
+---
+
+# ✅ Décompte (94 personnes)
+
+Appli : https://camiliangrignon8002-sudo.github.io/montres-reunion/decompte/
+
+Un grand compteur « 94 sur 94 ». Chaque personne ouvre le lien sur son téléphone et appuie
+**une seule fois** sur **Oui, c'est fait** : le chiffre baisse **en direct pour tout le monde**.
+Aucun compte, aucune connexion. « Annuler mon oui » corrige une erreur.
+
+- **Remettre à 94** : ouvrir le lien avec `#gerer` à la fin
+  (https://camiliangrignon8002-sudo.github.io/montres-reunion/decompte/#gerer). Ce lien n'est pas protégé :
+  ne le donne pas.
+- **Changer le total** : `TOTAL` dans `docs/decompte/index.html` (et le texte « sur 94 »).
+- Le compteur passe par ntfy.sh (sujet `decompte974-hfphg66cxew0`), sans compte. ntfy oublie les messages
+  après 12 h : le workflow **Décompte (mémoire)** (`decompte.py`) republie l'état toutes les 6 h.
+- Une personne = un téléphone : le « oui » est lié au navigateur. Effacer les données du navigateur ou
+  changer de téléphone permettrait de compter deux fois.

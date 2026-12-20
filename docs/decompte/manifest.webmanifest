@@ -1,0 +1,14 @@
+{
+  "name": "Décompte",
+  "short_name": "Décompte",
+  "description": "Compteur partagé en direct : chacun appuie une fois sur « Oui, c'est fait »",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfbfd",
+  "theme_color": "#fbfbfd",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
