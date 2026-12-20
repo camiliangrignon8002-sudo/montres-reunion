@@ -1050,43 +1050,6 @@
   "vu": "2026-11-04T02:59+04:00"
  },
  {
-  "id": "figaro-111781451",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111781451.html",
-  "titre": "Location  appartement 1 pièce 19.17 m² à Saint denis chaudron (97490), 455 €",
-  "prix": 455.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint denis chaudron",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 19.17,
-  "meuble": null,
-  "photos": [
-   "https://lh3.googleusercontent.com/TjMBW55ZX3fLu7S_kEhbpuD7pbOEybVvqyYUasQrZeTAta2YYfGJP8CkrovVODRNXxvv_pcLcfs90lKbaAcGDydkx_WwpEEK3womVg=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/r7gPDd59NnxRGsXtr3eGLkVjEcpuUbkt4iWyrMLwB0Thssced2kD64Ga4gT6QS-hbAFdXsgtvGpAONMSHBAtg_kYz8XGV6yOF0Z3LA=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/wb9Y76tSJmZ3l6teiWCDKYrvXDed_ZHXGN6KNl01uXvS4hIhtYwl3BjAXIj4O9TUhsn9iAAhdUQ0fiVfxqziYxgn08q64wWKuSyW=rw-w940-h605-l80"
-  ],
-  "description": "RUNIMMO vous propose en location un appartement studio pour étudiant de 19,17 m2, situé à Sainte-Clotilde, rue des jacinthes. Ce bien se compose d'une entrée donnant sur une kitchenette, une pièce principale climatisée avec placard, une salle de bains avec wc et un emplacement de parking en sous-sol.\nPour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 249 € TTC à la charge du locataire comprenant 58 € TTC pour l'état des lieux. Loyer de base 400 €/mois. Provision sur charges 55 €/mois, régularisation annuelle. Dépôt de garantie 400 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
-  "caracteristiques": [
-   "Parking",
-   "Climatisation",
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 26 92 05",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-09T05:54+04:00"
- },
- {
   "id": "zimo-01a1a3fc-f32a-76d8-a1ce-12bb06642526",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/loue-t2-de-36-m2-a-bellepierre-saint-denis-reunion/01a1a3fc-f32a-76d8-a1ce-12bb06642526",
@@ -1755,26 +1718,24 @@
   "vu": "2026-12-15T18:01+04:00"
  },
  {
-  "id": "figaro-98661035",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-98661035.html",
-  "titre": "Location  appartement 1 pièce 20 m² à Moufia (97490), 500 €",
+  "id": "zimo-01a1c05e-3488-7827-8d4c-624deb71f85d",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-1-piece-20-m2/01a1c05e-3488-7827-8d4c-624deb71f85d",
+  "titre": "Appartement 1 pièce 20 m²",
   "prix": 500.0,
   "commune": "Saint-Denis",
-  "quartier": "Moufia",
+  "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "Studio",
   "surface": 20.0,
   "meuble": null,
   "photos": [
-   "https://lh3.googleusercontent.com/4AmR21oczw3d0xwlGeqTEe3VHkaEfugPmyOtPv01WvX2-UFQUQEW6BuTRJgF2j-X-KNoI38Fn2lfPo2SbofEZd9WLgAqD1pSSGmqGA=rw-w700-h660-l80"
+   "https://img.e-xiste.com/7aP0NSNsQ9Cnvly6bTwdO3Dr431JFk6OeveTwGLMioE/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_b66ff95b-a01d-476d-8b6d-bfe959eb1fc8.jpg"
   ],
-  "description": "A louer studio comprenant :\n1 kitchenette\n1 pièce principale climatisée\n1 SDE + WC\nPlacards aménagés",
-  "caracteristiques": [
-   "Climatisation"
-  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 20 m²",
+  "caracteristiques": [],
   "date": "",
-  "annonceur": "",
+  "annonceur": "Pro · via leboncoin",
   "lat": null,
   "lon": null,
   "charges": null,
@@ -1784,17 +1745,8 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-1-piece-20-m2/01a1c05e-3488-7827-8d4c-624deb71f85d"
-   },
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/studio/01a1a28d-46dc-72a3-8b45-667450f619e3"
-   }
-  ],
-  "vu": "2026-10-21T13:51+04:00"
+  "aussi": [],
+  "vu": "2026-11-03T22:03+04:00"
  },
  {
   "id": "zimo-01a1a41b-dcce-7010-900c-575b74aa0265",
@@ -3188,6 +3140,10 @@
     "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/hektor-lanouvelleagence-1119"
    },
    {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-111620729.html"
+   },
+   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/t1-meuble-au-coeur-du-centre-ville-de-saint-denis/01a23c56-0d1a-79d7-9b59-25e88acd5ad6"
    }
@@ -3530,6 +3486,10 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
+   {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-111708577.html"
+   },
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-t2-28m2-centre-ville-saint-denis/01a24097-85b6-71c5-a28a-d99c57ba02b9"
@@ -5897,49 +5857,6 @@
   "vu": "2026-11-03T20:07+04:00"
  },
  {
-  "id": "superimmo--annonces-location-appartement-31m-saint-denis-97490-x12jdl6",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-31m-saint-denis-97490-x12jdl6",
-  "titre": "Location appartement 1 pièce 31 m² Saint-Denis (97490)",
-  "prix": 650.0,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 31.0,
-  "meuble": null,
-  "photos": [
-   "https://photo.superimmo.com/whm67m5k0jzu6ix0zia3z634opou",
-   "https://photo.superimmo.com/cpmbbw8eo3stg5bugg3uo6qti5c2",
-   "https://photo.superimmo.com/2ro4w0uvxs847ex3o877x7nnkdnn",
-   "https://photo.superimmo.com/epuyjwe2pvqd8v4hkzcpniqj442a",
-   "https://photo.superimmo.com/q54i3sbt77gzmt34z3maks4konvd",
-   "https://photo.superimmo.com/vsrarye7b2pyusi3njg7jlun8ff6",
-   "https://photo.superimmo.com/w8v7fzlx6p2fh981ybyz0109tnc8",
-   "https://photo.superimmo.com/if6t864mxvmhoo2i6yayo19qutrr",
-   "https://photo.superimmo.com/2hv5alium3batuj8j4aj1gq7xlnu",
-   "https://photo.superimmo.com/8lh07lbve55w45d65jbw42897s0q",
-   "https://photo.superimmo.com/buuxsm93y2akect35wwpvqp89cp9",
-   "https://photo.superimmo.com/c5jhnpijnz5ff95ejspp6zl2rncq",
-   "https://photo.superimmo.com/2e0f6p6wl2r21ylzy804oiada365"
-  ],
-  "description": "Annonce appartement location 31 m² 1 pièce à Saint-Denis Un studio situé au 1er étage d'une",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Superimmo",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0262 51 74 74",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-24T21:53+04:00"
- },
- {
   "id": "pv-1298720888",
   "source": "ParuVendu",
   "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298720888A1KILHAP000",
@@ -7365,38 +7282,38 @@
   "vu": "2026-11-24T21:53+04:00"
  },
  {
-  "id": "pv-1298645370",
-  "source": "ParuVendu",
-  "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298645370A1KILHAP000",
-  "titre": "Location appartement 1 pièce de 26m2 à St denis (97400)",
+  "id": "superimmo--annonces-location-appartement-26m-saint-denis-97400-x12pq86",
+  "source": "Superimmo",
+  "url": "https://www.superimmo.com/annonces/location-appartement-26m-saint-denis-97400-x12pq86",
+  "titre": "Location appartement 1 pièce 26,09 m² Saint-Denis (97400)",
   "prix": 700.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "",
   "pieces": 1,
   "type": "Studio",
-  "surface": 26.0,
-  "meuble": true,
+  "surface": 26.09,
+  "meuble": null,
   "photos": [
-   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/c6/26/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2IyOGU1OWRiNWMyNWIxOTk2ZDNmOGVlZDlkMjExYjkzL3Bob3RvXzhjMmQ2OWE4N2IyMmJkZDE4ODhiOGI2MjVhMTg0YmZjLmpwZz8yMDI2MTIxNTA3MjIwNg_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/8d/11/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2IyOGU1OWRiNWMyNWIxOTk2ZDNmOGVlZDlkMjExYjkzL3Bob3RvX2Y2YTdhODIwZjhjYWI1NGQ4NWUzZGJlZGQxN2NkOGU2LmpwZz8yMDI2MTIxNTA3MjIwNg_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/05/fc/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2IyOGU1OWRiNWMyNWIxOTk2ZDNmOGVlZDlkMjExYjkzL3Bob3RvX2ViNGRkYTgyYTJmMTM4YTZlZGM4ZmY3NzYwNWFkZDVmLmpwZz8yMDI2MTIxNTA3MjIwNg_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/b1/80/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2IyOGU1OWRiNWMyNWIxOTk2ZDNmOGVlZDlkMjExYjkzL3Bob3RvX2ZlMjMzNmE5NGM3YmMzNzE0NWY0NDhkZTczMzA5MDFlLmpwZz8yMDI2MTIxNTA3MjIwNg_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/19/d2/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xLzMyNjEzNmI2MTVmMDg2NDExZTZlNjljNTJjZTYzMjAxL3Bob3RvX2JhYjc1ZGU1NTFiNzNkNjM0OTU3NGI3YmViOGI4YmEyLmpwZz8yMDI2MTIwODA3MjAwMQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/91/c4/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2Y2ZjBkNDAzNjg3ZDE2ODQ0ZWI0NGMwYzExMTY2NWIxL3Bob3RvX2ZiNmMwYWZhNWEyODYzZTY5MjUzY2Q2Y2QxZTU0NTMyLmpwZz8yMDI2MTIwNDIzNTYwMg_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/17/9f/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTEtLTEyMDI1MjIzMTM1ODg1OTgxMzgxLmpwZz8yMDI2MTIxNTEyNDEwNw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/immoplusreunion.staticlbi.com/32/86/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xLzIxZDIwYzE0YWJlZGUzZmYzOWY3NmQ1MzAzNjBlMGViL3Bob3RvXzg5MzBmNGU2MTVkMDhkNzFhOTQ1MDAzYjg2MGIyNzA5LmpwZz8yMDI2MTIxNTA3MjI0NA_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/herrenimmo.staticlbi.com/ae/ac/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2U0MDljY2EyMjdmNmNkMTg2NzAyMGY0NDM1NWQ1ZjdmL3Bob3RvXzM0YjFhM2MwMzc5ZTkyY2ZmNmRlNTBkNmJjYzM5YjEzLmpwZz8yMDI2MTIxNTA1MTUwNQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/6d/2d/L2NhY2hlL2I3ZmEyYzBmYmFjMGM5MGFiMDg0OTQwODdiNjg5YTBiX2MzNmQ3NGY5MzdfMTkyMC1iaWcuanBnPzIwMjYxMjE1MDEzOTQ5_rct?func=crop&w=1000&gravity=auto"
+   "https://photo.superimmo.com/s0z9r0rruqke6dc6f7lmkcv6gso7",
+   "https://photo.superimmo.com/v2lmn0tgzueex2988y7jctzhg8ej",
+   "https://photo.superimmo.com/ibayd3gt8k70k8qenqi77n2on2js",
+   "https://photo.superimmo.com/3vzbnx7aa8h25pkvejeg2skfll7a",
+   "https://photo.superimmo.com/c3yyd1rnesurfilvythbnmvjufz6",
+   "https://photo.superimmo.com/wrtp1dplgvxlmr359ke3ty5vlar1",
+   "https://photo.superimmo.com/g16ji4391gu8lz560js3cmcv537k",
+   "https://photo.superimmo.com/zvo4o7qbbm488fl4us46velwfjjk",
+   "https://photo.superimmo.com/8cfpdnx6w08oceoqcmqhhlpwhc5k",
+   "https://photo.superimmo.com/8uugti8u06cuch3c97rezkjsy67s",
+   "https://photo.superimmo.com/w27cxy23hp2c5zia7ku6389va9lu",
+   "https://photo.superimmo.com/v31xmk00ojf7i4lejn40s6zhoeho",
+   "https://photo.superimmo.com/az661plup5x3syx58qizltuhp8hh",
+   "https://photo.superimmo.com/kcbd9lamjpmzq59deqtylppk0h4n",
+   "https://photo.superimmo.com/qktqknn7i5xr9a8egw814qde3wd9"
   ],
-  "description": "Profitez d'un studio meublé de 26 m2 en rez-de-jardin à Bellepierre, avec cuisine ouverte, salle d'eau, varangue et jardin, ainsi qu'une place de parking extérieure.\nLNA, vous propose un studio d'nviron 26 m2 meublé rez-de-jardin sur le secteur de Bellepierre, elle est composé d'une cuisine ouverte sur la pièce principale, une salle d'eau avec wc, une varangue avec un jardin, et une place de parking extérireur. LNA, service immobilier sur-mesure ! Info et visite : Pascal Malet\nDétails :\nNombre de pièces : 1\nNb de salle d'eau : 1\nTerrasse : 1\nNombre de wc : 1\nNombre de parking : 1\nPart Honoraires Etat des lieux : 79.05 €\nCharges : 53 €/mois\nNom du négociateur : MALET Pascal\nLieu : DOM-TOM (97)",
-  "caracteristiques": [
-   "Meublé",
-   "Varangue / balcon",
-   "Parking",
-   "Jardin"
-  ],
+  "description": "Annonce appartement location 26,09 m² 1 pièce à Saint-Denis LNA, vous propose un studio d'nviron 26",
+  "caracteristiques": [],
   "date": "",
-  "annonceur": "LA NOUVELLE AGENCE",
+  "annonceur": "Superimmo",
   "lat": null,
   "lon": null,
   "charges": null,
@@ -7407,6 +7324,14 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
+   {
+    "source": "ParuVendu",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298645370A1KILHAP000"
+   },
+   {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-112007131.html"
+   },
    {
     "source": "EntreParticuliers",
     "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-meuble-bellepierre/ref-22939264"
