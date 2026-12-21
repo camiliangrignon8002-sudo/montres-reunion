@@ -144,35 +144,6 @@
   "vu": "2026-11-03T19:05+04:00"
  },
  {
-  "id": "zimo-01a1a0d1-e2b9-7998-8661-c5f72faa2e4f",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio/01a1a0d1-e2b9-7998-8661-c5f72faa2e4f",
-  "titre": "Appartement Location Saint-Denis 1p 30m² 350€",
-  "prix": 350.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 30.0,
-  "meuble": null,
-  "photos": [],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 30 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-03T14:09+04:00"
- },
- {
   "id": "zimo-01a1a50f-f560-7b04-8a7c-c5de536166ae",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/loue-studio-au-rez-de-chaussee/01a1a50f-f560-7b04-8a7c-c5de536166ae",
@@ -795,54 +766,35 @@
   "vu": "2026-11-04T05:23+04:00"
  },
  {
-  "id": "superimmo--annonces-location-appartement-24m-saint-denis-97400-x12mhk1",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-24m-saint-denis-97400-x12mhk1",
-  "titre": "Location appartement 1 pièce 24,49 m² Saint-Denis (97400)",
+  "id": "zimo-01a259ec-f231-77d3-afae-71e177384325",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-1-piece-24-m2/01a259ec-f231-77d3-afae-71e177384325",
+  "titre": "Appartement 1 pièce 24 m²",
   "prix": 440.0,
   "commune": "Saint-Denis",
-  "quartier": "",
+  "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "T1",
-  "surface": 24.49,
+  "surface": 24.0,
   "meuble": null,
   "photos": [
-   "https://photo.superimmo.com/h11i6ikw5z7aa8me604m91k830pf",
-   "https://photo.superimmo.com/h40n7lsn1dx7pne6iqh5ib4mtv9a",
-   "https://photo.superimmo.com/457e4vm7cu94a9bshcyv8rt6pjt6",
-   "https://photo.superimmo.com/fir17izy9h4d6ktmet0lkd3gi5o9",
-   "https://photo.superimmo.com/k46zjps5h74463slmwqc06by9nh0",
-   "https://photo.superimmo.com/6vvyi6tzd8mntflyzol8iscoxbfm",
-   "https://photo.superimmo.com/s4fcqubzdcaatazssrvfvy37w6es",
-   "https://photo.superimmo.com/bsk0ew3uny8qumbir3tvk8swkmnw",
-   "https://photo.superimmo.com/m7cuvurkp7bdjgjbf8ay3fv1otm5",
-   "https://photo.superimmo.com/1d9wrcsw3cdrdnl2s7afspc14dvh",
-   "https://photo.superimmo.com/nm3x77vdz44d5muw4prjioirxbav",
-   "https://photo.superimmo.com/htjlbdtbakstecj773hbz86lpzc1",
-   "https://photo.superimmo.com/ex41rhq2rrms4k06z2q2jfcnigl3",
-   "https://photo.superimmo.com/ng3ancp6awko4ddjbbs1hi0w3n3n",
-   "https://photo.superimmo.com/f3ynboze3s3ntj50hjprlnn4f9mt"
+   "https://img.e-xiste.com/gMOwkBKgGG4_abvvA7dW4a_jRkbPU-GzohKKHuTYh0s/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_5347e5e1-0fee-400f-b880-52b846363a5e.jpg"
   ],
-  "description": "Annonce appartement location 24,49 m² 1 pièce à Saint-Denis MON AGENCE IMMOBILIERE vous propose à la",
+  "description": "Location T1 Saint-Denis (974) 1 pièces 24 m²",
   "caracteristiques": [],
   "date": "",
-  "annonceur": "Superimmo",
+  "annonceur": "Pro · via leboncoin",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "0262 56 44 34",
+  "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-1-piece-24-m2/01a259ec-f231-77d3-afae-71e177384325"
-   }
-  ],
-  "vu": "2026-12-04T14:18+04:00"
+  "aussi": [],
+  "vu": "2026-12-21T23:05+04:00"
  },
  {
   "id": "zimo-01a1a189-dd87-7efc-b93b-26cd262c4545",
@@ -1464,6 +1416,35 @@
   "vu": "2026-11-03T22:03+04:00"
  },
  {
+  "id": "zimo-01a299db-0e44-7938-9f65-85a4130249c1",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/studio/01a299db-0e44-7938-9f65-85a4130249c1",
+  "titre": "Appartement Location Saint-Denis 1p 20m² 493€",
+  "prix": 493.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 20.0,
+  "meuble": null,
+  "photos": [],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 20 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-21T23:05+04:00"
+ },
+ {
   "id": "zimo-01a1a4ee-2fb6-77a0-ab67-0bb3b6db702f",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/appartement-f1/01a1a4ee-2fb6-77a0-ab67-0bb3b6db702f",
@@ -2032,40 +2013,6 @@
   "vu": "2026-11-03T17:23+04:00"
  },
  {
-  "id": "zimo-01a1ca93-030f-7780-b6cc-16e135e346cc",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/agreable-studio-meuble-etudiant-st-denis-510-mois/01a1ca93-030f-7780-b6cc-16e135e346cc",
-  "titre": "Agréable studio meublé étudiant St-Denis 510/mois",
-  "prix": 510.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 21.0,
-  "meuble": true,
-  "photos": [
-   "https://img.e-xiste.com/doRzXmyzlk7h8E1vrZHlUIzqTTa0EHhhhdh_roKxfTs/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_2b785ed8-c5a9-4dce-8384-01e61567f18d.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 21 m²",
-  "caracteristiques": [
-   "Meublé",
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-11T17:30+04:00"
- },
- {
   "id": "zimo-019f76f9-3f7f-7cff-a68f-356f105478c9",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/location-appartement-1-piece-20-04-m2-a-sainte-clotilde/019f76f9-3f7f-7cff-a68f-356f105478c9",
@@ -2319,35 +2266,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-15T20:56+04:00"
- },
- {
-  "id": "zimo-01a1a39c-14cf-726d-86c9-738092b4e6e9",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-sainte-clotilde-1-piece-s-20-04-m2/01a1a39c-14cf-726d-86c9-738092b4e6e9",
-  "titre": "Appartement SAINTE CLOTILDE 1 pièce(s) 20.04 m2",
-  "prix": 520.0,
-  "commune": "Saint-Denis",
-  "quartier": "Sainte-Clotilde",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 20.0,
-  "meuble": null,
-  "photos": [],
-  "description": "Location T1 Saint-Denis (974) 1 pièces 20 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via Properstar",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-04T02:59+04:00"
  },
  {
   "id": "getim-etim-com-location-appartement-saint-denis-97400-18896534-htm",
@@ -2970,6 +2888,10 @@
   "aussi": [
    {
     "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio-26-m2-ste-clotilde-avec-parking/01a299a8-4daf-7965-b191-8735b7cc5384"
+   },
+   {
+    "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/centre-ville/01a28ad1-6f5d-76e5-8a26-fd5a5bd87733"
    }
   ],
@@ -3103,6 +3025,10 @@
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/a-louer-studio-ste-clotilde-bois-de-nefles/01a1a5aa-9f0d-7a05-8cc8-4b616f4fe766"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/meuble-1-piece-20-m2/01a299fa-cfb7-7731-aa85-2793a03004d1"
    }
   ],
   "vu": "2026-11-04T12:27+04:00"
@@ -3867,6 +3793,39 @@
   "vu": "2026-12-02T21:37+04:00"
  },
  {
+  "id": "zimo-01a2999a-8379-7561-bdc9-33daf94bf5f4",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/studio-meuble-sainte-clotilde-centre/01a2999a-8379-7561-bdc9-33daf94bf5f4",
+  "titre": "Studio meublé Sainte Clotilde centre",
+  "prix": 595.0,
+  "commune": "Saint-Denis",
+  "quartier": "Sainte-Clotilde",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 28.0,
+  "meuble": true,
+  "photos": [
+   "https://img.e-xiste.com/QEm5k2tq8_0o7s00Bv41N0Hlirb6doY50JQRI6jC8dQ/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_a5aab9b8-de8c-45bf-9630-fd05fa956c10.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 28 m²",
+  "caracteristiques": [
+   "Meublé"
+  ],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-21T23:05+04:00"
+ },
+ {
   "id": "zimo-01a27a87-3ed9-75bb-a570-4f2e73810847",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-moufia-prox-universite/01a27a87-3ed9-75bb-a570-4f2e73810847",
@@ -4416,8 +4375,8 @@
   "caf": false,
   "aussi": [
    {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/2pieces/citya-immobilier-501991-GES05150093-34"
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-59-m2/01a29923-f9e1-729a-8c5b-554e2a88b7b3"
    }
   ],
   "vu": "2026-12-19T22:30+04:00"
@@ -4585,6 +4544,41 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-30T07:02+04:00"
+ },
+ {
+  "id": "zimo-01a299b6-26a5-7c78-8536-96c571ee7057",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/studio-1-piece-22-m2-avec-terrasse-jardin-et-parking-sainte-clotilde/01a299b6-26a5-7c78-8536-96c571ee7057",
+  "titre": "STUDIO 1 PIÈCE - 22 m² - AVEC TERRASSE, JARDIN ET PARKING - SAINTE-CLOTILDE",
+  "prix": 610.0,
+  "commune": "Saint-Denis",
+  "quartier": "Sainte-Clotilde",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 22.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/DZfbu8JAyvcFsAWpK82x__yNMcwPzP1ISIFSEzdVTYA/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_37554bca-917d-429e-b8b1-8175bb48fd27.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 22 m²",
+  "caracteristiques": [
+   "Varangue / balcon",
+   "Parking",
+   "Jardin"
+  ],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-21T23:05+04:00"
  },
  {
   "id": "bienici-hektor-CABINETHABILIS-4331",
@@ -4952,6 +4946,39 @@
   "vu": "2026-12-13T14:01+04:00"
  },
  {
+  "id": "zimo-01a299e4-17a0-79e2-93ae-e79ead5149f0",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/studio-meuble-centre-ville/01a299e4-17a0-79e2-93ae-e79ead5149f0",
+  "titre": "Studio meuble centre ville",
+  "prix": 630.0,
+  "commune": "Saint-Denis",
+  "quartier": "Centre-ville",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 18.0,
+  "meuble": true,
+  "photos": [
+   "https://img.e-xiste.com/wfU1srKB8B05yfYgDiRD_vos-PzqyOAu9oPOkt2A1ms/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_08e77c3b-dc37-48f5-b449-6f9288887cf9.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 18 m²",
+  "caracteristiques": [
+   "Meublé"
+  ],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-04T03:52+04:00"
+ },
+ {
   "id": "zimo-01a259ec-e686-7bfe-bde8-441af291d717",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/appartement-t1-meuble-avec-belle-varangue-vue-degagee/01a259ec-e686-7bfe-bde8-441af291d717",
@@ -5059,35 +5086,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-19T19:15+04:00"
- },
- {
-  "id": "zimo-01a1a3ae-1ea2-7c66-92d7-38f1b9dbd9d2",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/charmant-studio-de-18-m2/01a1a3ae-1ea2-7c66-92d7-38f1b9dbd9d2",
-  "titre": "Charmant studio de 18 m²",
-  "prix": 630.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 18.0,
-  "meuble": null,
-  "photos": [],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 18 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-04T03:52+04:00"
  },
  {
   "id": "zimo-01a1a38f-646a-7ea7-9fad-cbbf3b2f6a33",
@@ -5285,39 +5283,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-03T22:03+04:00"
- },
- {
-  "id": "zimo-01a1f3e1-04ef-73ff-a9c5-f4f9d596aaa9",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-meuble-ste-clotilde/01a1f3e1-04ef-73ff-a9c5-f4f9d596aaa9",
-  "titre": "Studio meublé Ste Clotilde",
-  "prix": 642.0,
-  "commune": "Saint-Denis",
-  "quartier": "Sainte-Clotilde",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 22.0,
-  "meuble": true,
-  "photos": [
-   "https://img.e-xiste.com/3qcDM06lbQP2C0A_g2jXLgW8sFwCxEZxJuGCezaOCFI/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_f16b4c4c-008e-48fd-9aa2-20a4303a91e8.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 22 m²",
-  "caracteristiques": [
-   "Meublé"
-  ],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-19T17:35+04:00"
  },
  {
   "id": "zimo-01a2469d-6f7d-7674-8de6-237024f1183e",
@@ -5521,6 +5486,37 @@
    }
   ],
   "vu": "2026-11-27T04:39+04:00"
+ },
+ {
+  "id": "zimo-01a29931-38ae-785e-80f7-cbc8de35ea90",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/location-appartement-entree-ouest-saint-denis/01a29931-38ae-785e-80f7-cbc8de35ea90",
+  "titre": "Location appartement entrée ouest saint denis",
+  "prix": 650.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 31.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/f8DLSo4i44HQFw0MD8dvvGh1LZflyxLhPIh6EfcZ4OU/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_e05ae8df-1b34-47a5-afa6-b2688e69f4af.jpg"
+  ],
+  "description": "Location T2 Saint-Denis (974) 2 pièces 31 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-21T23:05+04:00"
  },
  {
   "id": "zimo-01a2614f-d072-72b2-bfd2-33fe13ebd359",
@@ -6227,37 +6223,6 @@
   "vu": "2026-11-03T23:11+04:00"
  },
  {
-  "id": "zimo-01a26952-bb94-73df-b252-fa98563edee0",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-meuble-face-college-st-michel/01a26952-bb94-73df-b252-fa98563edee0",
-  "titre": "Studio meublé face collège St Michel",
-  "prix": 665.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 25.0,
-  "meuble": true,
-  "photos": [],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 25 m²",
-  "caracteristiques": [
-   "Meublé"
-  ],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-13T02:20+04:00"
- },
- {
   "id": "zimo-01a1e464-f495-7f9a-9141-8d860eaf8484",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/appartement-1-piece-21-m2/01a1e464-f495-7f9a-9141-8d860eaf8484",
@@ -6417,6 +6382,37 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-21T18:51+04:00"
+ },
+ {
+  "id": "zimo-01a299f6-ad81-7574-940c-8b5234dd84b8",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-2-pieces-48-m2/01a299f6-ad81-7574-940c-8b5234dd84b8",
+  "titre": "Appartement 2 pièces 48 m²",
+  "prix": 676.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 48.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/xLz8HPHdb0jNF2OcHZgISETEj5zZ9rbm3sCLx7v4nP8/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_b3cd1209-fa27-4876-8690-d72846907f76.jpg"
+  ],
+  "description": "Location T2 Saint-Denis (974) 2 pièces 48 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via SeLoger",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-21T23:05+04:00"
  },
  {
   "id": "zimo-01a1a34d-f970-7d02-be73-13ddf8358aea",
@@ -6690,51 +6686,6 @@
   "vu": "2026-11-25T17:04+04:00"
  },
  {
-  "id": "superimmo-o-com-annonces-location-appartement-57m-le-port-97420-xuzxfa",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-57m-le-port-97420-xuzxfa",
-  "titre": "Location appartement 2 pièces 57,6 m² Le Port (97420)",
-  "prix": 680.0,
-  "commune": "Le Port",
-  "quartier": "",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 57.6,
-  "meuble": null,
-  "photos": [
-   "https://photo.superimmo.com/cj27ff0br1p04ue1jtulwyk52lt1",
-   "https://photo.superimmo.com/fi3jdhfa9tl0bvamcs1qgf9wpjj2",
-   "https://photo.superimmo.com/h2t24ccg9x0xdugrorgc0gyheyz7",
-   "https://photo.superimmo.com/8o5s2krupx4g3lafvsilinu2ppwi",
-   "https://photo.superimmo.com/35mj35f38nwbj34grxn9ncv9r8ht",
-   "https://photo.superimmo.com/3r6oqqz35q5xe4q8wtuuyd5lers5",
-   "https://photo.superimmo.com/37ba7k13agvh383xnjddzm1fjhsk",
-   "https://photo.superimmo.com/zqzy6lanxt4oophceywlkzjpjgb6",
-   "https://photo.superimmo.com/y9bb8xi1i0b13v2hzzse1ws0xo9n",
-   "https://photo.superimmo.com/fpo94a73uzd7p959el75eakyzfe5",
-   "https://photo.superimmo.com/0beupna6vtodpjjq12ap2cxft9ee",
-   "https://photo.superimmo.com/emovjm7b0qmppusdk33dl03k4o26",
-   "https://photo.superimmo.com/hocv1sp4jwg4ntg5essiqznwjcxo",
-   "https://photo.superimmo.com/ob0lcbg7vhjiyth8sfuubq3t6h5o",
-   "https://photo.superimmo.com/7l9yrjngoeea5d6ggi773jz77qpe"
-  ],
-  "description": "Annonce appartement location 57,6 m² 2 pièces à Le Port - Bd de Toulouse - dans la",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Superimmo",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 53 38 57",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord-Ouest",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-18T13:44+04:00"
- },
- {
   "id": "zimo-01a1a189-df7b-78cb-b3c1-c59c4b2abbc0",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/appartement-2-pieces-44-m2/01a1a189-df7b-78cb-b3c1-c59c4b2abbc0",
@@ -6798,7 +6749,12 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-confortable-pour-jeune-famille/01a299e4-447d-798e-987c-a1f6f8c2a2e2"
+   }
+  ],
   "vu": "2026-12-21T13:10+04:00"
  },
  {
@@ -7127,6 +7083,37 @@
   "caf": true,
   "aussi": [],
   "vu": "2026-11-22T02:12+04:00"
+ },
+ {
+  "id": "zimo-01a1c59a-28aa-7719-9a32-e52bf56ad560",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-2-pieces-30-m2/01a1c59a-28aa-7719-9a32-e52bf56ad560",
+  "titre": "Appartement 2 pièces 30 m²",
+  "prix": 690.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 30.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/h5VuE7dYHV6wgIBoTz-ky3kdaXaV4mzAz_vSUQfrApM/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_91982464-1e4b-4af2-980b-93b8b82cc427.jpg"
+  ],
+  "description": "Location T2 Saint-Denis (974) 2 pièces 30 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-10T17:23+04:00"
  },
  {
   "id": "superimmo-onces-location-appartement-44m-sainte-clotilde-97490-x12cqfs",
@@ -8204,39 +8191,6 @@
   "vu": "2026-12-21T06:15+04:00"
  },
  {
-  "id": "zimo-01a288b0-480c-7d7f-8369-b4950e837d6b",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/t2-duplex-a-montgaillard-vue-mer/01a288b0-480c-7d7f-8369-b4950e837d6b",
-  "titre": "T2 Duplex à Montgaillard vue Mer",
-  "prix": 716.0,
-  "commune": "Saint-Denis",
-  "quartier": "Montgaillard",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 31.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/otKZRJEVGlowVICaNTfzEAy65VdrmA9KmwAYiSxX5BY/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_92d2d40d-1a72-4f7d-b34c-2f34c5aefc6f.jpg"
-  ],
-  "description": "Location Duplex Saint-Denis (974) 2 pièces 31 m²",
-  "caracteristiques": [
-   "Vue mer"
-  ],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-18T20:18+04:00"
- },
- {
   "id": "zimo-01a24120-aebc-7326-a02d-96ac24c9ce6b",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/location-studio-meuble-st-denis-centre/01a24120-aebc-7326-a02d-96ac24c9ce6b",
@@ -8378,37 +8332,6 @@
    }
   ],
   "vu": "2026-12-16T22:01+04:00"
- },
- {
-  "id": "zimo-01a1c59a-28aa-7719-9a32-e52bf56ad560",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-2-pieces-30-m2/01a1c59a-28aa-7719-9a32-e52bf56ad560",
-  "titre": "Appartement 2 pièces 30 m²",
-  "prix": 725.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 30.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/_0s6tEZkWvU-vUA0WPo3xdnkgyVdr6T2Q09-hqW21Kg/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_fac61e11-6793-4e22-baf6-40cabf824a0e.jpg"
-  ],
-  "description": "Location T2 Saint-Denis (974) 2 pièces 30 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-10T17:23+04:00"
  },
  {
   "id": "zimo-01a259ec-e6cc-7d53-a579-f08908d55017",
