@@ -1,36 +1,5 @@
 [
  {
-  "id": "zimo-01a28bac-f4dd-7aeb-9829-0f873c34a9c1",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/t1-de-22-97m2-balcon-a-st-denis/01a28bac-f4dd-7aeb-9829-0f873c34a9c1",
-  "titre": "T1 de 22,97m²+balcon à St Denis",
-  "prix": 295.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 22.0,
-  "meuble": null,
-  "photos": [],
-  "description": "Location T1 Saint-Denis (974) 1 pièces 22 m²",
-  "caracteristiques": [
-   "Varangue / balcon"
-  ],
-  "date": "",
-  "annonceur": "Pro · via bien'ici",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-22T05:31+04:00"
- },
- {
   "id": "zimo-01a1a469-d8e7-79ce-8298-f26f3ed4839c",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-a-louer-parking/01a1a469-d8e7-79ce-8298-f26f3ed4839c",
@@ -4234,37 +4203,6 @@
   "vu": "2026-11-04T07:04+04:00"
  },
  {
-  "id": "zimo-01a29923-f9e1-729a-8c5b-554e2a88b7b3",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-2-pieces-59-m2/01a29923-f9e1-729a-8c5b-554e2a88b7b3",
-  "titre": "Appartement 2 pièces 59 m²",
-  "prix": 605.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 59.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/hWtcjS37qZR64wlwOx1AWkWAVy_0VdN6a1QkF8DsXsM/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_e9557d7a-5115-4f63-abda-d65f9b5dd548.jpg"
-  ],
-  "description": "Location T2 Saint-Denis (974) 2 pièces 59 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via bien'ici",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-22T20:53+04:00"
- },
- {
   "id": "zimo-01a21542-a1dc-7653-b14c-b02da1331989",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-1-piece-20-m2/01a21542-a1dc-7653-b14c-b02da1331989",
@@ -4352,37 +4290,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-03T21:13+04:00"
- },
- {
-  "id": "zimo-01a18a9c-b963-70e7-b1f6-6768cc4d8605",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-1-piece-31-m2/01a18a9c-b963-70e7-b1f6-6768cc4d8605",
-  "titre": "Appartement 1 pièce 31 m²",
-  "prix": 608.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 31.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/xI-G-yY2Vt6MYTPCqyHZrJQ8t00lzF14gAjkB5WCDyY/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_9bfb9d03-1842-4715-a36c-3f16c26e6f26.jpg"
-  ],
-  "description": "Location Duplex Saint-Denis (974) 1 pièces 31 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via bien'ici",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-10-30T07:02+04:00"
  },
  {
   "id": "zimo-01a299b6-26a5-7c78-8536-96c571ee7057",
@@ -6716,6 +6623,10 @@
   "caf": false,
   "aussi": [
    {
+    "source": "EntreParticuliers",
+    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-renove-meuble/ref-22943088"
+   },
+   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/studio-renove-meuble/01a27717-105c-76dc-88fc-bf571c96b329"
    },
@@ -7600,6 +7511,35 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-21T12:04+04:00"
+ },
+ {
+  "id": "zimo-01a1a177-8ce8-7713-88b0-489e97d3a2f0",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/reprise-de-bail/01a1a177-8ce8-7713-88b0-489e97d3a2f0",
+  "titre": "Reprise de bail",
+  "prix": 703.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 44.0,
+  "meuble": null,
+  "photos": [],
+  "description": "Location T2 Saint-Denis (974) 2 pièces 44 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-03T17:23+04:00"
  },
  {
   "id": "superimmo-nnonces-location-appartement-43m-la-possession-97419-x12imsj",
