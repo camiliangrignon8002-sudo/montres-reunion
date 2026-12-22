@@ -1,87 +1,34 @@
 [
  {
-  "id": "superimmo-m-annonces-location-appartement-22m-saint-denis-97400-xz9z47",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-22m-saint-denis-97400-xz9z47",
-  "titre": "Location appartement 1 pièce 22,97 m² Saint-Denis (97400)",
-  "prix": 245.0,
+  "id": "zimo-01a28bac-f4dd-7aeb-9829-0f873c34a9c1",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/t1-de-22-97m2-balcon-a-st-denis/01a28bac-f4dd-7aeb-9829-0f873c34a9c1",
+  "titre": "T1 de 22,97m²+balcon à St Denis",
+  "prix": 295.0,
   "commune": "Saint-Denis",
-  "quartier": "",
+  "quartier": "Saint-Denis",
   "pieces": 1,
   "type": "T1",
-  "surface": 22.97,
+  "surface": 22.0,
   "meuble": null,
-  "photos": [
-   "https://photo.superimmo.com/s9zn5h6pl9yfkfynlspunjm4dbj8",
-   "https://photo.superimmo.com/6m48p5zt8slg36qbqt12kk7t7k5t",
-   "https://photo.superimmo.com/fyfnzq0n4jivax7sx749isv64kgl",
-   "https://photo.superimmo.com/5vglmbn08apdvwsqnojergtevx4l",
-   "https://photo.superimmo.com/y28hc9z7rxzjubloeoluu50l5pur",
-   "https://photo.superimmo.com/12a23zgnc6opyrfaiyqyo61lk2ip",
-   "https://photo.superimmo.com/d20rcictbjc9cm00sv034fublaba",
-   "https://photo.superimmo.com/2qx4owgvt0eofxq9g3fsfebk33qw",
-   "https://photo.superimmo.com/pypchh7l162rbwr06inwxml6qo6c",
-   "https://photo.superimmo.com/187hdvjyjjhp9d1f1i2uxs5wxl86",
-   "https://photo.superimmo.com/tgqoimcvo77e20onsrmjxtxtypxw",
-   "https://photo.superimmo.com/ng5wzmiwyawc2w35djtnel12ki8z",
-   "https://photo.superimmo.com/d35u1lqchmnsglfjp7upan6r5uo1",
-   "https://photo.superimmo.com/guryz49f978iwzv18sckj9o3n8mg",
-   "https://photo.superimmo.com/h635i580g3v13ngji2qevkaa3eop"
+  "photos": [],
+  "description": "Location T1 Saint-Denis (974) 1 pièces 22 m²",
+  "caracteristiques": [
+   "Varangue / balcon"
   ],
-  "description": "Annonce appartement location 22,97 m² 1 pièce à Saint-Denis Appartement T1de 22.97 m² au 1er étage",
-  "caracteristiques": [],
   "date": "",
-  "annonceur": "Superimmo",
+  "annonceur": "Pro · via bien'ici",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "0262 21 48 48",
+  "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
   "aussi": [],
-  "vu": "2026-12-19T04:37+04:00"
- },
- {
-  "id": "bienici-ag970404-568100321",
-  "source": "Bien'ici",
-  "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/ag970404-568100321",
-  "titre": "T1 de 22,97m²+balcon à St Denis",
-  "prix": 295,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 22,
-  "meuble": null,
-  "photos": [],
-  "description": "Appartement T1de 22.97 m² au 1er étage sans ascenseur - Rés. \"Carambole\" rue bouvet à St-Denis – rénové récemment, confortable, proche du centre administratif au quartier Vauban.\n\nComprend : une pièce principale et coin cuisine équipé - Salle de bains avec douche à l'italienne / WC, un balcon.\n\n• Loyer charges comprises: 245.00 €/ mois\n• Montant dépôt de garantie : 220.00 €\n• Honoraires d'agence à la charges locataire : 220.00 €\n\nSurface habitable : 22.97 m²\nBalcon : 8.59m²\n\nRévision du loyer I.R.L. (Indice de Révision des Loyers selon indice INSEE)\nLe barème peut être transmis sur simple demande ou consultable sur notre site : <span class=\"importDescriptionDecorator\" data-url=\"https://www.immobilier-sei.com/\" data-type=\"basicUrl\">http://www.immobilier-sei.com/tarifs.html</span>\nPour plus d'information contactez-nous par email : <span class=\"importDescriptionDecorator\" data-type=\"email\">commercial@tardex.com</span> ou au <span class=\"importDescriptionDecorator\" data-type=\"phone\">02 62 21 48 48</span>\nRef : 45508",
-  "caracteristiques": [
-   "Rez-de-chaussée",
-   "1 chambre",
-   "Varangue / balcon",
-   "Ascenseur"
-  ],
-  "date": "2026-12-19T05:16:56.108Z",
-  "annonceur": "STAR EUROPE IMMOBILIER",
-  "lat": -20.87998885,
-  "lon": 55.448136944,
-  "charges": 25,
-  "pro": true,
-  "tel": "0262 21 48 48",
-  "email": "commercial@tardex.com",
-  "adresse": "ZAC DU TRIANGLE - 10 RUE DE LA FRATERNITE - STE CLOTILDE, 97490 ST DENIS",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/t1-de-22-97m2-balcon-a-st-denis/01a28bac-f4dd-7aeb-9829-0f873c34a9c1"
-   }
-  ],
-  "vu": "2026-12-19T04:37+04:00"
+  "vu": "2026-12-22T05:31+04:00"
  },
  {
   "id": "zimo-01a1a469-d8e7-79ce-8298-f26f3ed4839c",
@@ -3452,6 +3399,10 @@
   "caf": false,
   "aussi": [
    {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-111708577.html"
+   },
+   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-t2-28m2-centre-ville-saint-denis/01a24097-85b6-71c5-a28a-d99c57ba02b9"
    }
@@ -4469,50 +4420,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-03T21:13+04:00"
- },
- {
-  "id": "bienici-century-21-202_2780_15998",
-  "source": "Bien'ici",
-  "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/century-21-202_2780_15998",
-  "titre": "Studio 31 m²",
-  "prix": 607.56,
-  "commune": "Saint-Denis",
-  "quartier": "Le Moufia - Sainte-Clotilde",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 31.23,
-  "meuble": false,
-  "photos": [
-   "https://file.bienici.com/photo/century-21-202_2780_15998_images.century21.fr_202_2780_c21_202_2780_15998_1_9E9C9F46-D06B-4B3B-B6A6-F45C3A7C8D26.jpg",
-   "https://file.bienici.com/photo/century-21-202_2780_15998_images.century21.fr_202_2780_c21_202_2780_15998_1_FAA1D59F-1857-4077-8BD4-71CC369A9C2C.jpg",
-   "https://file.bienici.com/photo/century-21-202_2780_15998_images.century21.fr_202_2780_c21_202_2780_15998_1_506396FD-E8DB-4B5B-A1F6-591B8116C6EE.jpg",
-   "https://file.bienici.com/photo/century-21-202_2780_15998_images.century21.fr_202_2780_c21_202_2780_15998_1_CA40C267-007C-411F-B3FC-62F3953EB94C.jpg",
-   "https://file.bienici.com/photo/century-21-202_2780_15998_images.century21.fr_202_2780_c21_202_2780_15998_1_96F58BAF-4A4B-49F9-B91C-4AAB3E01B9E2.jpg",
-   "https://file.bienici.com/photo/century-21-202_2780_15998_images.century21.fr_202_2780_c21_202_2780_15998_1_28EA6906-B135-4E54-8D3C-964469AE1BD9.jpg",
-   "https://file.bienici.com/photo/century-21-202_2780_15998_images.century21.fr_202_2780_c21_202_2780_15998_1_5E44A517-56F9-46B4-B591-8029AEC7C98C.jpg"
-  ],
-  "description": "Au Moufia à quelques minutes à pied de la FAC, Century 21 chaussée royale vous fait découvrir ce studio en duplex de 31m² disponible immédiatement.<br>Entrez, la kitchenette équipée vous permet de préparer vos repas avant de passer dans un coin salon de 11m².<br>Montez à l'étage, votre bureau pour étudier se trouve sur la mezzanine (7m²) qui surplombe le salon. Un coin nuit attenant (6m²), vous permet d'avoir un espace pour chaque instant ce qui est rare dans un studio.<br>Le plus est un parking couvert.<br>Ne laissez personne s'installer chez vous et contactez nous pour une visite !",
-  "caracteristiques": [
-   "Digicode",
-   "Parking (1)",
-   "2e étage",
-   "Construit en 1999",
-   "Parking",
-   "Proche université"
-  ],
-  "date": "2026-12-20T01:11:58.719Z",
-  "annonceur": "CENTURY 21 Lancastel",
-  "lat": -20.910565460438455,
-  "lon": 55.48445467695999,
-  "charges": 65,
-  "pro": true,
-  "tel": "0693 93 69 69",
-  "email": "",
-  "adresse": "362 rue du Maréchal Leclerc, 97400 ST DENIS",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-10-30T07:02+04:00"
  },
  {
   "id": "zimo-01a18a9c-b963-70e7-b1f6-6768cc4d8605",
@@ -6384,34 +6291,57 @@
   "vu": "2026-10-21T18:51+04:00"
  },
  {
-  "id": "zimo-01a299f6-ad81-7574-940c-8b5234dd84b8",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-2-pieces-48-m2/01a299f6-ad81-7574-940c-8b5234dd84b8",
-  "titre": "Appartement 2 pièces 48 m²",
-  "prix": 676.0,
+  "id": "superimmo--annonces-location-appartement-48m-saint-denis-97400-x12rom8",
+  "source": "Superimmo",
+  "url": "https://www.superimmo.com/annonces/location-appartement-48m-saint-denis-97400-x12rom8",
+  "titre": "Location appartement 2 pièces 48 m² Saint-Denis (97400)",
+  "prix": 676.47,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "",
   "pieces": 2,
   "type": "T2",
   "surface": 48.0,
   "meuble": null,
   "photos": [
-   "https://img.e-xiste.com/xLz8HPHdb0jNF2OcHZgISETEj5zZ9rbm3sCLx7v4nP8/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_b3cd1209-fa27-4876-8690-d72846907f76.jpg"
+   "https://photo.superimmo.com/ma7rp7x9kld8eokm2r8hgcee0v2x",
+   "https://photo.superimmo.com/cpmbbw8eo3stg5bugg3uo6qti5c2",
+   "https://photo.superimmo.com/gv7rga50lsfzpr700z7t5mk2o853",
+   "https://photo.superimmo.com/tmumj1bktnrabiernfxalg5706dd",
+   "https://photo.superimmo.com/kxbmwveh8l0mro5b9a0h0fx73e9v",
+   "https://photo.superimmo.com/sjx08ylds2c296fki75yw658n1ph",
+   "https://photo.superimmo.com/nyo8ea4bgdd540zn202cmkxouwya",
+   "https://photo.superimmo.com/1xp06jwh517cq9zo7o6sycpqksq1",
+   "https://photo.superimmo.com/preykxyy18fge0gdu192z2w9lsoe",
+   "https://photo.superimmo.com/db7hx3048w69wxzkn5yzge0rtuii",
+   "https://photo.superimmo.com/w8ufm7axj8jtmz14y7z9peigl5tn",
+   "https://photo.superimmo.com/o4sufygnogdpb2mmhenk9kdx73jv",
+   "https://photo.superimmo.com/vznn1foglwu755jtqi9f2expecjw",
+   "https://photo.superimmo.com/klej8by7s5zoopdf37y82mdop47s",
+   "https://photo.superimmo.com/4pzorduzxtmqt484vyd6am9477tq"
   ],
-  "description": "Location T2 Saint-Denis (974) 2 pièces 48 m²",
+  "description": "Annonce appartement location 48 m² 2 pièces à Saint-Denis Appartement de type T2 de 48 m²",
   "caracteristiques": [],
   "date": "",
-  "annonceur": "Pro · via SeLoger",
+  "annonceur": "Superimmo",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "",
+  "tel": "0262 51 74 74",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "EntreParticuliers",
+    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-2-pieces-48-m2/ref-22971862"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-48-m2/01a299f6-ad81-7574-940c-8b5234dd84b8"
+   }
+  ],
   "vu": "2026-12-21T23:05+04:00"
  },
  {
@@ -6473,6 +6403,37 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-17T14:23+04:00"
+ },
+ {
+  "id": "zimo-01a29a59-fd7b-7680-9a54-f390b5174f73",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/a-louer-studio-a-saint-denis/01a29a59-fd7b-7680-9a54-f390b5174f73",
+  "titre": "À louer - studio à saint-denis",
+  "prix": 680.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 28.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/sDJxdSbwUrZx4q_G_yuM3SKMez6drXvXQDl88NGPdzQ/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_33ef772b-2bd1-4579-8d26-708e6957d924.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 28 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-22T05:31+04:00"
  },
  {
   "id": "zimo-01a269c5-dc0d-7c6d-9d0f-a6baa0e33856",
@@ -6750,6 +6711,10 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
+   {
+    "source": "EntreParticuliers",
+    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-2-pieces-confortable-pour-jeune-famille/ref-22971418"
+   },
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-2-pieces-confortable-pour-jeune-famille/01a299e4-447d-798e-987c-a1f6f8c2a2e2"
@@ -7385,6 +7350,10 @@
   "caf": false,
   "aussi": [
    {
+    "source": "Figaro Immobilier",
+    "url": "https://immobilier.lefigaro.fr/annonces/annonce-112007131.html"
+   },
+   {
     "source": "EntreParticuliers",
     "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-meuble-bellepierre/ref-22939264"
    },
@@ -7723,35 +7692,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-21T12:04+04:00"
- },
- {
-  "id": "zimo-01a1a177-8ce8-7713-88b0-489e97d3a2f0",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/reprise-de-bail/01a1a177-8ce8-7713-88b0-489e97d3a2f0",
-  "titre": "Reprise de bail",
-  "prix": 703.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 44.0,
-  "meuble": null,
-  "photos": [],
-  "description": "Location T2 Saint-Denis (974) 2 pièces 44 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-03T17:23+04:00"
  },
  {
   "id": "superimmo-nnonces-location-appartement-43m-la-possession-97419-x12imsj",
@@ -8402,7 +8342,7 @@
    "Varangue / balcon",
    "Parking"
   ],
-  "date": "2026-11-30T06:19:45.053Z",
+  "date": "2026-12-21T22:54:37.279Z",
   "annonceur": "RUN INVEST",
   "lat": -20.8918467128897,
   "lon": 55.45794186381979,
