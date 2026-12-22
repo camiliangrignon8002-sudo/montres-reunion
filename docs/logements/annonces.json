@@ -474,10 +474,6 @@
   "caf": false,
   "aussi": [
    {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/1pieces/citya-immobilier-501991-GES10620034-34"
-   },
-   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-1-piece-21-m2/01a28a03-c782-7547-accb-6cc6f7f84bda"
    }
@@ -1296,12 +1292,7 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/citya-immobilier-501991-GES14860006-34"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-11-24T21:53+04:00"
  },
  {
@@ -2783,12 +2774,12 @@
   "photos": [
    "https://file.bienici.com/photo/ag783165-568068041_photos.ubiflow.net_783165_568068041_photos_1.jpg_INSOON_EB_5512801818_20261218184841"
   ],
-  "description": "studio en attente de travaux de rénovation complète.Une pièce principale avec coin cuisine à créer, salle d'eau et wc à installer, balcon et place de  parking extérieure. Loyer mensuel de 650 € C.C. dont 50 € prov charges soumise à régularisation annuelle. Honoraires d'Agence à la charge du  locataire : 341,12 euros dont 78,78 € pour l'état des lieux - Dépôt garantie : 600 € -",
+  "description": "SAINT DENIS - ILE DE LA REUNION - studio en attente de travaux de rénovation complète.Une pièce principale avec coin cuisine à créer, salle d'eau et wc à installer,  balcon et place de parking extérieure. Loyer mensuel de 650 € C.C. dont 50 € prov charges soumise à régularisation annuelle. Honoraires  d'Agence à la charge du locataire : 341,12 euros dont 78,78 € pour l'état des lieux - Dépôt garantie : 600 € -",
   "caracteristiques": [
    "Varangue / balcon",
    "Parking"
   ],
-  "date": "2026-12-22T05:02:14.515Z",
+  "date": "2026-12-22T10:52:38.962Z",
   "annonceur": "A.C.B. AGENCE DE VERNOUILLET",
   "lat": -20.89106500230518,
   "lon": 55.453700058928725,
@@ -3071,10 +3062,6 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
-   {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/2pieces/citya-immobilier-501991-GES04800162-34"
-   },
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-2-pieces-38-m2/01a27a90-78e1-7df2-9d76-ff627fd29047"
@@ -4247,53 +4234,35 @@
   "vu": "2026-11-04T07:04+04:00"
  },
  {
-  "id": "pv-1298895572",
-  "source": "ParuVendu",
-  "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298895572A1KILHAP000",
-  "titre": "Location appartement 2 pièces de 59m2 à Sainte clotilde (97490)",
+  "id": "zimo-01a29923-f9e1-729a-8c5b-554e2a88b7b3",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-2-pieces-59-m2/01a29923-f9e1-729a-8c5b-554e2a88b7b3",
+  "titre": "Appartement 2 pièces 59 m²",
   "prix": 605.0,
   "commune": "Saint-Denis",
-  "quartier": "Sainte-Clotilde",
+  "quartier": "Saint-Denis",
   "pieces": 2,
   "type": "T2",
   "surface": 59.0,
   "meuble": null,
   "photos": [
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/09/56/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by9maWxpZ3JhbmUtUElUQVlBLTI1MzA5MTIwMzA2MDQ2NDM5MDItNzMyNTk4ODUxNTA0Njk0NjY5Mi5qcGc_MjAyNjEyMjAxMjM5NDc_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/4c/e0/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by85MC1maWxpZ3JhbmUtSU1HXzQxMTEtMTMzNzMyOTgwMTg2MTM3NjQ1NjcuanBnPzIwMjYxMjE3MjAxNjQ0_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/ca/7c/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by9maWxpZ3JhbmUtcGhvdG9fZmFjYWRlLTE4MTI2MDk1NTcwNTU4MzY3NTUyLmpwZz8yMDI2MTIxNjIwMjAwOQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/9b/50/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18zMzEwLTg0MjA2MDQyMTY0NDU2Nzc4MDIuanBnPzIwMjYxMjIwMTIzOTIw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/a1/c1/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2ZpbGlncmFuZS1JTUctMjAyMDEwMTMtV0EwMDA1LTkxMDE3NDk0MzA5NTc0MjY1MTUuanBnPzIwMjYxMjE5MTI0MDEz_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/52/0b/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2ZpbGlncmFuZS1maWxpZ3JhbmUtZmlsaWdyYW5lLWZpbGlncmFuZS1JTUdfbWFyYWluYS0xMzQ5MzQ0NzA3NDg4NDAxOTM0Ny0xMTI4NjMzOTI4NDUzOTA5NTE4Ni5qcGc_MjAyNjEyMTkxMjQwMDA_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/f6/5d/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2ZpbGlncmFuZS1maWxpZ3JhbmUtUGhvdG9fQkVDX1JPU0VTLTExNTE0NTU2OTgxMDU0NTA4ODU2LmpwZz8yMDI2MTIxOTEyMzk0MA_rct?func=crop&w=1000&gravity=auto"
+   "https://img.e-xiste.com/hWtcjS37qZR64wlwOx1AWkWAVy_0VdN6a1QkF8DsXsM/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_e9557d7a-5115-4f63-abda-d65f9b5dd548.jpg"
   ],
-  "description": "Découvrez cet appartement T2 au 2e étage, lumineux et confortable, avec terrasse et parking. Situé dans un secteur calme à Sainte Clotilde, il offre un cadre de vie agréable grâce à sa cuisine aménagée et sa climatisation.\nÀ LOUER : Appartement T2 situé à Sainte Clotilde, dans la résidence Pitaya. Ce bien immobilier offre un cadre de vie agréable et fonctionnel, idéal pour un couple ou une personne seule. Avec une superficie de 49.78 m², cet appartement se compose d'un salon lumineux, d'une chambre confortable, ainsi que d'une salle de bain et un WC. L'appartement est situé au deuxième étage d'un immeuble équipé d'un ascenseur, facilitant ainsi l'accès. La cuisine est aménagée, vous permettant de profiter d'un espace pratique pour préparer vos repas. De plus, le bien est doté d'une climatisation, garantissant un confort optimal durant les périodes chaudes. Vous apprécierez également la terrasse, parfaite pour profiter des journées ensoleillées ou pour vous détendre en extérieur. Pour votre sécurité et votre tranquillité d'esprit, l'immeuble est équipé d'un digicode et d'un visiophone. Ce logement dispose également d'un parking extérieur, vous offrant une solution de stationnement pratique. Situé dans un secteur calme de Sainte Clotilde, cet appartement est proche des commodités nécessaires à votre quotidien. N'attendez plus pour visiter ce bien qui allie confort et praticité. Contactez-nous pour organiser une visite et découvrir toutes les caractéristiques de cet appartement qui pourrait devenir votre futur chez-vous. Loyer de 604,70 € par mois charges comprises dont 37,00 € par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 22.42 € ) : 627,12 €. Les honoraires charge locataire sont de 772,51 € ( soit 13,12 €/m² ) dont 178,41 € pour état des lieux ( soit 3,03 €/m² ). Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : #bareme-location Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr . *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.\nLieu : DOM-TOM (97)",
-  "caracteristiques": [
-   "Varangue / balcon",
-   "Parking",
-   "Climatisation",
-   "Ascenseur",
-   "Cuisine équipée",
-   "Résidence sécurisée"
-  ],
+  "description": "Location T2 Saint-Denis (974) 2 pièces 59 m²",
+  "caracteristiques": [],
   "date": "",
-  "annonceur": "Citya Saint Denis",
+  "annonceur": "Pro · via bien'ici",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "02 57 54 91 17",
+  "tel": "",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-59-m2/01a29923-f9e1-729a-8c5b-554e2a88b7b3"
-   }
-  ],
-  "vu": "2026-12-19T22:30+04:00"
+  "aussi": [],
+  "vu": "2026-12-22T20:53+04:00"
  },
  {
   "id": "zimo-01a21542-a1dc-7653-b14c-b02da1331989",
@@ -6747,10 +6716,6 @@
   "caf": false,
   "aussi": [
    {
-    "source": "EntreParticuliers",
-    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-renove-meuble/ref-22943088"
-   },
-   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/studio-renove-meuble/01a27717-105c-76dc-88fc-bf571c96b329"
    },
@@ -6805,10 +6770,6 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
-   {
-    "source": "EntreParticuliers",
-    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-meuble-saint-denis/ref-22901951"
-   },
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/studio-meuble-saint-denis/01a25004-e3be-7520-9660-140924240406"
@@ -7639,35 +7600,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-21T12:04+04:00"
- },
- {
-  "id": "zimo-01a1a177-8ce8-7713-88b0-489e97d3a2f0",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/reprise-de-bail/01a1a177-8ce8-7713-88b0-489e97d3a2f0",
-  "titre": "Reprise de bail",
-  "prix": 703.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 44.0,
-  "meuble": null,
-  "photos": [],
-  "description": "Location T2 Saint-Denis (974) 2 pièces 44 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-03T17:23+04:00"
  },
  {
   "id": "superimmo-nnonces-location-appartement-43m-la-possession-97419-x12imsj",
