@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Décompte</title>
-<meta name="description" content="Compteur partagé en direct : chacun peut appuyer jusqu'à 6 fois sur « C'est fait » et le chiffre baisse pour tout le monde.">
+<meta name="description" content="Compteur partagé en direct : chacun peut appuyer jusqu'à 10 fois sur « C'est fait » et le chiffre baisse pour tout le monde.">
 <meta name="theme-color" content="#f5f5f7">
 <meta name="color-scheme" content="light only">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -18,22 +18,23 @@
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{min-height:100%}
 html{-webkit-text-size-adjust:100%;background:var(--bg2)}
-body{margin:0;color:var(--ink);font:17px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:radial-gradient(120% 80% at 50% 0%,var(--bg1) 0%,var(--bg2) 100%) fixed}
+body{margin:0;color:var(--ink);font:17px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:linear-gradient(180deg,var(--bg1),var(--bg2) 70%)}
 main{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(22px,4vh,40px);padding:max(28px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));max-width:1000px;margin:0 auto}
 #ringbox{position:relative;width:min(76vw,44vh,380px);aspect-ratio:1}
 #ringbox svg{width:100%;height:100%;transform:rotate(-90deg);display:block;overflow:visible}
 circle{fill:none;stroke-width:16;stroke-linecap:round}
 #track{stroke:var(--track)}
-#arc{stroke:url(#g);transition:stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1)}
+#arc{stroke:url(#g);transition:stroke-dashoffset .4s ease-out}
 .done #arc{stroke:var(--green)}
 #center{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
-#num{font-size:clamp(80px,24vw,132px);font-weight:600;line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+#num{font-size:clamp(80px,24vw,132px);font-weight:600;line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums;transition:transform .15s ease-out}
 #num.pop{transform:scale(.92)}
 #of{font-size:clamp(22px,5.5vw,30px);font-weight:400;margin-top:4px;font-variant-numeric:tabular-nums}
 #lbl{font-size:14px;color:var(--mute);margin-top:4px;min-height:20px}
 #act{display:grid;justify-items:center;gap:6px;width:100%}
-#go{min-width:min(100%,300px);min-height:64px;padding:0 40px;border:0;border-radius:999px;background:linear-gradient(180deg,var(--green2),var(--green));color:#fff;font:inherit;font-size:20px;font-weight:600;letter-spacing:-.01em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:14px;box-shadow:0 14px 30px -12px rgba(31,157,71,.6);transition:transform .15s,opacity .3s,background .3s}
+#go{min-width:min(100%,300px);min-height:64px;padding:0 40px;border:0;border-radius:999px;background:linear-gradient(180deg,var(--green2),var(--green));color:#fff;font:inherit;font-size:20px;font-weight:600;letter-spacing:-.01em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:14px;box-shadow:0 6px 14px -8px rgba(31,157,71,.7);transition:transform .1s;touch-action:manipulation;-webkit-user-select:none;user-select:none}
 #go:active{transform:scale(.97)}
+button{touch-action:manipulation}
 #go:disabled{opacity:.4;cursor:default}
 #go.ok{background:#e4f5e9;color:var(--green);opacity:1;box-shadow:none}
 #go svg{width:20px;height:20px;flex:none}
@@ -43,7 +44,7 @@ button:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
 #reste{margin:2px 0 0;font-size:17px;font-weight:600;color:var(--ink);text-align:center;min-height:24px}
 #note{margin:0;font-size:14px;color:var(--mute);text-align:center;min-height:20px}
 #stats{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,24px)}
-.card{background:var(--card);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid var(--edge);border-radius:24px;box-shadow:var(--shadow);padding:clamp(14px,3vw,30px) clamp(14px,3.4vw,40px);display:flex;align-items:center;gap:clamp(10px,3vw,40px)}
+.card{background:#fff;border:1px solid var(--edge);border-radius:24px;box-shadow:0 2px 8px rgba(0,0,0,.05);padding:clamp(14px,3vw,30px) clamp(14px,3.4vw,40px);display:flex;align-items:center;gap:clamp(10px,3vw,40px)}
 .chip{flex:none;width:clamp(34px,6vw,60px);aspect-ratio:1;border-radius:50%;background:var(--chip);display:grid;place-items:center}
 .chip svg{width:52%;height:52%;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .card span{display:block;color:var(--mute);font-size:clamp(13px,2.4vw,22px)}
@@ -91,7 +92,7 @@ button:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
 <script>
 {
 const TOTAL = 94;
-const MAX = 6;                                // appuis possibles par téléphone (pour soi et pour d'autres)
+const MAX = 10;                                // appuis possibles par téléphone (pour soi et pour d'autres)
 const API = 'https://abacus.jasoncameron.dev';
 const NS = 'decompte974-hfphg66cxew0';
 
@@ -112,7 +113,9 @@ const lire = k => { try { return localStorage.getItem(k); } catch (e) { return n
 const ecrire = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
 
 const val = { plus: null, moins: null };
-let tour = null, connecte = false, occupe = false, affiche = TOTAL;
+let tour = null, connecte = false, affiche = TOTAL;
+// appuis envoyés mais pas encore confirmés : affichés tout de suite (zéro attente)
+const att = { plus: 0, moins: 0 }, base = { plus: 0, moins: 0 };
 let moi = lire('decompte-tour');              // tour où ce téléphone a appuyé
 let mes = parseInt(lire('decompte-n'), 10);  // nombre d'appuis de ce téléphone dans ce tour
 if (moi !== null && !(mes > 0)) mes = 1;
@@ -138,26 +141,33 @@ function garde(n) {
 }
 const pret = () => val.plus !== null && val.moins !== null && tour !== null;
 
+const ecrits = {};
+function txt(el, t) { if (ecrits[el.id] !== t) { ecrits[el.id] = t; el.textContent = t; } }
+let image = '';
 function dessine() {
-  const fait = pret() ? val.plus - val.moins : 0;
+  const vu = k => att[k] ? Math.max(val[k], base[k] + att[k]) : val[k];
+  const fait = pret() ? vu('plus') - vu('moins') : 0;
   const reste = Math.min(TOTAL, Math.max(0, TOTAL - fait));
-  if (reste !== affiche) { num.classList.add('pop'); setTimeout(() => num.classList.remove('pop'), 180); affiche = reste; }
-  num.textContent = reste;
-  $('lbl').textContent = reste === 0 ? 'Tout le monde a fini' : '';
-  $('sFait').textContent = TOTAL - reste; $('sReste').textContent = reste; $('sTotal').textContent = TOTAL; $('of').textContent = 'sur ' + TOTAL;
-  arc.style.strokeDashoffset = C * (1 - reste / TOTAL);
+  if (reste !== affiche) {
+    num.classList.add('pop'); setTimeout(() => num.classList.remove('pop'), 120); affiche = reste;
+    arc.style.strokeDashoffset = C * (1 - reste / TOTAL);
+  }
+  txt(num, String(reste));
+  txt($('lbl'), reste === 0 ? 'Tout le monde a fini' : '');
+  txt($('sFait'), String(TOTAL - reste)); txt($('sReste'), String(reste));
   ringbox.classList.toggle('done', reste === 0);
   ringbox.setAttribute('aria-label', reste + ' sur ' + TOTAL + ' restent');
   live.classList.toggle('on', connecte);
-  live.lastChild.textContent = connecte ? 'En direct' : 'Connexion…';
+  txt(live.lastChild, connecte ? 'En direct' : 'Connexion…');
   if (!pret()) return;
   const n = nb(), fini = n >= MAX;
-  go.disabled = fini || occupe;
+  go.disabled = fini;
   go.classList.toggle('ok', fini);
-  go.innerHTML = fini ? check + "C\u2019est noté" : 'C\u2019est fait' + fleche;
-  $('reste').textContent = fini ? 'Tu as utilisé tes ' + MAX + ' appuis'
-    : 'Il te reste ' + (MAX - n) + (MAX - n > 1 ? ' appuis' : ' appui') + ' sur ' + MAX;
-  undo.hidden = n === 0 || occupe;
+  const h = fini ? check + "C\u2019est noté" : 'C\u2019est fait' + fleche;
+  if (h !== image) { image = h; go.innerHTML = h; }
+  txt($('reste'), fini ? 'Tu as utilisé tes ' + MAX + ' appuis'
+    : 'Il te reste ' + (MAX - n) + (MAX - n > 1 ? ' appuis' : ' appui') + ' sur ' + MAX);
+  undo.hidden = n === 0;
 }
 
 function recu(cle, v) {
@@ -191,28 +201,28 @@ function ecoute() {
 setInterval(() => { if (!document.hidden) actualise(); }, 55000 + Math.random() * 10000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { actualise(); ecoute(); } });
 
-async function action(oui) {
-  if (occupe || !pret()) return;
-  occupe = true; dessine();
-  try {
-    const t = (await appel('/get/' + NS + '/tour')).value;
-    if (String(t) !== String(tour)) { tour = t; if (moi !== String(tour)) garde(0); }
-    const n = nb();
-    if (oui && n < MAX) {
-      garde(n + 1);
-      try { recu('plus', (await appel('/hit/' + NS + '/plus')).value); }
-      catch (e) { garde(n); throw e; }
-      note.textContent = 'Merci !';
-    } else if (!oui && n > 0) {
-      recu('moins', (await appel('/hit/' + NS + '/moins')).value);
-      garde(n - 1); note.textContent = '';
-    }
-  } catch (e) {
-    note.textContent = "Ça n'est pas passé. Vérifie ta connexion et réessaie.";
-  }
-  occupe = false; dessine();
+// Chaque appui s'affiche à l'instant ; l'envoi part en file d'attente derrière.
+let file = Promise.resolve();
+function envoie(cle, annule) {
+  if (att[cle] === 0) base[cle] = val[cle];
+  att[cle]++;
+  file = file.then(() => appel('/hit/' + NS + '/' + cle))
+    .then(r => { att[cle]--; base[cle]++; recu(cle, r.value); dessine(); })
+    .catch(() => { att[cle]--; annule(); note.textContent = "Ça n'est pas passé. Vérifie ta connexion et réessaie."; dessine(); });
 }
-go.addEventListener('click', () => { if (!go.disabled) action(true); });
+function action(oui) {
+  if (!pret()) return;
+  const n = nb();
+  if (oui && n < MAX) {
+    garde(n + 1); note.textContent = 'Merci !';
+    envoie('plus', () => garde(Math.max(0, nb() - 1)));
+  } else if (!oui && n > 0) {
+    garde(n - 1); note.textContent = '';
+    envoie('moins', () => garde(Math.min(MAX, nb() + 1)));
+  } else return;
+  dessine();
+}
+go.addEventListener('click', () => action(true));
 undo.addEventListener('click', () => action(false));
 
 const lent = setTimeout(() => { if (!connecte) note.textContent = 'Connexion lente… vérifie ton réseau.'; }, 10000);
