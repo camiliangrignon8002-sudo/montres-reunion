@@ -372,7 +372,7 @@ Trouver une montre **et un détaillant officiel Rolex** à **Monaco**, puis en *
 Appli : https://camiliangrignon8002-sudo.github.io/montres-reunion/decompte/
 
 Un grand compteur « 94 sur 94 ». Chaque personne ouvre le lien sur son téléphone et peut appuyer
-**jusqu'à 6 fois** sur **C'est fait** (pour elle et pour d'autres ; « Il te reste X appuis » s'affiche sous le bouton) : le chiffre baisse **en direct pour tout le monde** (moins d'une seconde),
+**jusqu'à 10 fois** sur **C'est fait** (pour elle et pour d'autres, chaque appui s'affiche à l'instant même sur un téléphone lent ; « Il te reste X appuis » s'affiche sous le bouton) : le chiffre baisse **en direct pour tout le monde** (moins d'une seconde),
 et il reste enregistré : actualiser ne le remet jamais à 94. Aucun compte, aucune connexion.
 « Annuler » retire un de ses propres appuis. Nombre d'appuis : `MAX` dans `docs/decompte/index.html`.
 
