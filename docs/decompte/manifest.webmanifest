@@ -1,7 +1,7 @@
 {
   "name": "Décompte",
   "short_name": "Décompte",
-  "description": "Compteur partagé en direct : chacun appuie une fois sur « Oui, c'est fait »",
+  "description": "Compteur partagé en direct : chacun peut appuyer jusqu'à 6 fois sur « C'est fait »",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
