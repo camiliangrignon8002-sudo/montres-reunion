@@ -869,6 +869,43 @@
   "vu": "2026-11-04T02:59+04:00"
  },
  {
+  "id": "figaro-111781451",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111781451.html",
+  "titre": "Location  appartement 1 pièce 19.17 m² à Saint denis chaudron (97490), 455 €",
+  "prix": 455.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 19.17,
+  "meuble": null,
+  "photos": [
+   "https://lh3.googleusercontent.com/TjMBW55ZX3fLu7S_kEhbpuD7pbOEybVvqyYUasQrZeTAta2YYfGJP8CkrovVODRNXxvv_pcLcfs90lKbaAcGDydkx_WwpEEK3womVg=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/r7gPDd59NnxRGsXtr3eGLkVjEcpuUbkt4iWyrMLwB0Thssced2kD64Ga4gT6QS-hbAFdXsgtvGpAONMSHBAtg_kYz8XGV6yOF0Z3LA=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/wb9Y76tSJmZ3l6teiWCDKYrvXDed_ZHXGN6KNl01uXvS4hIhtYwl3BjAXIj4O9TUhsn9iAAhdUQ0fiVfxqziYxgn08q64wWKuSyW=rw-w940-h605-l80"
+  ],
+  "description": "RUNIMMO vous propose en location un appartement studio pour étudiant de 19,17 m2, situé à Sainte-Clotilde, rue des jacinthes. Ce bien se compose d'une entrée donnant sur une kitchenette, une pièce principale climatisée avec placard, une salle de bains avec wc et un emplacement de parking en sous-sol.\nPour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 249 € TTC à la charge du locataire comprenant 58 € TTC pour l'état des lieux. Loyer de base 400 €/mois. Provision sur charges 55 €/mois, régularisation annuelle. Dépôt de garantie 400 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
+  "caracteristiques": [
+   "Parking",
+   "Climatisation",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0692 26 92 05",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-09T05:54+04:00"
+ },
+ {
   "id": "zimo-01a1a3fc-f32a-76d8-a1ce-12bb06642526",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/loue-t2-de-36-m2-a-bellepierre-saint-denis-reunion/01a1a3fc-f32a-76d8-a1ce-12bb06642526",
@@ -1448,37 +1485,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-18T13:22+04:00"
- },
- {
-  "id": "zimo-01a2770f-a4d1-7acf-b736-7037848f8df6",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-1-piece-26-m2/01a2770f-a4d1-7acf-b736-7037848f8df6",
-  "titre": "Studio 1 pièce 26 m²",
-  "prix": 500.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 26.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/Uq3YK4iGCklUB3_nnZKT2f9nWW312bS1FfNwpLm2Ufs/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_0bf985a6-c868-4b70-a768-a7da17fa91fb.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 26 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-15T18:01+04:00"
  },
  {
   "id": "zimo-01a1c05e-3488-7827-8d4c-624deb71f85d",
@@ -3008,6 +3014,10 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
+   {
+    "source": "ParuVendu",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299008818A1KILHAP000"
+   },
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/a-louer-t1-duplex-meuble-de-32-m2-avec-terrasse-moufia-saint-denis/01a2a2d9-daa4-75f1-9f77-645407804c64"
@@ -5032,6 +5042,10 @@
   "aussi": [
    {
     "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/studio-meuble-proprietaire/01a2a490-eca0-72df-833a-d5f1a4518cf0"
+   },
+   {
+    "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/studio-meuble-avec-grande-terrasse-ste-clotilde/01a27640-bcbb-70e5-b1e7-ea69cca4a1bb"
    },
    {
@@ -6993,35 +7007,47 @@
   "vu": "2026-11-04T10:18+04:00"
  },
  {
-  "id": "zimo-01a2175f-b0a8-7bb8-800f-824da22d5f8c",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-1-piece-33-m2/01a2175f-b0a8-7bb8-800f-824da22d5f8c",
-  "titre": "Appartement 1 pièce 33 m²",
+  "id": "figaro-111352255",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111352255.html",
+  "titre": "Location  appartement 1 pièce 32.97 m² à Saint denis chaudron (97490), 700 €",
   "prix": 700.0,
   "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
   "pieces": 1,
   "type": "Studio",
-  "surface": 33.0,
+  "surface": 32.97,
   "meuble": null,
   "photos": [
-   "https://img.e-xiste.com/utCcNa_Dw4F8cTwHR8g-WkqLPH2LTkQnTrXyOaK_zrM/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_248612fd-3726-44bb-bb45-dddcf30caff0.jpg"
+   "https://lh3.googleusercontent.com/4exUesf5hC7EiP2WnsXD4qHbAmRpNdn_-AZ0GDRpj3ZzHz8velYN_aTX4wEjy-x88bgnweiIIUhGrIiwFx5EFzsxwjloZsrqPT8noD8=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/uHr_nYG-j8p0Kt-PTRmVuNNUx-oF-94wkYZD620QVxOwX9hxXVnUpSL-aOxJAxL-Vrw0TEtWFIp4TGzPPn2bGDdgbLt-NJNMRCLZfSE=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/KNwjTU_k3rUyTBVjNpcGFxY2ii3K3DVpbOPiW27_w_WVAQ9FBr4gYwJrBNO9e_X_OHaiyBMfj_KhptlqVHpaA2X7sWmwGLGf3vJh=rw-w940-h605-l80"
   ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 33 m²",
-  "caracteristiques": [],
+  "description": "RUNIMMO vous propose en location un studio de 32,97 m2, situé à Sainte-Clotilde, rue Gaston deffere. Ce bien se compose d'une pièce principale lumineuse, donnant sur une vue mer et dégagée, un coin cuisine aménagée, une salle d'eau avec wc et une place de parking privative. Le petit + : un accès possible à la piscine de la résidence, une localisation idéale : proche des commerces et des commodités. Pour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 429 € TTC à la charge du locataire comprenant 99 € TTC pour l'état des lieux. Loyer de base 650 €/mois. Provision sur charges 50 €/mois, régularisation annuelle. Dépôt de garantie 650 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
+  "caracteristiques": [
+   "Parking",
+   "Piscine",
+   "Vue mer",
+   "Cuisine équipée"
+  ],
   "date": "",
-  "annonceur": "Pro · via leboncoin",
+  "annonceur": "",
   "lat": null,
   "lon": null,
   "charges": null,
   "pro": true,
-  "tel": "",
+  "tel": "0692 26 92 05",
   "email": "",
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
-  "vu": "2026-11-27T13:44+04:00"
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-1-piece-33-m2/01a2175f-b0a8-7bb8-800f-824da22d5f8c"
+   }
+  ],
+  "vu": "2026-11-26T19:23+04:00"
  },
  {
   "id": "zimo-019d7cf2-1d75-7cd0-b01d-da3008f314a1",
@@ -7639,37 +7665,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-12-21T06:15+04:00"
- },
- {
-  "id": "zimo-01a29cd6-a7a1-7813-8a86-691007d603c4",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-2-pieces-42-m2/01a29cd6-a7a1-7813-8a86-691007d603c4",
-  "titre": "Appartement 2 pièces 42 m²",
-  "prix": 715.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 42.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/Yzbtr0CFteg_SzL0dLJXWTLGi0CyXI5Zt_AA7MKIGSE/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_e616848a-7669-4ba8-8bda-f6986d65cf31.jpg"
-  ],
-  "description": "Location T2 Saint-Denis (974) 2 pièces 42 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-22T13:00+04:00"
  },
  {
   "id": "zimo-01a24120-aebc-7326-a02d-96ac24c9ce6b",
