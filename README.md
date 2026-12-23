@@ -371,10 +371,10 @@ Trouver une montre **et un détaillant officiel Rolex** à **Monaco**, puis en *
 
 Appli : https://camiliangrignon8002-sudo.github.io/montres-reunion/decompte/
 
-Un grand compteur « 94 sur 94 ». Chaque personne ouvre le lien sur son téléphone et appuie
-**une seule fois** sur **C'est fait** : le chiffre baisse **en direct pour tout le monde** (moins d'une seconde),
+Un grand compteur « 94 sur 94 ». Chaque personne ouvre le lien sur son téléphone et peut appuyer
+**jusqu'à 6 fois** sur **C'est fait** (pour elle et pour d'autres ; « Il te reste X appuis » s'affiche sous le bouton) : le chiffre baisse **en direct pour tout le monde** (moins d'une seconde),
 et il reste enregistré : actualiser ne le remet jamais à 94. Aucun compte, aucune connexion.
-« Annuler » retire son propre « oui ».
+« Annuler » retire un de ses propres appuis. Nombre d'appuis : `MAX` dans `docs/decompte/index.html`.
 
 - **Remettre à 94** : impossible depuis la page, pour personne. Il faut le demander à Claude,
   en lui donnant les clés du compteur (gardées hors du dépôt, qui est public). Claude augmente alors `tour` de 1
@@ -386,7 +386,7 @@ et il reste enregistré : actualiser ne le remet jamais à 94. Aucun compte, auc
   `decompte974-hfphg66cxew0` : `plus` (+1 à chaque « C'est fait »), `moins` (+1 à chaque « Annuler »),
   nombre de « oui » = plus − moins, et `tour` (change à chaque remise à 94). La page ne contient aucune clé.
   Le workflow **Décompte (garder en vie)** (`decompte.py`) le relit chaque lundi et affiche l'état.
-- Une personne = un téléphone : le « oui » est retenu par le navigateur. Effacer ses données de navigation
+- Les appuis de chaque téléphone sont retenus par le navigateur. Effacer ses données de navigation
   ou changer de téléphone permettrait de compter deux fois.
 - Quelqu'un de très bricoleur pourrait appeler le compteur sans passer par la page et le fausser ; il ne peut pas le remettre à 94.
 - Abacus accepte 30 demandes par 10 s par connexion internet : largement assez quand chacun appuie de chez soi.

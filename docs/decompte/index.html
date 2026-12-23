@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Décompte</title>
-<meta name="description" content="Compteur partagé en direct : chacun appuie une fois sur « Oui, c'est fait » et le chiffre baisse pour tout le monde.">
+<meta name="description" content="Compteur partagé en direct : chacun peut appuyer jusqu'à 6 fois sur « C'est fait » et le chiffre baisse pour tout le monde.">
 <meta name="theme-color" content="#f5f5f7">
 <meta name="color-scheme" content="light only">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -40,6 +40,7 @@ circle{fill:none;stroke-width:16;stroke-linecap:round}
 #go svg path{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 button:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
 .link{background:none;border:0;color:var(--mute);font:inherit;font-size:15px;min-height:44px;padding:0 14px;cursor:pointer;border-radius:10px;text-decoration:underline;text-underline-offset:3px}
+#reste{margin:2px 0 0;font-size:17px;font-weight:600;color:var(--ink);text-align:center;min-height:24px}
 #note{margin:0;font-size:14px;color:var(--mute);text-align:center;min-height:20px}
 #stats{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,24px)}
 .card{background:var(--card);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid var(--edge);border-radius:24px;box-shadow:var(--shadow);padding:clamp(14px,3vw,30px) clamp(14px,3.4vw,40px);display:flex;align-items:center;gap:clamp(10px,3vw,40px)}
@@ -72,6 +73,7 @@ button:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
 
   <div id="act">
     <button id="go" type="button" disabled>Connexion…</button>
+    <p id="reste"></p>
     <button id="undo" class="link" type="button" hidden>Annuler</button>
     <p id="note"></p>
   </div>
@@ -89,6 +91,7 @@ button:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
 <script>
 {
 const TOTAL = 94;
+const MAX = 6;                                // appuis possibles par téléphone (pour soi et pour d'autres)
 const API = 'https://abacus.jasoncameron.dev';
 const NS = 'decompte974-hfphg66cxew0';
 
@@ -111,6 +114,9 @@ const ecrire = (k, v) => { try { v === null ? localStorage.removeItem(k) : local
 const val = { plus: null, moins: null };
 let tour = null, connecte = false, occupe = false, affiche = TOTAL;
 let moi = lire('decompte-tour');              // tour où ce téléphone a appuyé
+let mes = parseInt(lire('decompte-n'), 10);  // nombre d'appuis de ce téléphone dans ce tour
+if (moi !== null && !(mes > 0)) mes = 1;
+if (!(mes > 0)) mes = 0;
 
 async function appel(chemin) {
   for (let essai = 0; essai < 6; essai++) {
@@ -124,6 +130,12 @@ async function appel(chemin) {
 }
 
 const coche = () => moi !== null && tour !== null && moi === String(tour);
+const nb = () => coche() ? Math.min(MAX, mes) : 0;
+function garde(n) {
+  mes = n;
+  if (n > 0) { moi = String(tour); ecrire('decompte-tour', moi); ecrire('decompte-n', String(n)); }
+  else { moi = null; ecrire('decompte-tour', null); ecrire('decompte-n', null); }
+}
 const pret = () => val.plus !== null && val.moins !== null && tour !== null;
 
 function dessine() {
@@ -139,11 +151,13 @@ function dessine() {
   live.classList.toggle('on', connecte);
   live.lastChild.textContent = connecte ? 'En direct' : 'Connexion…';
   if (!pret()) return;
-  const c = coche();
-  go.disabled = c || occupe;
-  go.classList.toggle('ok', c);
-  go.innerHTML = c ? check + "C\u2019est noté" : 'C\u2019est fait' + fleche;
-  undo.hidden = !c || occupe;
+  const n = nb(), fini = n >= MAX;
+  go.disabled = fini || occupe;
+  go.classList.toggle('ok', fini);
+  go.innerHTML = fini ? check + "C\u2019est noté" : 'C\u2019est fait' + fleche;
+  $('reste').textContent = fini ? 'Tu as utilisé tes ' + MAX + ' appuis'
+    : 'Il te reste ' + (MAX - n) + (MAX - n > 1 ? ' appuis' : ' appui') + ' sur ' + MAX;
+  undo.hidden = n === 0 || occupe;
 }
 
 function recu(cle, v) {
@@ -157,7 +171,7 @@ async function actualise() {
   try {
     const [p, m, t] = await Promise.all(['plus', 'moins', 'tour'].map(k => appel('/get/' + NS + '/' + k)));
     tour = t.value;
-    if (moi !== null && moi !== String(tour)) { moi = null; ecrire('decompte-tour', null); }
+    if (moi !== null && moi !== String(tour)) garde(0);
     connecte = true; if (note.textContent.startsWith('Connexion')) note.textContent = '';
     val.plus = p.value; val.moins = m.value; dessine();
   } catch (e) { connecte = false; dessine(); }
@@ -182,17 +196,18 @@ async function action(oui) {
   occupe = true; dessine();
   try {
     const t = (await appel('/get/' + NS + '/tour')).value;
-    if (String(t) !== String(tour)) { tour = t; if (moi !== String(tour)) { moi = null; ecrire('decompte-tour', null); } }
-    if (oui && !coche()) {
-      moi = String(tour); ecrire('decompte-tour', moi);
-      recu('plus', (await appel('/hit/' + NS + '/plus')).value);
+    if (String(t) !== String(tour)) { tour = t; if (moi !== String(tour)) garde(0); }
+    const n = nb();
+    if (oui && n < MAX) {
+      garde(n + 1);
+      try { recu('plus', (await appel('/hit/' + NS + '/plus')).value); }
+      catch (e) { garde(n); throw e; }
       note.textContent = 'Merci !';
-    } else if (!oui && coche()) {
+    } else if (!oui && n > 0) {
       recu('moins', (await appel('/hit/' + NS + '/moins')).value);
-      moi = null; ecrire('decompte-tour', null); note.textContent = '';
+      garde(n - 1); note.textContent = '';
     }
   } catch (e) {
-    if (oui) { moi = null; ecrire('decompte-tour', null); }
     note.textContent = "Ça n'est pas passé. Vérifie ta connexion et réessaie.";
   }
   occupe = false; dessine();
