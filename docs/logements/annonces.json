@@ -3030,12 +3030,7 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-38-m2/01a27a90-78e1-7df2-9d76-ff627fd29047"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-12-16T11:00+04:00"
  },
  {
@@ -3639,7 +3634,7 @@
    "Cuisine équipée",
    "Proche université"
   ],
-  "date": "2026-12-19T08:35:29.058Z",
+  "date": "2026-12-23T01:22:49.349Z",
   "annonceur": "La Nouvelle Agence",
   "lat": -20.899835816429427,
   "lon": 55.48033294907641,
@@ -4127,53 +4122,6 @@
   "vu": "2026-11-04T07:04+04:00"
  },
  {
-  "id": "superimmo--annonces-location-appartement-25m-saint-denis-97400-x11xdpz",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-25m-saint-denis-97400-x11xdpz",
-  "titre": "Location appartement 1 pièce 25,25 m² Saint-Denis (97400)",
-  "prix": 600.0,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 25.25,
-  "meuble": true,
-  "photos": [
-   "https://photo.superimmo.com/qi80yt24lhyj0jyfk0k4j4w3a2zn",
-   "https://photo.superimmo.com/64pcngq52tz0w5qe8v5r6bqrqspq",
-   "https://photo.superimmo.com/qi9pkpunra7etr5wycnrao06fqa0",
-   "https://photo.superimmo.com/qwgjmnwxkkfucjna6wf3e0akajn6",
-   "https://photo.superimmo.com/oqexqpzo7y5m5gesq2swr44ikhyo",
-   "https://photo.superimmo.com/paevfcjjl82j0wnwccb9kd4c6gqj",
-   "https://photo.superimmo.com/rilb5xa52wnsucr5w0mdi05ltcb6",
-   "https://photo.superimmo.com/t03bmmlailyr1ppiod75e1y30hf9",
-   "https://photo.superimmo.com/c49ekw7aqqzjav2htwnjefpljygu",
-   "https://photo.superimmo.com/jtfl8zmq9f1s10gfame4mokip3y8",
-   "https://photo.superimmo.com/9pgr4ok98j56ktaw3rcqe0eqxtau",
-   "https://photo.superimmo.com/w0x8ad5fnvsm231595s03hwz3usl",
-   "https://photo.superimmo.com/05xfn497l2z9p4395iin60997wgx",
-   "https://photo.superimmo.com/vbamo4omjgxy6wsyebzmssbp5qj3",
-   "https://photo.superimmo.com/8750iffpnwc7a2y0tssu6bcd70fa"
-  ],
-  "description": "Annonce appartement location 25,25 m² 1 pièce à Saint-Denis À LOUER - Studio meublé rénové avec",
-  "caracteristiques": [
-   "Meublé"
-  ],
-  "date": "",
-  "annonceur": "Superimmo",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 63 35 05",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-19T17:18+04:00"
- },
- {
   "id": "zimo-01a1a437-8d02-7c24-ad2a-5670df729845",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/appartement-de-40m2-a-st-denis/01a1a437-8d02-7c24-ad2a-5670df729845",
@@ -4372,6 +4320,47 @@
    }
   ],
   "vu": "2026-10-21T12:04+04:00"
+ },
+ {
+  "id": "ep-22979364",
+  "source": "EntreParticuliers",
+  "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-2-pieces-36-m2/ref-22979364",
+  "titre": "Appartement 2 pièces 36 m² — Saint-Denis",
+  "prix": 614.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 2,
+  "type": "T2",
+  "surface": 36.0,
+  "meuble": null,
+  "photos": [
+   "https://www.entreparticuliers.com/media/epc-photos/photo_78366028-1c70-434c-bbc4-ec0ea40e40ec.jpg"
+  ],
+  "description": "Située à proximité de la clinique de Sainte Clotilde, quartier résidentiel , proche de toutes commodités tels que pharmacie, supermarché.\nL'Immobilière de Bourbon vous propose cet appartement de type T2 au 1er étage lumineux avec une vue magnifique vue mer d'une surface habitable de 36.07 m² et d'une varangue de 9.20 m².\nil est composé d'un séjour avec cuisine équipée de plaque de cuisson, hotte aspirante et placards, donnant sur la varangue, une chambre, une salle d'eau et WC.\nUne place de stationnement attribuée.\nLE LOGEMENT EST DISPONIBLE DE SUITE\nLoyer soumis à un plafond de ressources : PINEL DOM\nLoyer mensuel : 564 euros + 50 euros de provisions sur charges de copropriété SOIT 614 euros CC\nDépôt de garantie : 564 euros soit 1 mois de loyer hors charges.\nHonoraires de location / locataire : Loi ALUR 24/03/2014\nHonoraires TTC (TVA à 8.5%) comprenant :\nHonoraires de visite / constitution du dossier / rédaction du bail : 10.09 euros/m² :\nHonoraires de réalisation de l'état des lieux d'entrée : 3.03 euros/m² :\nSite :\n**MERCI DE TRANSMETTRE VOTRE DOSSIER EN LIGNE VIA LE SITE: **",
+  "caracteristiques": [
+   "Varangue / balcon",
+   "Parking",
+   "Vue mer",
+   "Cuisine équipée"
+  ],
+  "date": "",
+  "annonceur": "Particulier",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-36-m2/01a2a042-ddb5-7e67-b44a-dce20ff82cb9"
+   }
+  ],
+  "vu": "2026-12-23T06:29+04:00"
  },
  {
   "id": "pv-1297596255",
@@ -5769,12 +5758,7 @@
   "adresse": "",
   "secteur": "Nord-Ouest",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-58-m2/01a287cb-3a69-75ac-aee8-ecaa89b4a22d"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-12-19T04:37+04:00"
  },
  {
@@ -7279,38 +7263,24 @@
   "vu": "2026-11-27T13:44+04:00"
  },
  {
-  "id": "superimmo-onces-location-appartement-45m-sainte-clotilde-97490-x12dv2z",
-  "source": "Superimmo",
-  "url": "https://www.superimmo.com/annonces/location-appartement-45m-sainte-clotilde-97490-x12dv2z",
-  "titre": "Location appartement 2 pièces 45 m² Sainte-Clotilde (97490)",
+  "id": "zimo-01a19c4c-0c04-7186-a0d9-842f4792cae3",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-2-pieces-45-m2/01a19c4c-0c04-7186-a0d9-842f4792cae3",
+  "titre": "Appartement 2 pièces 45 m²",
   "prix": 700.0,
   "commune": "Saint-Denis",
-  "quartier": "",
+  "quartier": "Saint-Denis",
   "pieces": 2,
   "type": "T2",
   "surface": 45.0,
   "meuble": null,
   "photos": [
-   "https://photo.superimmo.com/e7nat0zkagnqklnejkgu7pogwt4v",
-   "https://photo.superimmo.com/bflgl31a2y0cgbdt5yml8w1k5m0t",
-   "https://photo.superimmo.com/8hgthdvlnqv70fp6nfg18rrz211k",
-   "https://photo.superimmo.com/jhmsbm3tieunk8yib4vnmlga2v9j",
-   "https://photo.superimmo.com/plkrojesa2xtcjko9g8n03c3rsfd",
-   "https://photo.superimmo.com/lduriied136t6wh4vn10fy0i3lv7",
-   "https://photo.superimmo.com/thfmeys6kadv8kpeig3jg8ggr43f",
-   "https://photo.superimmo.com/48l89n03clu3hqx2av8ywsqq7qmt",
-   "https://photo.superimmo.com/bnitzidqwgj8vo3l73ovhna627ea",
-   "https://photo.superimmo.com/x9bb4gtx0cg08roc5xeplq5esw47",
-   "https://photo.superimmo.com/2370afbsvfej6ny6yrxyj1l4yvup",
-   "https://photo.superimmo.com/q79h0vdtmr0h1fkubzuhp2z7ptd5",
-   "https://photo.superimmo.com/ert2gyrqwdq8q8thcx3mt25wkors",
-   "https://photo.superimmo.com/7uio697sqfab65edckaryzxyywvb",
-   "https://photo.superimmo.com/u9ds1wg7s1sq9k2e0gb7ag02xoie"
+   "https://img.e-xiste.com/I9rnF8CJvrH2_CoPr8xerFIJKkJ4x1ufquIlPbptqK4/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_048360fd-d666-47ff-967e-faf23894589e.jpg"
   ],
-  "description": "Annonce appartement location 45 m² 2 pièces à Sainte-Clotilde A louer F2 de 45m2 à ,",
+  "description": "Location T2 Saint-Denis (974) 2 pièces 45 m²",
   "caracteristiques": [],
   "date": "",
-  "annonceur": "Superimmo",
+  "annonceur": "Pro · via leboncoin",
   "lat": null,
   "lon": null,
   "charges": null,
@@ -7320,12 +7290,7 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-45-m2/01a19c4c-0c04-7186-a0d9-842f4792cae3"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-11-02T17:27+04:00"
  },
  {
