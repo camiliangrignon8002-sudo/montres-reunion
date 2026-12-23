@@ -56,7 +56,11 @@ button:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
 #live i{width:7px;height:7px;border-radius:50%;background:var(--track)}
 #live.on i{background:var(--green)}
 [hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){#arc,#num,#go{transition:none}}
+#fete{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:10}
+#merci{position:fixed;left:50%;top:50%;margin:0;font-size:52px;font-weight:800;letter-spacing:-.02em;color:#1f9d47;pointer-events:none;z-index:11;opacity:0;transform:translate(-50%,-50%);text-shadow:0 2px 0 #fff,0 0 18px #fff;white-space:nowrap}
+#merci.on{animation:merci 1.3s ease-out forwards}
+@keyframes merci{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}14%{opacity:1;transform:translate(-50%,-50%) scale(1.12)}28%{transform:translate(-50%,-50%) scale(1)}75%{opacity:1;transform:translate(-50%,-62%) scale(1)}100%{opacity:0;transform:translate(-50%,-80%) scale(1)}}
+@media (prefers-reduced-motion:reduce){#arc,#num,#go{transition:none}#merci.on{animation:merci2 1.3s step-end forwards}@keyframes merci2{0%{opacity:1}100%{opacity:0}}}
 </style>
 </head>
 <body>
@@ -166,6 +170,8 @@ button:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
 
   <div id="live"><i></i><span>Connexion…</span></div>
 </main>
+<canvas id="fete" hidden></canvas>
+<p id="merci" aria-hidden="true">Merci !</p>
 
 
 <script>
@@ -293,7 +299,7 @@ function action(oui) {
   if (!pret()) return;
   const n = nb();
   if (oui && n < MAX) {
-    garde(n + 1); note.textContent = 'Merci !';
+    garde(n + 1); note.textContent = ''; fete();
     envoie('plus', () => garde(Math.max(0, nb() - 1)));
   } else if (!oui && n > 0) {
     garde(n - 1); note.textContent = '';
@@ -305,6 +311,44 @@ go.addEventListener('click', () => action(true));
 undo.addEventListener('click', () => action(false));
 
 const lent = setTimeout(() => { if (!connecte) note.textContent = 'Connexion lente… vérifie ton réseau.'; }, 10000);
+// Confettis + « Merci ! » : une seule toile, une quarantaine de confettis, 1,3 s, puis tout s'arrête
+const toile = $('fete'), merci = $('merci');
+let bouts = [], anime = 0, ctx = null, echelle = 1;
+const COULEURS = ['#1f9d47', '#2ab0bf', '#f6c445', '#ff6b8b', '#5b8def', '#ff9f40', '#b06cff'];
+const calme = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fete() {
+  const r = go.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+  merci.style.top = Math.max(60, r.top - 70) + 'px';
+  merci.classList.remove('on'); void merci.offsetWidth; merci.classList.add('on');
+  if (calme) return;
+  if (!ctx) ctx = toile.getContext('2d');
+  if (!anime) {
+    echelle = Math.min(window.devicePixelRatio || 1, 1.5);
+    toile.width = innerWidth * echelle; toile.height = innerHeight * echelle; toile.hidden = false;
+  }
+  for (let i = 0; i < 40; i++) {
+    const a = -Math.PI / 2 + (Math.random() - .5) * 2.4, v = 7 + Math.random() * 8;
+    bouts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, r: Math.random() * 6, vr: (Math.random() - .5) * .4,
+      w: 6 + Math.random() * 6, h: 4 + Math.random() * 4, c: COULEURS[i % COULEURS.length], t: 0 });
+  }
+  if (!anime) anime = requestAnimationFrame(pas);
+}
+function pas() {
+  ctx.setTransform(echelle, 0, 0, echelle, 0, 0);
+  ctx.clearRect(0, 0, innerWidth, innerHeight);
+  bouts = bouts.filter(b => b.t < 80 && b.y < innerHeight + 20);
+  for (const b of bouts) {
+    b.t++; b.vy += .35; b.vx *= .985; b.x += b.vx; b.y += b.vy; b.r += b.vr;
+    ctx.globalAlpha = b.t > 55 ? (80 - b.t) / 25 : 1;
+    ctx.fillStyle = b.c;
+    ctx.setTransform(echelle * Math.cos(b.r), echelle * Math.sin(b.r), -echelle * Math.sin(b.r), echelle * Math.cos(b.r), b.x * echelle, b.y * echelle);
+    ctx.fillRect(-b.w / 2, -b.h / 2, b.w, b.h);
+  }
+  ctx.globalAlpha = 1;
+  if (bouts.length) anime = requestAnimationFrame(pas);
+  else { anime = 0; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, toile.width, toile.height); toile.hidden = true; }
+}
+
 dessine();
 actualise().then(() => { if (connecte) clearTimeout(lent); });
 ecoute();
