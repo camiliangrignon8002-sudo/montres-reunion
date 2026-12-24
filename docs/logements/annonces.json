@@ -187,19 +187,18 @@
   "surface": 21.0,
   "meuble": null,
   "photos": [
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/2e/16/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjc4LTE0Njg3NDY1NzAyMjg0MDA3NTk3LmpwZz8yMDI2MTExMzExNDAxOQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/34/05/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjc3LTY5OTEyNzMwNjMxODA0NDc4ODEuanBnPzIwMjYxMTEzMTE0MDE5_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/d7/36/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjc5LTE0NzM4NDk4ODkwNTEwNTU5NjA5LmpwZz8yMDI2MTExMzExNDAxOQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/b8/77/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjgxLTkxNTgxMDkwMzYzMzY5NzAwOTIuanBnPzIwMjYxMTEzMTE0MDE5_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/ba/f8/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjgyLTE0MTI3NjA1NjAzODQ3NzU5OTczLmpwZz8yMDI2MTExMzExNDAxOQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/43/eb/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLWZpbGlncmFuZS1hbWFyYW50ZXMtNjg2OTAwNzA2OTEyMTAzMTE5Ny0xMjEzMDA0NDk3NDA2NDA0MDM5MC5qcGc_MjAyNjExMTAxMTQwMTk_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/5a/9f/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLWZpbGlncmFuZS1JTUdfMjAyMDA1MjZfMTYxNTA2LTUyNzMyMzM5MTcwMDE0Mjc2NDYtMTQzODk3OTQyNjg5ODQ4MTI4NzUuanBnPzIwMjYxMTA1MjAxNjU0_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/herrenimmo.staticlbi.com/2a/52/L3dhL2ltYWdlcy9iaWVucy8xLzE2YTYwODMyMjgyMDY1OGExZjM3NDM4ZjBmNDkzZmUxL3Bob3RvX2EzOTYwNDJjZTU5NDliMTdiMmEwZTRhYTJhZTcyZDI1LmpwZz8yMDI2MTEyNDA1MTUwNw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/f2/63/LzM0MDM2OS81MTI3MDM2ODAvcGhvdG9zLzEuanBnPzIwMjYxMTI0MDQwNTI1_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/immoplusreunion.staticlbi.com/65/c0/L3dhL2ltYWdlcy9iaWVucy8xLzFhYTQ1MTFkNDUzMjkyMWEwYzVkMmZiNjNkNGU1OTliL3Bob3RvX2VkZmQzMjJmMWFiYjAxN2I2YTQwY2VkZjE0ZWEzNTVhLmpwZz8yMDI2MTEyNDAyNDA0Ng_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/70/86/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2RlNzhlNTA5NDgwNTFmZDVkYjUzNTU0ZmUyN2RiNTAwL3Bob3RvX2NlN2VmZGNmN2VlZTU1ZGFkODY1NzczNGRhYTljODMwX0luY18wLmpwZz8yMDI2MTEyMzIzMTczOA_rct?func=crop&w=1000&gravity=auto"
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/99/7d/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjc4LTE0Njg3NDY1NzAyMjg0MDA3NTk3LmpwZz8yMDI2MTIyNDA1MTUwNQ_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/a2/82/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjc3LTY5OTEyNzMwNjMxODA0NDc4ODEuanBnPzIwMjYxMjI0MDUxNTA1_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/c8/64/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjc5LTE0NzM4NDk4ODkwNTEwNTU5NjA5LmpwZz8yMDI2MTIyNDA1MTUwNQ_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/98/22/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjgxLTkxNTgxMDkwMzYzMzY5NzAwOTIuanBnPzIwMjYxMjI0MDUxNTA1_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/ea/d0/L2NpdF9DSVRZQV9TVFBJRVJSRV90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18xNjgyLTE0MTI3NjA1NjAzODQ3NzU5OTczLmpwZz8yMDI2MTIyNDA1MTUwNQ_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/6e/54/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xL2RlNzhlNTA5NDgwNTFmZDVkYjUzNTU0ZmUyN2RiNTAwL3Bob3RvX2NlN2VmZGNmN2VlZTU1ZGFkODY1NzczNGRhYTljODMwX0luY18wLmpwZz8yMDI2MTIyNDA1NDAxMw_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/www.outre-mer-immobilier.re/45/42/L3Bob3Rvcy8zNTI2Lzg2MjE2YTk0YWVmM2E5M2RmYjc1ZjM0NDQ1MmYyNzUxL19nYWxlcmllc2ZfLmpwZz8yMDI2MTIyMzIzMTQ0NQ_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/img.netty.immo/df/2e/L3Byb2R1Y3Rjdy9jb21wYW55NTQ4NjZ5YW8vMi9MQTUxNzQvMTc5NzYxOTE3OV9MQTUxNzRfNF9vcmlnaW5hbC5qcGc_MjAyNjEyMjMyMDE3MDA_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/67/48/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by9maWxpZ3JhbmUtSU1HXzQ5NjMtMTEwOTk4Nzc4Mzk3MTU5MzQ1MzIuanBnPzIwMjYxMjIzMjAxNTUz_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/75/f4/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by9maWxpZ3JhbmUtSU1HXzUwOTgtMTA2NTA5MTg0Mjg2NjgzMTMyNTcuanBnPzIwMjYxMjIzMTE0MzI2_rct?func=crop&w=1000&gravity=auto"
   ],
-  "description": "T1 non meublé de 20,85 m² à Sainte Clotilde, offrant un balcon et une place de parking couverte. Idéal pour profiter d'un cadre de vie agréable.\nA louer, sur Sainte Clotilde, un T1 non meublé d'une superficie de 20.85 m². Ce bien se compose d'une kitchenette, d'un coin séjour, d'une salle d'eau avec cabine de douche et wc, d'un balcon et d'une place de parking couverte. Vous souhaitez visiter ce bien, contacter nous CITYA SAINT DENIS Loyer de 447,67 euros par mois charges comprises dont 22,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 19.23 euros ) : 466,90 euros. Les honoraires charge locataire sont de 273,55 euros ( soit 13,12 euros/m² ) dont 63,18 euros pour état des lieux ( soit 3,03 euros/m² ). Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : #bareme-location Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr . *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.\nLieu : DOM-TOM (97)",
+  "description": "Découvrez cet appartement T1 spacieux de 20.85 m² à Sainte Clotilde, avec balcon et place de parking. Idéal pour un mode de vie pratique et confortable. N'attendez plus pour visiter cet espace qui vous attend.\nA louer, sur Sainte Clotilde, un T1 non meublé d'une superficie de 20.85 m². Ce bien se compose d'une kitchenette, d'un coin séjour, d'une salle d'eau avec cabine de douche et wc, d'un balcon et d'une place de parking couverte. Vous souhaitez visiter ce bien, contacter nous CITYA SAINT DENIS Loyer de 447,67 euros par mois charges comprises dont 22,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 19.23 euros ) : 466,90 euros. Les honoraires charge locataire sont de 273,55 euros ( soit 13,12 euros/m² ) dont 63,18 euros pour état des lieux ( soit 3,03 euros/m² ). Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : #bareme-location Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr . *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.\nLieu : DOM-TOM (97)",
   "caracteristiques": [
    "Meublé",
    "Varangue / balcon",
@@ -733,42 +732,6 @@
   "vu": "2026-11-30T15:44+04:00"
  },
  {
-  "id": "getim-etim-com-location-appartement-saint-denis-97400-18896534-htm",
-  "source": "Getim",
-  "url": "https://www.getim.com/location/appartement-saint-denis-97400/18896534.htm",
-  "titre": "Appartement - SAINT DENIS",
-  "prix": 521.02,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 42.0,
-  "meuble": null,
-  "photos": [
-   "https://www.getim.com/photos/biens/18896534-1/appartement-saint-denis-97400-1795493412.jpg",
-   "https://www.getim.com/photos/biens/18896534-2/appartement-saint-denis-97400-1795415420.jpg",
-   "https://www.getim.com/photos/biens/18896534-3/appartement-saint-denis-97400-1795415423.jpg",
-   "https://www.getim.com/photos/biens/18896534-4/appartement-saint-denis-97400-1795415425.jpg"
-  ],
-  "description": "GETIM vous propose à la location un appartement 2 pièces situé au 2ème et dernier étage d'un immeuble en plein coeur du centre-ville de Saint Denis. Ce logement comprend une chambre, un séjour lumineux, et bénéficie d'une place de parking privative. Idéalement situé vous serez proches des restaurants, supermarchés et pharmacies, cet appartement offre un cadre de vie pratique et agréable.\nContactez-nous pour plus de renseignements ou pour organiser une visite.\nLoyer : 800 euros\nCharges: 50 euros\nloyer total : 850 euros\nContactez votre commercial référent monsieur Moutounaick Radjan au 0692 865 186\nConditions de solvabilité en agence.\nBarème des honoraires : https://www.getim.com/fr/honoraires.htm\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site www.georisques.gouv.fr' />",
-  "caracteristiques": [
-   "Parking"
-  ],
-  "date": "",
-  "annonceur": "Getim",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "direction.vente@getim.re",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-24T10:07+04:00"
- },
- {
   "id": "ep-22920212",
   "source": "EntreParticuliers",
   "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-st-denis-2-piece-s-48-68-m2/ref-22920212",
@@ -884,6 +847,37 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-10-21T12:04+04:00"
+ },
+ {
+  "id": "zimo-01a2a804-7974-79ed-8988-19b78716a3a8",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/location-studio/01a2a804-7974-79ed-8988-19b78716a3a8",
+  "titre": "Location studio",
+  "prix": 535.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 20.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/jJRCTn5xA6wjS0j0mRrP-8SQN8qj6ubLzTBa8ph3scs/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_4665661d-d913-4a43-8432-d6d135351fc5.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 20 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-24T22:52+04:00"
  },
  {
   "id": "pv-1298171510",
@@ -2071,12 +2065,7 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/sainte-marie/appartement/3pieces/citya-immobilier-52424705300084-GES00850015-542"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-11-24T21:53+04:00"
  },
  {
@@ -2307,39 +2296,6 @@
   "vu": "2026-12-24T15:40+04:00"
  },
  {
-  "id": "zimo-01a2614f-d072-72b2-bfd2-33fe13ebd359",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/location-studio-meuble/01a2614f-d072-72b2-bfd2-33fe13ebd359",
-  "titre": "Location studio meublé",
-  "prix": 650.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 28.0,
-  "meuble": true,
-  "photos": [
-   "https://img.e-xiste.com/PR1pNCCXcfbwgMcbztsCiCiPomIUk_SJtNhRl1Rv5mI/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_745b57e2-a4fa-4a69-bab6-d86c9db0b8dd.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 28 m²",
-  "caracteristiques": [
-   "Meublé"
-  ],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-11T02:56+04:00"
- },
- {
   "id": "zimo-01a178a4-2745-70f1-bd58-f0c840f18272",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/location-t2/01a178a4-2745-70f1-bd58-f0c840f18272",
@@ -2431,37 +2387,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-12-22T13:00+04:00"
- },
- {
-  "id": "zimo-01a27a90-78eb-7a0c-b6d8-5e1db1b86b33",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-3-pieces-59-m2/01a27a90-78eb-7a0c-b6d8-5e1db1b86b33",
-  "titre": "Appartement 3 pièces 59 m²",
-  "prix": 651.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 3,
-  "type": "T3",
-  "surface": 59.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/Jm7c-ScYvRn8ERDFM87tVBUydtEUt1DWPSvqIWiAmTA/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_89b5add5-6778-44de-b4b1-2a4e01901772.jpg"
-  ],
-  "description": "Location T3 Saint-Denis (974) 3 pièces 59 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via Citya",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-24T15:40+04:00"
  },
  {
   "id": "zimo-01a1a22f-162b-7900-a54a-fa71e595bef8",
@@ -3822,6 +3747,10 @@
    {
     "source": "Bien'ici",
     "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/3pieces/citya-immobilier-52424705300084-GES00970020-542"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-3-pieces-50-m2/01a2a804-9fcd-7897-9b46-9cae0809af78"
    }
   ],
   "vu": "2026-12-23T21:27+04:00"
