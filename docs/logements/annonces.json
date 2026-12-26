@@ -224,43 +224,6 @@
   "vu": "2026-10-23T20:52+04:00"
  },
  {
-  "id": "figaro-111781451",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111781451.html",
-  "titre": "Location  appartement 1 pièce 19.17 m² à Saint denis chaudron (97490), 455 €",
-  "prix": 455.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint denis chaudron",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 19.17,
-  "meuble": null,
-  "photos": [
-   "https://lh3.googleusercontent.com/TjMBW55ZX3fLu7S_kEhbpuD7pbOEybVvqyYUasQrZeTAta2YYfGJP8CkrovVODRNXxvv_pcLcfs90lKbaAcGDydkx_WwpEEK3womVg=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/r7gPDd59NnxRGsXtr3eGLkVjEcpuUbkt4iWyrMLwB0Thssced2kD64Ga4gT6QS-hbAFdXsgtvGpAONMSHBAtg_kYz8XGV6yOF0Z3LA=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/wb9Y76tSJmZ3l6teiWCDKYrvXDed_ZHXGN6KNl01uXvS4hIhtYwl3BjAXIj4O9TUhsn9iAAhdUQ0fiVfxqziYxgn08q64wWKuSyW=rw-w940-h605-l80"
-  ],
-  "description": "RUNIMMO vous propose en location un appartement studio pour étudiant de 19,17 m2, situé à Sainte-Clotilde, rue des jacinthes. Ce bien se compose d'une entrée donnant sur une kitchenette, une pièce principale climatisée avec placard, une salle de bains avec wc et un emplacement de parking en sous-sol.\nPour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 249 € TTC à la charge du locataire comprenant 58 € TTC pour l'état des lieux. Loyer de base 400 €/mois. Provision sur charges 55 €/mois, régularisation annuelle. Dépôt de garantie 400 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
-  "caracteristiques": [
-   "Parking",
-   "Climatisation",
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 26 92 05",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-09T05:54+04:00"
- },
- {
   "id": "pv-1298521394",
   "source": "ParuVendu",
   "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298521394A1KILHAP000",
@@ -1270,12 +1233,7 @@
   "adresse": "34 rue Rodier - 97410 Saint-Pierre, 97410 st pierre",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Figaro Immobilier",
-    "url": "https://immobilier.lefigaro.fr/annonces/annonce-111708577.html"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-12-04T14:18+04:00"
  },
  {
@@ -3130,45 +3088,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-04T01:01+04:00"
- },
- {
-  "id": "figaro-110703821",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-110703821.html",
-  "titre": "Location meublée appartement 1 pièce 25 m² à Saint-Denis (97400), 702 €",
-  "prix": 702.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 25.0,
-  "meuble": true,
-  "photos": [
-   "https://lh3.googleusercontent.com/it-RKJ3kWZimyXBBi7Uf5K5fcG1LmugKg7ciNTqzJA8Kr9IAyNzZRX-X4HloP400N-xVau-jJMssiGu4s7NdLPCgmUgFFssMTAcsgxY=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/CCD9qZMTIMH1x-KXkMCqHQX2BHM4vRPgzMhWU_LVAVrSxj3o6I3e_jnEYwBOKF0A5ktKiMcEwScnSAm5DY7gbmjeyGUJXldAyBMRtV0=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/M0bx6wqJy5OGJD3tmMWa2r6JWK173sMQPprszQ6mtFWJDltUWBh2yeZLanVTrTnUgPHmWkO6NKEG9MVIqyqefRjF0-XohTZLjkm6vQ=rw-w940-h605-l80"
-  ],
-  "description": "Nous vous proposons à la location ce studio meublé de 25m2, dans la résidence LE CLOS SAINT JACQUES à Saint-Denis.\nLa résidence se trouve à proximité du Jardin d'état, dans la Rue Montreuil\nL'appartement, situé au 1er étage se compose d'une pièce de vie avec espace buanderie et dressing, un coin cuisine aménagée et équipée, 1 salle d'eau et 1 wc. 1 balcon complète ce logement.\nPas de place de parking\nle logement est disponible au 3 décembre, suite au préavis des locataires, mais les visites commencent.\nLoyer : 702,41EUR (dont 50EUR de provisions pour charges de copropriété)\nEau, électricité et internet non inclus. Logement loué meublé.\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
-  "caracteristiques": [
-   "Meublé",
-   "Varangue / balcon",
-   "Parking",
-   "Jardin",
-   "Cuisine équipée"
-  ],
-  "date": "",
-  "annonceur": "",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-06T14:19+04:00"
  },
  {
   "id": "superimmo-nnonces-location-appartement-43m-la-possession-97419-x12imsj",
