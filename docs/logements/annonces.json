@@ -58,45 +58,6 @@
   "vu": "2026-11-04T09:13+04:00"
  },
  {
-  "id": "herren-immobilier-www-herren-immobilier-com-location-appartement-7992",
-  "source": "Herren Immobilier",
-  "url": "https://www.herren-immobilier.com/location/appartement/7992",
-  "titre": "Studio de 24m² à Ste Clotilde",
-  "prix": 375.0,
-  "commune": "Saint-Denis",
-  "quartier": "",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 24.0,
-  "meuble": null,
-  "photos": [
-   "https://www.herren-immobilier.com/images/com_jea/images/7992/main.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7992/preview.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7992/secondary/20220404_144813.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7992/secondary/20220404_145038.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7992/secondary/DSC06474.jpg",
-   "https://www.herren-immobilier.com/images/stories/snpi.jpg",
-   "https://www.herren-immobilier.com/images/com_jea/images/7944/min.jpg"
-  ],
-  "description": "> Studio de 24m² � Ste Clotilde Réf : 5008 � Adresse : 97490 STE CLOTILDE Avantages Climatisation Placard(s) Proximité Ecole(s) Proximité Comme...",
-  "caracteristiques": [
-   "Climatisation"
-  ],
-  "date": "",
-  "annonceur": "Herren Immobilier",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "herren-location@orange.fr",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-10-22T01:51+04:00"
- },
- {
   "id": "pv-1298559653",
   "source": "ParuVendu",
   "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298559653A1KILHAP000",
@@ -1423,6 +1384,41 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-12-17T23:04+04:00"
+ },
+ {
+  "id": "zimo-01a27417-74a5-72ad-b308-46714e563a2f",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/studio-climatise-proche-universite-dernier-etage-avec-vue-mer-et-montagne-590/01a27417-74a5-72ad-b308-46714e563a2f",
+  "titre": "Studio climatisé - Proche université - Dernier étage avec vue mer et montagne - 590",
+  "prix": 590.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 25.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/qEkm-ExZWX0JLiTV64neNGTOFTYVp-NoCqF3CY5RrGs/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_68fe0239-8df6-4cd3-bc1f-3bbc840b4ee3.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 25 m²",
+  "caracteristiques": [
+   "Climatisation",
+   "Vue mer",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-09T15:12+04:00"
  },
  {
   "id": "bienici-hektor-lanouvelleagence-1644",
@@ -2989,37 +2985,6 @@
    }
   ],
   "vu": "2026-12-14T21:34+04:00"
- },
- {
-  "id": "zimo-01a2a79a-c9cb-796f-974b-333e350d739f",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-a-saint-denis/01a2a79a-c9cb-796f-974b-333e350d739f",
-  "titre": "Studio à Saint-Denis",
-  "prix": 700.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 24.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/YeJfq0aKXiGRTye0ZH9rSltv55i0VXaruL5T5MhOhAY/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_071b2531-afcf-4a72-ba14-0d2826780708.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 24 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Particulier · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": false,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-24T15:40+04:00"
  },
  {
   "id": "zimo-01a280f7-1faf-7453-baed-7b604dbc1e2b",
