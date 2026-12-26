@@ -693,6 +693,35 @@
   "vu": "2026-10-21T12:04+04:00"
  },
  {
+  "id": "zimo-01a2a804-9fcd-7897-9b46-9cae0809af78",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-3-pieces-50-m2/01a2a804-9fcd-7897-9b46-9cae0809af78",
+  "titre": "Appartement 3 pièces 50 m²",
+  "prix": 510.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 3,
+  "type": "T3",
+  "surface": 50.0,
+  "meuble": null,
+  "photos": [],
+  "description": "Location T3 Saint-Denis (974) 3 pièces 50 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via ParuVendu",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-26T17:16+04:00"
+ },
+ {
   "id": "bienici-ag971242-501879092",
   "source": "Bien'ici",
   "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/2pieces/ag971242-501879092",
@@ -818,11 +847,11 @@
   "description": "Location Studio Saint-Denis (974) 1 pièces 20 m²",
   "caracteristiques": [],
   "date": "",
-  "annonceur": "Pro · via leboncoin",
+  "annonceur": "Particulier · via leboncoin",
   "lat": null,
   "lon": null,
   "charges": null,
-  "pro": true,
+  "pro": false,
   "tel": "",
   "email": "",
   "adresse": "",
@@ -2711,10 +2740,6 @@
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/studio-renove-meuble/01a27717-105c-76dc-88fc-bf571c96b329"
-   },
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/location-studio-meuble/01a2710c-ee59-744d-a3a1-d37545c390c4"
    }
   ],
   "vu": "2026-12-14T05:58+04:00"
@@ -2957,10 +2982,6 @@
    {
     "source": "EntreParticuliers",
     "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/studio-meuble-bellepierre/ref-22939264"
-   },
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/studio-meuble-bellepierre/01a27417-37e7-7689-8d84-5c1f0cc88ebe"
    }
   ],
   "vu": "2026-12-14T21:34+04:00"
@@ -3477,6 +3498,10 @@
    {
     "source": "Bien'ici",
     "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/2pieces/citya-immobilier-501991-GES03230116-34"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-2-pieces-39-m2/01a2b09b-3fbe-70f0-9afd-05f654e9c161"
    }
   ],
   "vu": "2026-12-16T22:01+04:00"
@@ -3524,10 +3549,6 @@
    {
     "source": "Bien'ici",
     "url": "https://www.bienici.com/annonce/location/sainte-clotilde/appartement/3pieces/citya-immobilier-52424705300084-GES00970020-542"
-   },
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-3-pieces-50-m2/01a2a804-9fcd-7897-9b46-9cae0809af78"
    }
   ],
   "vu": "2026-12-23T21:27+04:00"
