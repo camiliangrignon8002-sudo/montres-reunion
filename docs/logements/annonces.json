@@ -550,6 +550,10 @@
    {
     "source": "Bien'ici",
     "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/citya-immobilier-12-GES54490142-35"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-1-piece-30-m2/01a27565-8cce-726b-9128-a24a07b130c9"
    }
   ],
   "vu": "2026-12-14T21:34+04:00"
@@ -1960,39 +1964,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-27T04:39+04:00"
- },
- {
-  "id": "zimo-01a2a7a0-637e-7b82-b7e7-ee6beae3dab9",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/gd-studio-terrasse-pisc-moufia-v-mer/01a2a7a0-637e-7b82-b7e7-ee6beae3dab9",
-  "titre": "GD Studio terrasse pisc Moufia v mer",
-  "prix": 639.0,
-  "commune": "Saint-Denis",
-  "quartier": "Le Moufia",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 34.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/irNX_7kkJsCrMzIhV3IVmLxpXVrdJj3otaoEUYHUFfE/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_fa4a357a-ebf9-4c1f-8830-809b7a34f9bf.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 34 m²",
-  "caracteristiques": [
-   "Varangue / balcon"
-  ],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-24T15:40+04:00"
  },
  {
   "id": "zimo-01a2469d-6f7d-7674-8de6-237024f1183e",
