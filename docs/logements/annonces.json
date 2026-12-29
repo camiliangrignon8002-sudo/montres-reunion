@@ -135,7 +135,12 @@
   "adresse": "45 rue de Paris, 97400 Saint-Denis",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [],
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-1-piece-27-m2/01a2bf27-e8c1-7243-ada7-981fcfb0b241"
+   }
+  ],
   "vu": "2026-11-20T22:41+04:00"
  },
  {
@@ -1174,17 +1179,17 @@
   "surface": 33.0,
   "meuble": null,
   "photos": [
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/d1/c2/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTc1NS0zMTAyNTMyODMxMDk5ODkwNjc2LmpwZz8yMDI2MTEyODExNTQ0Nw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/8b/44/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTgyMC0yNTk0NjAyNDI2NzM1NzY0OTA2LmpwZz8yMDI2MTEyODExNTQ0Nw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/bb/d1/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTcwMy02MjA0MDYzNDIzODAyMjEwMDk2LmpwZz8yMDI2MTEyODExNTQ0Nw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/b4/bb/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTczMy00NzI1NTI4MzA1ODU5Mzc1Mjk4LmpwZz8yMDI2MTEyODExNTQ0Nw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/bd/4f/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTgwOS0yNzM3NTY3NTU1OTc3NTM2MTc4LmpwZz8yMDI2MTEyODExNTQ0Nw_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/38/a8/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by9maWxpZ3JhbmUtSU1HXzE0ODAtMTQ2OTI0NjA5NDc5ODQwOTYzOTcuanBnPzIwMjYxMTI4MTI0MDIx_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/10/fd/L2NpdF9DSVRZQV9JRFJfdGljL2xvY2F0aW9uL3Bob3RvL2ZpbGlncmFuZS0xLS02NDg5NjYxNzI2NjY0MDA2MjkwLmpwZz8yMDI2MTEyODExNTQ1MQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/16/94/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by9maWxpZ3JhbmUtSU1HXzE5ODMtODQ4OTYyOTgwNjAxODk0NzQyNS5qcGc_MjAyNjExMjgxMTUyMzM_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/2d/04/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by85MC1maWxpZ3JhbmUtUEhPVE9fRkFDQURFLTE2NTQxMjExMjYwMDQ3Njc0ODIwLmpwZz8yMDI2MTEyODExNTEyOA_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/12/59/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xLzY2NDIyNDE1NmY2ZGExMzk1M2E3YzhhMDMzZjFhZDU1L3Bob3RvXzM4MDgyODljMmFlMGJmNjM5ZGNhNGUxZTg2Y2Q0ODlkX0luY18wLmpwZz8yMDI2MTEyODA1MTUwNQ_rct?func=crop&w=1000&gravity=auto",
-   "https://img.paruvendu.fr/media_ext/box.ics.fr/8c/a0/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by9maWxpZ3JhbmUtSU1HXzUxMTgtMTU0OTU0MTQ1NzgwOTA5NDk2NTUuanBnPzIwMjYxMTI3MjAxOTM4_rct?func=crop&w=1000&gravity=auto"
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/a8/1b/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTc1NS0zMTAyNTMyODMxMDk5ODkwNjc2LmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/8b/ed/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTgyMC0yNTk0NjAyNDI2NzM1NzY0OTA2LmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/09/8c/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTcwMy02MjA0MDYzNDIzODAyMjEwMDk2LmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/fb/43/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTczMy00NzI1NTI4MzA1ODU5Mzc1Mjk4LmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/d3/5b/L2NpdF9DSVRZQV9TVEdJTExFU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjMwMTMwXzE0MTgwOS0yNzM3NTY3NTU1OTc3NTM2MTc4LmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/5e/1a/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xLzY2NDIyNDE1NmY2ZGExMzk1M2E3YzhhMDMzZjFhZDU1L3Bob3RvXzM4MDgyODljMmFlMGJmNjM5ZGNhNGUxZTg2Y2Q0ODlkX0luY18wLmpwZz8yMDI2MTIyODIzNDA1MA_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/expertimo.staticlbi.com/ce/f1/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8yMDMzLzIzZDJiODNjYjljNTY0YzhkZmMwYmM0MThlMDA0MDdhL3Bob3RvXzAyZmE0OTRiZTcwYzA3YTdkYWZmZWQ5YzVhOTZmOWQ2LmpwZz8yMDI2MTIyODIzMzkxMA_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/5d/2a/Lzk3MTAzMS81Njk5MzE0OTQvcGhvdG9zLzEuanBnPzIwMjYxMjI4MjAxNjQ1_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/14/a5/L29mZmljZTE5L2xhcG9zc2Vzc2lvbi9jYXRhbG9nL2ltYWdlcy9wcl93ZWIvNy84LzUvMy8wLzMvOC83ODUzMDM4YS5qcGc_REFURU1BSj0xNi8xMi8yMDI2LTEyOjUxOjI1JjIwMjYxMjI4MDkwMTM4_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/box.ics.fr/5e/4f/L2NpdF9DSVRZQV9TVERFTklTX3RpYy9sb2NhdGlvbi9waG90by9maWxpZ3JhbmUtSU1HXzQ1NzAtMjQ2NDM2NDY1NTc4NDIyMjkyNy5qcGc_MjAyNjEyMjYwNTE1MDM_rct?func=crop&w=1000&gravity=auto",
+   "https://img.paruvendu.fr/media_ext/_https_/lanouvelleagence.staticlbi.com/7b/98/L29yaWdpbmFsL2ltYWdlcy9iaWVucy8xLzI5ODFkODIyYmQxYWMwYzFiNWM2MjViNTg3MzBiZDA4L3Bob3RvX2RlZTE2ZDgxOWFkZDkzNjVkODJkNDZjN2FmNzViZTVjLmpwZz8yMDI2MTIyNjAwNDAzMQ_rct?func=crop&w=1000&gravity=auto"
   ],
   "description": "Découvrez ce studio de 32,85 m² au Port, idéal pour étudiant. Il offre un séjour/chambre confortable, une kitchenette et une salle d'eau. Profitez d'un cadre de vie proche des écoles et disponible immédiatement.\nEXCLUSIVITÉ A LOUER - STUDIO LE PORT - DISPONIBLE DE SUITE. À louer : au PORT (97420) venez découvrir cet appartement 1 pièce de 32,85 m². Il dispose d'un séjour/Chambre, d'une kitchenette et d'une salle d'eau. On trouve des écoles de tous niveaux dans la commune. Idéal pour étudiant. Il n'y a pas de place de parking attribué. CITYA FRANCE IMMOBILIER. Loyer de 561,00 € par mois charges comprises dont 20,00 € par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 19.23 € ) : 580,23 €. Les honoraires charge locataire sont de 430,99 € ( soit 13,12 €/m² ) dont 99,54 € pour état des lieux ( soit 3,03 €/m² ). Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : #bareme-location Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr . *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence.\nLieu : DOM-TOM (97)",
   "caracteristiques": [
@@ -2144,10 +2149,6 @@
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/studio-meuble-proprietaire/01a2a490-eca0-72df-833a-d5f1a4518cf0"
-   },
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/studio-meuble-avec-grande-terrasse-ste-clotilde/01a27640-bcbb-70e5-b1e7-ea69cca4a1bb"
    }
   ],
   "vu": "2026-11-27T04:39+04:00"
