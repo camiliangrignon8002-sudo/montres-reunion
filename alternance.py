@@ -21,6 +21,7 @@ import re
 import sys
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -511,15 +512,13 @@ SITES = [
     ("Domtomemploi", "https://www.domtomemploi.fr/offres-emploi?keywords={q}&location=La+R%C3%A9union&page={page}",
      r"/offres-emploi/[a-z0-9-]+-\d+"),
     ("Meteojob", "https://www.meteojob.com/jobs?what={q}&where=La%20R%C3%A9union&page={page}",
-     r"/candidat/offres/offre-d-emploi-[^\"'#?]+"),
-] + [  # la-mairie.com : offres par commune (alt=1 : alternance seulement)
-    ("La Mairie", f"https://www.la-mairie.com/{c}/emploi?{{alt}}p={{page}}", rf"/{c}/emploi/[^\"'#?]+")
-    for c in ("saint-denis", "saint-pierre", "saint-paul", "le-port", "saint-andre", "le-tampon", "saint-louis",
-              "sainte-marie", "saint-benoit", "la-possession")
+     r"/(?:jobs/\d+|candidat/offres/offre-d-emploi-[^\"'#?]+)"),
 ]
 PAGES_PAR_SITE = 40      # pages de résultats parcourues au plus par recherche
 LECTURES_MAX = 600       # annonces nouvelles lues au plus par passage (la suite au passage suivant)
 DUREE_MAX = 30 * 60      # secondes
+# l'île, et pas « une réunion d'équipe »
+A_LA_REUNION = re.compile(r"\b[Ll]a R[ée]union\b|\bLA R[EÉ]UNION\b|\b[ÎI]le de la R[ée]union\b|\b974(?:\d\d)?\b")
 ALTERNANCE = re.compile(r"alternan|apprenti|professionnalisation|\bcfa\b", re.I)
 
 
@@ -659,7 +658,7 @@ def depuis_page(h, url, site):
         description = corps
     texte = propre(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", h or "", flags=re.S | re.I))[:20000]
     commune = commune_de(titre_brut, description, texte[:3000])
-    if not titre or not (commune or re.search(r"r[ée]union|\b974\d\d\b", texte, re.I)):
+    if not titre or not (commune or A_LA_REUNION.search(texte)):
         return None
     alternance = bool(re.search(r"alternan|apprenti|professionnalisation", titre + " " + description, re.I))
     contrats = type_contrat(titre, description) if alternance else contrat_emploi(titre, description, texte[:1500])
@@ -684,10 +683,10 @@ def sites_emploi():
         else:
             recherches.append((site, recherche, motif))
     # Annonces déjà lues (url -> offres) : seules les nouvelles sont lues. Une annonce reste tant qu'elle
-    # figure dans les résultats du site (ou 3 jours au plus si le site ne répond pas).
+    # figure dans les résultats du site (ou 10 jours au plus si le site ne répond pas).
     cache = json.loads(FICHES_FILE.read_text()) if FICHES_FILE.exists() else {}
     maintenant = datetime.now(timezone.utc)
-    debut, lectures = time.time(), 0
+    debut, lectures, repondent = time.time(), 0, set()
     for site, recherche, motif in recherches:
         hote = re.match(r"https?://[^/]+", recherche).group()
         liens = []
@@ -696,6 +695,10 @@ def sites_emploi():
             if not h:
                 break
             trouves = [hote + l if l.startswith("/") else l for l in re.findall(r'href="((?:https?://[^"/]+)?' + motif + ')"', h)]
+            if page == 1 and not trouves and site == "Domtomemploi":  # page parfois vide : 2e essai
+                time.sleep(15)
+                h = get(recherche.format(page=page)) or h
+                trouves = [hote + l if l.startswith("/") else l for l in re.findall(r'href="((?:https?://[^"/]+)?' + motif + ')"', h)]
             nouveaux = [l for l in dict.fromkeys(trouves) if l not in liens]
             if page == 1 and not nouveaux:
                 exemples = [l for l in dict.fromkeys(re.findall(r'href="([^"]+)"', h)) if re.search(r"offre|emploi|job|annonce", l, re.I)][:12]
@@ -704,6 +707,8 @@ def sites_emploi():
                 break
             liens += nouveaux
             time.sleep(0.3)
+        if liens:
+            repondent.add(site)
         for url in liens:
             cache.setdefault(url, {"site": site, "offres": [], "lu": ""})["vu_liste"] = maintenant.isoformat()
         a_lire = [u for u in liens if not cache[u]["lu"] or cache[u]["lu"] < (maintenant - timedelta(days=30)).isoformat()]
@@ -723,19 +728,130 @@ def sites_emploi():
             for a in [depuis_jobposting(j, url, site) for j in fiches] or [depuis_page(h, url, site)]:
                 if a and not a["commune"]:  # la recherche était limitée à La Réunion
                     texte_page = propre(h)[:5000]
-                    a["commune"] = commune_de(texte_page) or ("La Réunion" if re.search(r"r[ée]union|\b974", texte_page, re.I) else "")
+                    a["commune"] = commune_de(texte_page) or ("La Réunion" if A_LA_REUNION.search(texte_page) else "")
                 if a and a["commune"]:
                     offres_url.append(a)
             cache[url].update(offres=offres_url, lu=maintenant.isoformat())
             lues_ici += 1
             time.sleep(0.3)
         print(f"  {site} : {len(liens)} annonces en ligne, {lues_ici} lues ce passage ({recherche.split('?')[0]})")
-    limite = (maintenant - timedelta(days=3)).isoformat()
-    cache = {u: c for u, c in cache.items() if c.get("vu_liste", "") > limite}
+    # une offre absente des résultats part après 3 jours ; si le site entier ne répond plus, après 10 jours
+    limite, limite_muet = ((maintenant - timedelta(days=j)).isoformat() for j in (3, 10))
+    cache = {u: c for u, c in cache.items() if c.get("vu_liste", "") > (limite if c["site"] in repondent else limite_muet)}
     FICHES_FILE.parent.mkdir(exist_ok=True)
     FICHES_FILE.write_text(json.dumps(cache, ensure_ascii=False))
     print(f"  Sites d'emploi : {lectures} annonces lues, {sum(not c['lu'] for c in cache.values())} restent à lire")
     return [affiner(json.loads(json.dumps(a))) for c in cache.values() for a in c["offres"]]
+
+
+# ---------------------------------------------------------------- La Mairie (reprend les offres de France Travail)
+
+MAIRIE = "https://www.la-mairie.com"
+MAIRIE_FILE = ROOT / "data" / "alternance_mairie.json"  # numéro France Travail -> offre lue
+MAIRIE_LECTURES = int(os.environ.get("MAIRIE_LECTURES", "1200"))  # descriptifs lus au plus par passage
+ANONYME = "Entreprise non précisée"
+
+
+def slug(commune):
+    return re.sub(r"[^a-z0-9]+", "-", norm(commune)).strip("-")
+
+
+def mairie_commune(lieu, defaut):
+    """« 974 - ST PAUL - Saline Les Bains » -> Saint-Paul"""
+    lieu = re.sub(r"\bSTE\b", "Sainte", re.sub(r"\bST\b", "Saint", lieu, flags=re.I), flags=re.I)
+    return commune_de(lieu) or defaut
+
+
+def mairie_salaire(t):
+    """« Annuel de 30000.0 Euros à 35000.0 Euros sur 12 mois » -> « 30 000 - 35 000 € / an »"""
+    unite = {"annuel": "an", "mensuel": "mois", "horaire": "heure"}.get(norm(t).split(" ")[0])
+    nombres = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?) ?Euros", t)][:2]
+    if not unite or not nombres:
+        return t
+    ecrit = [f"{x:,.2f}".replace(",", " ").replace(".", ",").removesuffix(",00") for x in dict.fromkeys(nombres)]
+    return f"{' - '.join(ecrit)} € / {unite}"
+
+
+def mairie_cartes(h, commune):
+    res = {}
+    for c in (h or "").split('<div class="job-card">')[1:]:
+        def un(motif):
+            m = re.search(motif, c, re.S)
+            return propre(m.group(1)) if m else ""
+        num, lieu = un(r'data-offre-id="(\w+)"'), un(r"</svg>\s*(974[^<]*)")
+        if not num or not lieu:  # homonymes d'autres départements
+            continue
+        d = re.search(r"(\d\d)/(\d\d)/(\d{4})", un(r'class="job-date">(.*?)<'))
+        res[num] = {"titre": un(r'class="job-title">(.*?)</h3>'), "entreprise": un(r'class="job-company-name">(.*?)</span>'),
+                    "badge": un(r'class="job-badge[^>]*>(.*?)</span>'), "commune": mairie_commune(lieu, commune),
+                    "publie": "-".join(reversed(d.groups())) if d else "", "resume": un(r'class="job-description">(.*?)</p>')}
+    return res
+
+
+def mairie_detail(num):
+    time.sleep(0.3)
+    h = get(f"{MAIRIE}/offre-detail.php?id={num}")
+    if not h or "offre-desc" not in h:
+        return num, None
+    infos = {propre(k): propre(v) for k, v in re.findall(r"<div><strong>(.*?)</strong><br\s*/?>(.*?)</div>", h, re.S)}
+    desc = re.search(r'class="offre-desc">(.*?)</div>', h, re.S)
+    secteur = re.search(r'class="offre-secteur">\s*<strong>.*?</strong>(.*?)</p>', h, re.S)
+    lien = re.search(r'href="(https://candidat\.francetravail\.fr/[^"]+)"', h)
+    return num, {"description": propre(desc.group(1), 4000) if desc else "", "secteur": propre(secteur.group(1)) if secteur else "",
+                 "metier": infos.get("Métier (ROME)", ""), "contrat": infos.get("Contrat", ""), "experience": infos.get("Expérience", ""),
+                 "salaire": mairie_salaire(infos.get("Salaire", "")), "horaires": infos.get("Durée du travail", ""),
+                 "lien": lien.group(1) if lien else ""}
+
+
+def mairie_offre(num, c):
+    d = c.get("detail") or {}
+    texte = d.get("description") or c["resume"]
+    if re.search(r"\(93\)|\b93\d{3}\b|seine.saint.denis", texte, re.I) and not A_LA_REUNION.search(texte):
+        return None  # Saint-Denis (93), rangé à La Réunion par erreur
+    alternance = norm(c["badge"]) == "alternance" or bool(ALTERNANCE.search(c["titre"]))
+    contrats = type_contrat(d.get("contrat"), c["titre"], texte) if alternance else \
+        contrat_emploi(c["badge"], c["titre"], d.get("contrat"), d.get("horaires"))
+    if not contrats:
+        return None
+    return offre(categorie="alternance" if alternance else "emploi", contrats=contrats, titre=c["titre"],
+                 entreprise=c["entreprise"] or ANONYME, description=texte, commune=c["commune"], publie=c["publie"],
+                 secteur=d.get("secteur"), experience=d.get("experience"), salaire=d.get("salaire"), horaires=d.get("horaires"),
+                 domaine=domaine_de(None, c["titre"], d.get("metier"), d.get("secteur")),
+                 postuler=d.get("lien") or f"https://candidat.francetravail.fr/offres/recherche/detail/{num}",
+                 source="France Travail", ids=[f"ft:{num}"])
+
+
+def la_mairie():
+    cache = json.loads(MAIRIE_FILE.read_text()) if MAIRIE_FILE.exists() else {}
+    maintenant, vues = datetime.now(timezone.utc), {}
+
+    def lire_commune(commune):
+        cartes = {}
+        for page in range(1, 61):
+            trouvees = mairie_cartes(get(f"{MAIRIE}/{slug(commune)}/emploi?p={page}"), commune)
+            if not set(trouvees) - set(cartes):
+                break
+            cartes.update(trouvees)
+            time.sleep(0.3)
+        return commune, cartes
+
+    with ThreadPoolExecutor(3) as groupe:  # trois lectures à la fois, pour ménager le site
+        for commune, cartes in groupe.map(lire_commune, COMMUNES):
+            print(f"  La Mairie, {commune} : {len(cartes)} offres")
+            vues.update(cartes)
+        for num, c in vues.items():
+            cache[num] = {**c, "detail": cache.get(num, {}).get("detail"), "vu_liste": maintenant.isoformat(timespec="minutes")}
+        a_lire = sorted((n for n in vues if not cache[n]["detail"]), key=lambda n: cache[n]["publie"], reverse=True)
+        for num, d in groupe.map(mairie_detail, a_lire[:MAIRIE_LECTURES]):
+            if d:
+                cache[num]["detail"] = d
+    # une offre retirée part après un jour ; si le site ne répond plus, après 10 jours
+    limite = (maintenant - timedelta(days=1 if vues else 10)).isoformat(timespec="minutes")
+    cache = {n: c for n, c in cache.items() if c["vu_liste"] >= limite}
+    MAIRIE_FILE.parent.mkdir(exist_ok=True)
+    MAIRIE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=0))
+    print(f"  La Mairie : {len(vues)} offres en ligne, {sum(not c['detail'] for c in cache.values())} descriptifs restent à lire")
+    return [a for a in (mairie_offre(n, c) for n, c in cache.items()) if a]
 
 
 # ---------------------------------------------------------------- alertes reçues par e-mail
@@ -1072,7 +1188,7 @@ def sans_doublons(offres):
         return sum(bool(a[k]) for k in ("description", "tel", "email", "site", "postuler", "a_apprendre", "attendu"))
     par_id, res = {}, []
     for a in sorted(offres, key=score, reverse=True):
-        cle = f"{a['categorie']}|{norm(a['titre'])}|{norm(a['entreprise'])}|{a['commune']}" if a["type"] == "offre" else None
+        cle = f"{a['categorie']}|{norm(a['titre'])}|{norm(a['entreprise'])}|{a['commune']}" if a["type"] == "offre" and a["entreprise"] != ANONYME else None
         if cle:
             a["ids"].append(cle)
         if a["type"] == "spontanee" and a["siret"]:
@@ -1259,7 +1375,7 @@ def main():
     vus = json.loads(VUS_FILE.read_text()) if VUS_FILE.exists() else {}
     toutes, sources_ok = [], []
     for nom, fonction in [("La Bonne Alternance", bonne_alternance), ("France Travail", france_travail),
-                          ("Sites d'emploi", sites_emploi), ("Alertes e-mail", alertes_email)]:
+                          ("France Travail (La Mairie)", la_mairie), ("Sites d'emploi", sites_emploi), ("Alertes e-mail", alertes_email)]:
         try:
             trouvees = fonction()
         except Exception as e:
@@ -1267,7 +1383,7 @@ def main():
             continue
         print(f"{nom} : {len(trouvees)} offres")
         if trouvees:
-            sources_ok += sorted({a["source"] for a in trouvees} - set(sources_ok)) if fonction in (sites_emploi, alertes_email) else [nom]
+            sources_ok += sorted({a["source"] for a in trouvees} - set(sources_ok)) if fonction in (sites_emploi, alertes_email, la_mairie) else [nom]
         toutes += trouvees
     gardees = sans_doublons([a for a in toutes if a["titre"] and a["entreprise"] and dans_une_zone(a)])
     for a in gardees:
@@ -1281,6 +1397,9 @@ def main():
         deja = [vus[i] for i in a["ids"] if i in vus]
         a["id"] = a["ids"][0]
         a["vu"] = min(deja) if deja else maintenant.isoformat(timespec="minutes")
+        # une offre France Travail publiée depuis plus de 3 jours n'est pas une nouveauté (ni une notification)
+        if not deja and a["source"] == "France Travail" and a["publie"] and a["publie"] < (maintenant - timedelta(days=3)).strftime("%Y-%m-%d"):
+            a["vu"] = f"{a['publie']}T08:00+04:00"
         for i in a.pop("ids"):
             vus[i] = a["vu"]
             en_ligne.add(i)
