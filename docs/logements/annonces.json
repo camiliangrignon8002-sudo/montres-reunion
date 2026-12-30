@@ -179,12 +179,7 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Zimo",
-    "url": "https://www.zimo.fr/annonce/appartement-1-piece-27-m2/01a2bf27-e8c1-7243-ada7-981fcfb0b241"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-11-20T22:41+04:00"
  },
  {
@@ -309,6 +304,43 @@
    }
   ],
   "vu": "2026-10-23T20:52+04:00"
+ },
+ {
+  "id": "figaro-111781451",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111781451.html",
+  "titre": "Location  appartement 1 pièce 19.17 m² à Saint denis chaudron (97490), 455 €",
+  "prix": 455.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 19.17,
+  "meuble": null,
+  "photos": [
+   "https://lh3.googleusercontent.com/TjMBW55ZX3fLu7S_kEhbpuD7pbOEybVvqyYUasQrZeTAta2YYfGJP8CkrovVODRNXxvv_pcLcfs90lKbaAcGDydkx_WwpEEK3womVg=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/r7gPDd59NnxRGsXtr3eGLkVjEcpuUbkt4iWyrMLwB0Thssced2kD64Ga4gT6QS-hbAFdXsgtvGpAONMSHBAtg_kYz8XGV6yOF0Z3LA=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/wb9Y76tSJmZ3l6teiWCDKYrvXDed_ZHXGN6KNl01uXvS4hIhtYwl3BjAXIj4O9TUhsn9iAAhdUQ0fiVfxqziYxgn08q64wWKuSyW=rw-w940-h605-l80"
+  ],
+  "description": "RUNIMMO vous propose en location un appartement studio pour étudiant de 19,17 m2, situé à Sainte-Clotilde, rue des jacinthes. Ce bien se compose d'une entrée donnant sur une kitchenette, une pièce principale climatisée avec placard, une salle de bains avec wc et un emplacement de parking en sous-sol.\nPour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 249 € TTC à la charge du locataire comprenant 58 € TTC pour l'état des lieux. Loyer de base 400 €/mois. Provision sur charges 55 €/mois, régularisation annuelle. Dépôt de garantie 400 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
+  "caracteristiques": [
+   "Parking",
+   "Climatisation",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0692 26 92 05",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-09T05:54+04:00"
  },
  {
   "id": "pv-1298521394",
@@ -619,6 +651,10 @@
    {
     "source": "Bien'ici",
     "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/citya-immobilier-12-GES54490142-35"
+   },
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/appartement-1-piece-30-m2/01a27565-8cce-726b-9128-a24a07b130c9"
    }
   ],
   "vu": "2026-12-14T21:34+04:00"
@@ -1192,7 +1228,7 @@
    "Meublé",
    "Parking"
   ],
-  "date": "2026-12-09T19:15:34.295Z",
+  "date": "2026-12-30T05:12:48.379Z",
   "annonceur": " CÔTÉ PARTICULIERS",
   "lat": -20.916295475185414,
   "lon": 55.48515096804473,
@@ -1309,40 +1345,6 @@
   "vu": "2026-11-27T23:30+04:00"
  },
  {
-  "id": "zimo-01a2a2d9-daa4-75f1-9f77-645407804c64",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/a-louer-t1-duplex-meuble-de-32-m2-avec-terrasse-moufia-saint-denis/01a2a2d9-daa4-75f1-9f77-645407804c64",
-  "titre": "À louer - T1 duplex meublé de 32 m² avec terrasse - Moufia, Saint-Denis",
-  "prix": 570.0,
-  "commune": "Saint-Denis",
-  "quartier": "Le Moufia",
-  "pieces": 1,
-  "type": "T1",
-  "surface": 32.0,
-  "meuble": true,
-  "photos": [
-   "https://img.e-xiste.com/wsZe6GRsSpk2UsGgJ1z_hAq441wkVap7nZEY3aPrIMA/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_91f805c8-6025-402d-ac63-6e6cb663b2db.jpg"
-  ],
-  "description": "Location Duplex Saint-Denis (974) 1 pièces 32 m²",
-  "caracteristiques": [
-   "Meublé",
-   "Varangue / balcon"
-  ],
-  "date": "",
-  "annonceur": "Pro · via bien'ici",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-29T02:35+04:00"
- },
- {
   "id": "bienici-hektor-samimmo-298",
   "source": "Bien'ici",
   "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/2pieces/hektor-samimmo-298",
@@ -1426,10 +1428,6 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
-   {
-    "source": "EntreParticuliers",
-    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/apt-t1-meuble-ste-clotilde-proche-fac/ref-22943230"
-   },
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/apt-t1-meuble-ste-clotilde-proche-fac/01a27786-00b6-75a1-af57-8fd4e3bb8b9f"
@@ -2018,6 +2016,44 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-12-25T23:54+04:00"
+ },
+ {
+  "id": "figaro-111413567",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111413567.html",
+  "titre": "Location meublée appartement 1 pièce 19.81 m² à Saint denis chaudron (97490), 620 €",
+  "prix": 620.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 19.81,
+  "meuble": true,
+  "photos": [
+   "https://lh3.googleusercontent.com/x_kioLr9ErTREBiVImIXBi8RXyQYWbf50bhPV67e4u3_DY3hzxA8JY8SLsMpzOfsKVkIRTUEuTkSZITQKK7Mv7Ec87tQICQmQ2xvNbA=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/XI12QypuD1FFoBLmPcjV5eGkgI8qLaAAS9iKU1EKKF1j-O0MTxPBNY__VwkNd8tcJbzvs75N3feQDfkv9qg9je31aMjOl-DDKrMOYuQ=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/0_2sDaz8dWmy39Tg8uMD2zNliOZOZ8bfKnEb_EOMYwQS_UgUeah0beDvZKQqP44XhrQI3n39tccVfj-4ROy8EHV36YEVmp-2p5Z_t-w=rw-w940-h605-l80"
+  ],
+  "description": "RUNIMMO vous propose à la location à Sainte-Clotilde, proche de l'université dans une résidence récente, un studio meublé pour étudiant, de 19,81m² situé au 3ème étage avec ascenseur comprenant une entrée avec cuisine, une pièce principale lumineuse donnant sur un balcon et une salle de bains avec avec wc. Pour une visite contactez ANAIS au 0692 35 95 21.\nHonoraires de 258 € TTC à la charge du locataire comprenant 59 € TTC pour l'état des lieux. Loyer de base 571 €/mois. Provision sur charges 49 €/mois, régularisation annuelle. Dépôt de garantie 1 224 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.\nCarte pro. CP175012018000034249",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Ascenseur",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0692 35 95 21",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-11-28T06:45+04:00"
  },
  {
   "id": "zimo-01a299e4-17a0-79e2-93ae-e79ead5149f0",
