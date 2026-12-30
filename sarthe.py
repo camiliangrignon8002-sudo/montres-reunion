@@ -86,6 +86,25 @@ if PLEIN and len(part)<.5*max(1,len(ft)):
 else:part=[]
 E.update(le=maint.isoformat(timespec='seconds'),doubles=sorted(doubles))
 if PLEIN and rate[0]<10:E['plein']=auj
+# ce que le texte de l'annonce exige : d = un diplôme, e = de l'expérience (ou un diplôme), c = un permis lourd ou un CACES
+NON=re.compile(r"\b(aucune?|sans|ni|pas (?:de|besoin|n[ée]cessaire|obligatoire|exig[ée])|souhait|appr[ée]ci|id[ée]al|serait|serai[st]|un plus|atout|bienvenu|pr[ée]par(?:er|ez|ant)|valider|obtenir|obtention|d[ée]livr|passer|financ|form(?:ons|er|[ée]s?) |diplomantes?|dipl[oô]mantes?|quel(?:le)?s? que soi|d[ée]butant|optionnel|facultati|pr[ée]f[ée]r|en fonction|selon|bas[ée]e? sur|int[ée]gr[ée]|prime|plus qu)",re.I)
+BAC=re.compile(r"\bbac ?\+ ?[2-8]|\b(?:licence|master|mast[èe]re|bachelor|bts|dut|but) (?:en|de|dans|minimum|exig|requis)|dipl[oô]m\w*(?:\(e\)|·e)? d.[ée]cole|[ée]cole (?:d.ing[ée]nieur|de commerce)",re.I)
+DIP=re.compile(r"dipl[oô]m\w*(?:\(e\)|·e|-e)?s? (?:d.[ée]tat|DE\b|AES|aide)|\bD\.?E\.?(?:AES|AS|AVS)\b|(?:titulaire|dipl[oô]m[ée]\w*|d[ée]tenteur|poss[ée]de[rz]|justifie[rz]?)[^.\n]{0,45}\b(?:CAP|BEP|BP|BTS|DUT|BPJEPS|BAFA|DES|doctorat|dipl[oô]me|bac pro\w*|titre pro\w*)\b|\b(?:CAP|BEP|BP|BPJEPS|BAFA|dipl[oô]me|bac pro\w*|titre pro\w*|certification|carte pro\w*)\b[^.\n]{0,40}(?:exig|requis|obligatoire|imp[ée]rati|indispensable|n[ée]cessaire)|(?:dipl[oô]mes? requis|obligatoire) ?:|inscrit\S* [àa] l.ordre|inscrit\S* au conseil de l.ordre",re.I)
+EXP=re.compile(r"exp[ée]riences?[^.\n]{0,45}(?:exig|requis|indispensable|obligatoire|imp[ée]rati|significative|confirm|solide|r[ée]ussie|minimum|n[ée]cessaire)|(?:solide|significative|minimum|au moins|justifie\w*|poss[ée]de\w*|disposez|dot[ée]\w*|fort\w*|avez)[^.\n]{0,40} exp[ée]rience|\b(?:[1-9]|une?|deux|trois|cinq) (?:ann[ée]es?|ans?)[^.\n]{0,20} d.exp[ée]rience|justificatif d.exp[ée]rience|exp[ée]rience ou/et dipl",re.I)
+PER=re.compile(r"(?:titulaire|d[ée]tent|poss[ée]d|dispos|avez)[^.\n]{0,40}(?:CACES|permis (?:C|CE|D|EC|poids)\b|FIMO|FCO|SST-R)|(?:CACES|permis (?:C|CE|D|EC)\b|FIMO|FCO)[^.\n]{0,40}(?:exig|requis|obligatoire|imp[ée]rati|indispensable|n[ée]cessaire|valide|[àa] jour)",re.I)
+def exige(t):
+    q=set()
+    for l in re.split(r"[\n!?;]|\. ",t or ''):
+        if NON.search(l):continue
+        e=EXP.search(l)
+        if BAC.search(l) and not re.search(r"\bbac (?:[àa]|ou|/) ?bac",l,re.I):q.add('e' if re.search(r"ou[^.]{0,20}exp[ée]rience",l,re.I) else 'd')
+        elif DIP.search(l):q.add('e' if e or re.search(r"\bou\b[^.]{0,30}exp[ée]rience",l,re.I) else 'd')
+        elif e:q.add('e')
+        if PER.search(l):q.add('c')
+    return ''.join(sorted(q))
+for j in ft.values():
+    j.pop('q',None);q=exige(D[j['g']].get(j['f'],''))
+    if q:j['q']=q
 ch=[]
 def ecrire(f,t):
     if not os.path.exists(A+f) or open(A+f).read()!=t:open(A+f,'w').write(t);ch.append(f)
