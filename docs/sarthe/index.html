@@ -175,6 +175,63 @@ nav button[aria-current=page]{background:var(--or);color:var(--nuit)}
 .feu .btn.red{background:var(--or);color:var(--nuit)}
 .carte .zone{fill:#ffdf8c;fill-opacity:.93;stroke:#b98200;stroke-opacity:.8}.carte .zone:hover{fill:var(--or)}
 .carte .zone.on{fill:var(--feu);fill-opacity:.95;stroke:var(--feu)}
+/* page en deux colonnes : la liste et la carte */
+#v-offres .hero{margin-bottom:26px}
+.top{display:block;padding-block:2px 30px}.top h1{font-size:clamp(32px,4vw,50px)}.top p{margin-top:10px;max-width:none;font-size:17px}
+.top .chercher{margin-top:22px;max-width:680px}.villes{margin-top:16px}
+.plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:36px;align-items:start}
+.panneau{order:2;position:sticky;top:88px;height:calc(100dvh - 108px);min-height:440px;border-radius:30px;overflow:hidden;background:#d3dcf3;color:var(--nuit);isolation:isolate}
+.toile{position:absolute;inset:0;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.toile.tire{cursor:grabbing}
+.toile svg{width:100%;height:100%;display:block}
+.toile path,.toile circle{vector-effect:non-scaling-stroke}
+.com{fill:#fffaf0;stroke:#c9bb95;stroke-width:.7;cursor:pointer}.com.loin{fill:#e6ebf8;stroke:#c2cdea}
+.com.n1{fill:#fff0c4}.com.n2{fill:#ffe194}.com.n3{fill:#ffd05a}.com.n4{fill:#ffbf24}
+.com.vise{fill:#8fb0ff}@media(hover:hover){.com:hover{fill:#8fb0ff}}.com.on{fill:var(--nuit)}
+.cercle{fill:none;stroke:var(--gueules);stroke-width:1.6;stroke-dasharray:5 5;pointer-events:none}
+#bulles{position:absolute;inset:0;pointer-events:none}
+.bulle{position:absolute;left:0;top:0;display:flex;align-items:center;justify-content:center;min-width:30px;height:30px;margin:-15px 0 0 -15px;padding:0 7px;border-radius:99px;background:var(--nuit);color:#fff;font-weight:600;font-size:14px;line-height:1;box-shadow:0 0 0 2px #fff,0 4px 10px #0d1a4040;pointer-events:auto;cursor:pointer}
+.bulle::after{content:"";position:absolute;inset:-7px}
+.bulle.grosse{min-width:42px;height:42px;margin:-21px 0 0 -21px;font-size:16px}
+.bulle.on,.bulle.vise,.bulle:hover{background:var(--gueules);z-index:2}
+.bulle i{position:absolute;top:100%;left:50%;translate:-50%;margin-top:3px;font:600 13px/1.1 "Funnel Sans",Arial,sans-serif;color:var(--nuit);white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 5px #fff,0 0 5px #fff}
+.bulle i.fort{font-size:15px;font-weight:700}.bulle.phare{z-index:1}.bulle.on i{color:#fff;text-shadow:0 0 3px #0d1a40,0 0 5px #0d1a40,0 0 5px #0d1a40}
+.bulle-nom{position:absolute;left:0;top:0;padding:8px 13px;border-radius:14px;background:var(--nuit);color:#fff;font-size:14.5px;font-weight:500;pointer-events:none;white-space:nowrap;z-index:3}
+.outils{position:absolute;right:14px;top:14px;display:grid;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 6px 18px #0d1a4033}
+.outils button{width:46px;height:46px;font-size:24px;line-height:1;display:grid;place-items:center}.outils button+button{border-top:1px solid #e3e8f4}.outils button:hover{background:#ffeab0}
+.outils svg{width:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.outils :focus-visible,.panneau>button:focus-visible{outline-color:var(--nuit);outline-offset:-3px}
+.agrandir{position:absolute;left:14px;top:14px;height:46px;padding:0 18px;border-radius:99px;background:#fff;font-weight:600;font-size:15px;box-shadow:0 6px 18px #0d1a4033}.agrandir:hover{background:#ffeab0}
+.pied{position:absolute;left:14px;right:14px;bottom:14px;display:grid;gap:8px;pointer-events:none}.pied>*{pointer-events:auto}
+.rayon,.choisie{background:#fff;border-radius:22px;box-shadow:0 6px 18px #0d1a4033}
+.rayon{display:flex;align-items:center;gap:14px;padding:0 20px;height:52px;font-weight:600;font-size:15px}
+.rayon input{flex:1;height:44px;accent-color:var(--feu);cursor:pointer}.rayon output{min-width:48px;text-align:right}
+.choisie{display:flex;align-items:center;gap:12px;padding:12px 12px 12px 20px}.choisie[hidden]{display:none}
+.choisie div{flex:1}.choisie b{display:block;font:700 20px/1.15 "Funnel Display",Arial,sans-serif;letter-spacing:-.02em}.choisie span{font-size:14.5px;color:#596480}
+.choisie .btn{background:var(--or);color:var(--nuit);display:none}.choisie .fermer{width:44px;height:44px;border-radius:50%;background:#f1f4fb;font-size:22px;line-height:1;flex:none}
+.panneau.plein{position:fixed;inset:0;height:auto;margin:0!important;border-radius:0;z-index:8}.panneau.plein .toile{touch-action:none}.panneau.plein .choisie .btn{display:inline-flex}
+.panneau.plein .pied{max-width:560px;margin:auto;bottom:calc(14px + env(safe-area-inset-bottom))}.panneau.plein .agrandir,.panneau.plein .outils{top:calc(14px + env(safe-area-inset-top))}
+.panneau.plein .agrandir{background:var(--or)}
+.filtres{padding-block:0 4px;gap:8px}.filtres button{height:46px;border-radius:99px;padding:0 18px;font-weight:500;font-size:15.5px;background:var(--soft)}.filtres button.on,.filtres button[aria-expanded=true]{background:var(--ink);color:var(--on)}
+.autres{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}
+#compte{margin:12px 0 4px}#compte button{text-decoration:underline;text-underline-offset:3px;font-weight:500;color:var(--ink);padding:10px 4px;margin:-10px 0}
+.liste li{border-radius:0;border-top:1px solid var(--line);padding:0 14px}.liste li:first-child{border-top:0}.liste li:hover{border-radius:20px}
+.liste .offre{display:block;padding:16px 0}.liste .offre b{font-size:18px}.liste .offre>span{display:block;margin-top:2px}.liste .meta{font-size:14.5px}.liste .meta .neuf{color:var(--red);font-weight:600}
+.gestes{display:flex}.gestes a svg{width:22px;stroke-linejoin:round}.gestes a:hover{color:var(--red)}
+.gcarte{width:100%;height:300px;border:0;border-radius:24px;background:var(--soft)}
+@media(max-width:480px){.gestes{flex-direction:column}.liste li{padding-right:4px}.filtres select{font-size:15px;padding-left:14px!important}}
+.vers-carte{position:fixed;z-index:6;left:50%;translate:-50%;bottom:calc(92px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;height:48px;padding:0 20px;border-radius:99px;background:var(--or);color:#0d1a40;font-weight:600;box-shadow:0 8px 22px #0d1a4055}
+.vers-carte svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round}
+@media(min-width:901px){.vers-carte{display:none}
+ .top{padding-bottom:34px}.top>*{max-width:calc((100% - 36px)/2.08)!important}
+ .panneau{margin-top:calc(-1*var(--haut,270px));box-shadow:0 0 0 6px var(--bg)}.top h1{font-size:clamp(32px,3.5vw,46px)}}
+@media(hover:none){.liste li:hover{background:none}}
+@media(max-width:900px){
+ .plan{display:block}.panneau{position:relative;top:0;height:min(400px,58dvh);min-height:320px;margin-bottom:22px;border-radius:26px}
+ .panneau:not(.plein) .outils [data-zoom]{display:none}.panneau:not(.plein) .outils button{border:0!important}
+ .top .chercher{margin-top:18px}.villes{flex-wrap:nowrap;overflow-x:auto;margin-inline:-24px;padding-inline:24px;scrollbar-width:none}.villes button{flex:none}
+ .filtres{flex-wrap:wrap;overflow:visible;margin:0;padding-inline:0}.filtres select{max-width:min(210px,56vw);padding-left:16px;padding-right:30px;flex:1 1 0;width:0;background-position:right 17px center,right 12px center}.autres select{flex:1 1 40%}.filtres button{padding:0 16px}
+ #v-offres .hero{margin-bottom:18px}.top{padding-block:0 24px}
+}
 </style>
 </head>
 <body>
@@ -183,27 +240,31 @@ nav button[aria-current=page]{background:var(--or);color:var(--nuit)}
 <main>
 <div id="v-offres">
   <section class="hero feu"><div class="wrap top">
-    <div>
-      <h1 id="titre">Les offres d'emploi autour de tes villes</h1>
-      <p class="mute" id="sous">Chargement des offres…</p>
-      <form class="chercher" id="form"><input id="q" type="search" placeholder="Métier, entreprise ou ville" aria-label="Rechercher une offre" autocomplete="off" enterkeyhint="search"><button type="submit" aria-label="Chercher"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button></form>
-      <div class="villes" id="villes" role="group" aria-label="Ville"></div>
-      <div class="live"><button class="lien" id="maj">Actualiser avec Indeed</button><button class="lien" id="tout">Recherche Indeed complète</button><span id="etat" role="status"></span></div>
-      <div class="jauge" id="jauge" hidden><i></i></div>
-    </div>
-    <svg class="carte" id="carte" viewBox="142 222 258 300" role="group" aria-label="Carte des offres autour des quatre villes"></svg>
+    <div class="mots"><h1 id="titre">Les offres autour de tes villes</h1><p class="mute" id="sous">Chargement des offres…</p></div>
+    <form class="chercher" id="form"><input id="q" type="search" placeholder="Métier, entreprise ou ville" aria-label="Rechercher une offre" autocomplete="off" enterkeyhint="search"><button type="submit" aria-label="Chercher"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button></form>
+    <div class="villes" id="villes" role="group" aria-label="Ville"></div>
+    <div class="live"><button class="lien" id="maj">Actualiser avec Indeed</button><button class="lien" id="tout">Recherche Indeed complète</button><span id="etat" role="status"></span></div>
+    <div class="jauge" id="jauge" hidden><i></i></div>
   </div></section>
-  <div class="wrap">
-  <div id="unes"></div>
-  <div class="filtres" id="filtres">
-    <select id="f-contrat" aria-label="Contrat"></select><select id="f-domaine" aria-label="Domaine"></select>
-    <select id="f-km" aria-label="Rayon autour des villes"></select><select id="f-age" aria-label="Date de publication"></select>
-    <label><input type="checkbox" id="f-acces">À ma portée</label><label><input type="checkbox" id="f-fav">Favoris</label>
+  <div class="wrap plan">
+    <section class="panneau" id="panneau" aria-label="Carte des offres">
+      <div class="toile" id="toile"><svg id="carte" aria-hidden="true"><g id="monde"></g></svg><div id="bulles"></div><div class="bulle-nom" id="survol" hidden></div></div>
+      <div class="outils"><button data-zoom="1.7" aria-label="Zoomer">+</button><button data-zoom=".6" aria-label="Dézoomer">−</button><button id="recentrer" aria-label="Voir toute la zone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button></div>
+      <button class="agrandir" id="agrandir">Agrandir</button>
+      <div class="pied"><div class="choisie" id="choisie" hidden></div><label class="rayon"><span>Rayon</span><input type="range" id="f-km" min="5" max="20" step="1" aria-label="Rayon autour des villes, en kilomètres"><output id="km-lu"></output></label></div>
+    </section>
+    <section class="colonne" id="colonne" aria-label="Offres">
+      <div class="filtres" id="filtres">
+        <select id="f-tri" aria-label="Trier les offres"></select><select id="f-contrat" aria-label="Contrat"></select>
+        <button id="plusf" aria-expanded="false" aria-controls="autres">Filtres</button>
+        <div class="autres" id="autres" hidden><select id="f-domaine" aria-label="Domaine"></select><select id="f-age" aria-label="Date de publication"></select><label><input type="checkbox" id="f-fav">Mes favoris</label></div>
+      </div>
+      <p class="mute small" id="compte"></p>
+      <ul class="liste" id="liste"></ul>
+      <div id="fin"></div>
+    </section>
   </div>
-  <div class="barre"><span class="mute small" id="compte"></span><button class="lien" id="tri"></button></div>
-  <ul class="liste" id="liste"></ul>
-  <div id="fin"></div>
-  </div>
+  <button class="vers-carte" id="vers-carte" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4-6 2v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg>Carte</button>
 </div>
 <div id="v-candidatures" hidden><div class="hero feu"><div class="wrap titre"><h1>Mes candidatures</h1><p id="c-sous"></p></div></div><div class="wrap" id="c-liste"></div></div>
 <div id="v-dossier" hidden>
@@ -219,7 +280,7 @@ nav button[aria-current=page]{background:var(--or);color:var(--nuit)}
 <dialog id="fiche" aria-label="Offre"></dialog>
 <script>
 {
-const DEP={"61":{"n":"Orne","p":"M153 273.6L155.9 273.2L161 266.7L169.9 263.9L174 259.6L170.9 256.6L172.4 254.6L181.3 258.6L192.1 254.4L198.8 254.3L202.1 250.2L207.1 249.1L210 249.8L213 254.9L218.3 259.6L220.9 255.9L220.6 252.5L225.1 253.7L229.4 253.3L240.7 257.2L244.7 257.1L252.8 255.1L256.2 253.3L260 249.2L265.2 245.8L271.4 243.5L273.4 237.6L276.5 236.8L280.8 233.6L284.7 239L288.7 235.9L296 235.1L296.3 232.2L300 231.1L301.3 234.2L305 233.5L308 235.4L311.3 233.9L313.8 229.5L317.6 231.3L318.5 233.9L315.6 238.6L315 241.9L319.6 244.3L319.4 246.4L323.9 248L326.8 246.6L330.3 248.4L336.9 248.9L340.3 245.3L344.6 253.4L344.2 257.5L352.3 262.4L354.9 265.1L360.6 266.9L364.1 270.4L363.1 272.1L366.3 276.5L362.1 280.6L365.1 284.6L364.9 288.9L367.3 290.7L371.6 290L373.1 297.9L371.9 300.7L375.8 303L376.1 307.1L378.5 309.3L381.6 309.6L387.9 313.9L385.8 316.5L391.6 319.2L389.9 323.2L390.2 327.5L387.5 328.9L390.5 335.5L388.6 340.9L389.2 343.5L384 349.9L380.7 352.7L372.1 354.1L367.7 355.9L365.5 359.6L369 366.7L368 371.7L373.6 381.1L369.3 385.1L364.9 387.7L359.5 384.4L355.8 376.7L353.2 373.1L350.2 371.3L346.3 374.9L340.5 375.1L334.7 374L334 370.9L329.3 366.6L328.4 362.4L320.9 362.7L317.6 361.1L314.5 357.2L314.6 353L313.1 341.9L314.4 339L311 332.4L303.6 327.9L292.8 329.2L289.1 331.6L286.7 331L284 336.6L279.3 336.9L277.1 341.9L273.1 342.7L272.3 347.4L266.8 348L264.4 344.8L258.1 348L256.8 347.6L256.4 338.3L257.2 333.3L250 334.5L245 333.1L242 320.9L244.9 318.4L241.6 316.6L236.7 311.4L233.1 311.5L229.4 314.4L232.1 316.6L229.3 319.3L228.2 322.5L221.7 319.4L219.4 323.9L215.5 325.4L205.4 321.3L200.9 323.7L197.3 322.8L194 325L191.4 329.2L185 329.8L178.1 335.2L176.1 326.8L171.3 330.6L167.6 329.5L166.9 331.8L169.6 334.2L164 336.7L161.1 334.8L161.3 330.9L158.7 330.9L150.4 323.7L152.1 319.8L157.6 314L161.8 311.5L162.6 305.9L164.8 303.7L164.7 299.6L161.9 292.5L166.9 287.2L159.5 283L156 277.8L151.9 277.8L153 273.6Z"},"72":{"n":"Sarthe","p":"M256.8 347.6L258.1 348L264.4 344.8L266.8 348L272.3 347.4L273.1 342.7L277.1 341.9L279.3 336.9L284 336.6L286.7 331L289.1 331.6L292.8 329.2L303.6 327.9L311 332.4L314.4 339L313.1 341.9L314.6 353L314.5 357.2L317.6 361.1L320.9 362.7L328.4 362.4L329.3 366.6L334 370.9L334.7 374L340.5 375.1L346.3 374.9L350.2 371.3L353.2 373.1L355.8 376.7L359.5 384.4L364.9 387.7L369.3 385.1L374.5 390.6L377.8 390.6L384.3 394.2L384.6 397L376.5 397.3L375 403.4L375.3 409.5L369.8 409.7L369.3 416.6L375 419.8L373.9 424.7L372.1 426.1L374.6 430.3L375.6 435.7L371.9 437.1L370.8 441.9L367 441.9L364 445.8L366.2 456.1L362.4 458.8L359.7 464.2L350 472.9L345.9 474.5L344.7 478.4L340.6 481.5L345.1 485.2L345.2 487.5L341.2 490.3L337.9 489.8L335.9 492.7L332.2 493L329.8 495L324.3 496.2L323.4 500.1L320 500.4L316.3 495.8L312.1 498.8L316.4 505.2L317.1 508.3L314 510.3L308.8 508.1L306.6 505.4L300.7 504.5L298.2 501.5L294.4 502.3L288.5 500.9L288.4 504.1L282.5 505.8L279.3 502.9L270.8 502.7L266.2 499.8L263.4 494.5L256.8 494.3L254.5 492.3L249.8 492.9L246 497.2L243.3 494.9L238.5 494.4L238.3 491.7L234.9 486.1L237.6 485.1L239.9 481.4L237.3 479L232.5 483.2L226.2 480.1L219.9 479.8L214.5 476.1L213.6 471.9L214.4 470.6L212.8 462.9L206.7 462.2L204.9 457.6L210 452.3L214.6 452.3L214.2 446.6L210.5 445.4L210.3 441.8L211.7 438.8L214.5 437.5L219.3 437.8L225 435.2L226.7 432.4L222.3 422.9L219.1 421.7L222.1 415L228.2 411L233.5 412.2L234.3 409.2L232.5 407L235.4 401.3L230.5 396.7L231 392.6L237.7 388.3L244.6 383L244.8 379.2L242.8 376.2L242.6 372L245.8 365.3L243.6 361.2L243.4 356.2L246.5 355.3L245.8 351.7L249.2 349.2L253.7 350.2L256.8 347.6Z"}};
+const DEP={};
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const lire=(k,d)=>{try{return JSON.parse(localStorage.getItem("esn-"+k))??d}catch{return d}}, garder=(k,v)=>{try{localStorage.setItem("esn-"+k,JSON.stringify(v))}catch{}};
 const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/œ/g,"oe").replace(/[^a-z0-9+]+/g," ").trim();
@@ -294,45 +355,117 @@ function analyser(txt){return txt.split("**Job Title:**").slice(1).map(b=>{const
   const m=g("Posted on").match(/(\w+) (\d+), (\d{4})/);return{t:b.split("\n")[0].trim(),e:g("Company"),l:g("Location"),k:g("Job Type"),s:g("Compensation"),u:g("View Job URL"),d:m?`${m[3]}-${String(MOIS.indexOf(m[1])+1).padStart(2,"0")}-${m[2].padStart(2,"0")}`:"",ref:g("Job Id")}})}
 
 /* ---------- état ---------- */
-const F=Object.assign({contrat:"",domaine:"",km:"15",age:"",acces:true,fav:false,ville:"",tri:"conseil"},lire("filtres2",{}));
+const F=Object.assign({contrat:"",domaine:"",km:"15",age:"",acces:true,fav:false,ville:"",tri:"conseil"},lire("filtres2",{}),{lieu:"",fav:false});
 let q="",limite=40,vue="offres",SUIVI={},PROFIL=null,db=null,mcp=null,sample=null,downloads=null,ouverte=null;
 const DRAFTS=lire("brouillons",{});
-const OPT={contrat:[["","Tous les contrats"],...CONTRATS.map(c=>[c,c])],km:[5,10,15,20].map(k=>[k,`Rayon de ${k} km`]),age:[["","Toutes les dates"],["7","7 derniers jours"],["30","30 derniers jours"],["90","3 derniers mois"]]};
-const remplir=(id,o,v)=>{const s=$("#f-"+id);s.innerHTML=o.map(([a,b])=>`<option value="${esc(a)}">${esc(b)}</option>`).join("");s.value=v;s.classList.toggle("on",id==="km"?v!=="15":!!v)};
+const OPT={contrat:[["","Contrat"],...CONTRATS.map(c=>[c,c])],age:[["","Toutes les dates"],["7","7 derniers jours"],["30","30 derniers jours"],["90","3 derniers mois"]]};
+const remplir=(id,o,v)=>{const s=$("#f-"+id);s.innerHTML=o.map(([a,b])=>`<option value="${esc(a)}">${esc(b)}</option>`).join("");s.value=v;s.classList.toggle("on",id!=="tri"&&!!v)};
 const mots=()=>norm(q).split(" ").filter(Boolean);
-function garde(o,sansDep){return(sansDep||F.ville===""?o.km:o.dz[F.ville])<=+F.km&&(!F.contrat||o.c===F.contrat||(F.contrat==="Temps partiel"&&o.tp))&&(!F.domaine||o.dom===F.domaine)&&(!F.age||age(o.d)<=+F.age)&&(!F.acces||o.j.ok)&&(!F.fav||SUIVI[o.id]?.fav)&&mots().every(m=>o.n.includes(m))}
-const TRI={conseil:["Conseillées pour toi",(a,b)=>b.score-a.score],date:["Plus récentes",(a,b)=>(b.d||"").localeCompare(a.d||"")],km:["Plus proches",(a,b)=>(a.km??999)-(b.km??999)]};
+function garde(o,sansDep){return(!sansDep&&F.lieu?o.p.join()===F.lieu:(sansDep||F.ville===""?o.km:o.dz[F.ville])<=+F.km)&&(!F.contrat||o.c===F.contrat||(F.contrat==="Temps partiel"&&o.tp))&&(!F.domaine||o.dom===F.domaine)&&(!F.age||age(o.d)<=+F.age)&&(!F.acces||o.j.ok)&&(!F.fav||SUIVI[o.id]?.fav)&&mots().every(m=>o.n.includes(m))}
+const TRI={conseil:["Conseillées",(a,b)=>b.score-a.score],date:["Récentes",(a,b)=>(b.d||"").localeCompare(a.d||"")],km:["Proches",(a,b)=>(a.km??999)-(b.km??999)]};
 const COEUR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.4 13a4.9 4.9 0 0 1 7-6.9l.6.7.6-.7a4.9 4.9 0 0 1 7 6.9z"/></svg>';
-const distance=o=>{const i=F.ville===""?-1:+F.ville,k=i<0?o.km:o.dz[i],v=i<0?o.v:VILLES[i];return k<2?"sur place":`${k} km ${v.de}`};
+const distance=o=>{const i=F.ville===""?-1:+F.ville,k=i<0?o.km:o.dz[i],v=i<0?o.v:VILLES[i];return k<3?"sur place":`${k} km ${v.de}`};
 const initiales=e=>{const m=String(e||"?").replace(/^(SARL|SAS|SA|EURL|GROUPE|LE|LA|LES|THE)\s+/i,"").replace(/[^\p{L}\p{N} ]/gu," ").split(/\s+/).filter(Boolean);return((m[0]||"?")[0]+(m[1]?m[1][0]:(m[0]||"")[1]||"")).toUpperCase()};
-const ligne=o=>`<li><button class="offre" data-id="${o.id}"><span class="ini" aria-hidden="true">${o.e?esc(initiales(o.e)):'<svg viewBox="0 0 24 24"><path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/></svg>'}</span><span><b>${esc(o.nom)}</b><span>${esc([o.e,o.ville].filter(Boolean).join(", "))}</span></span><span class="puce">${esc(o.c)}${o.km!=null?" · "+distance(o):""}</span><span class="quand ${age(o.d)<=3?"neuf":""}">${SUIVI[o.id]?.statut?esc(SUIVI[o.id].statut):quand(o.d)}</span></button><button class="coeur" data-fav="${o.id}" aria-pressed="${!!SUIVI[o.id]?.fav}" aria-label="Garder en favori">${COEUR}</button></li>`;
-const une=o=>`<button class="une" data-id="${o.id}"><b>${esc(o.nom)}</b><span>${esc([o.e,o.ville].filter(Boolean).join(", "))}<br>${esc(o.c)}${o.km!=null?" · "+distance(o):""}</span><em>${esc(o.j.mot)}</em></button>`;
+const REPERE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s7-6.6 7-12a7 7 0 0 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.4"/></svg>';
+// où chercher l'offre sur Google Maps : l'adresse écrite dans l'annonce, sinon l'entreprise, sinon la commune
+const ADR=/\b\d{1,4}(?: ?(?:bis|ter))?,? (?:rue|avenue|av\.?|bd|boulevard|route|place|chemin|all[ée]e|impasse|quai|cours|square|faubourg)\s[^\n;:()]{3,60}?\b(?:72|61|28|53)\d{3}\b(?: [A-ZÉÈ][\wÀ-ÿ'’-]+(?: [A-ZÉÈ][\wÀ-ÿ'’-]+){0,3})?/i;
+const AGENCE=/interim|emploi|randstad|manpower|adecco|proman|synergie|temporis|start people|\bcrit\b|partnaire|actual|supplay|adequat|leader|recrut|\brh\b|conseil|walter learning|iscod|talent|consult|geiq|menway|\blip\b|gojob|formation|school/;
+function ou(o){const a=(DETAIL[o.id]||"").match(ADR);
+  if(a)return{q:a[0]+", France",t:a[0],m:"Adresse écrite dans l'annonce."};
+  if(o.e&&o.c!=="Intérim"&&!AGENCE.test(norm(o.e)))return{q:`${/^u les comm/i.test(o.e)?"Super U":o.e}, ${o.l.replace(/\((\d\d)\)/,"$1")}, France`,t:`${o.e}, ${o.ville}`,m:"Recherche faite avec le nom de l'entreprise : vérifie que c'est la bonne adresse."};
+  return{q:`${o.l.replace(/\((\d\d)\)/,"$1")}, France`,t:o.ville,m:"L'annonce ne donne pas l'adresse exacte, seulement la commune."}}
+const gmaps=o=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ou(o).q);
+const lieuG=o=>{const l=ou(o),u=encodeURIComponent(l.q);return`<h3>Où ça se trouve</h3><p class="mute" style="margin-top:4px">${esc(l.t)}. ${l.m}</p><iframe class="gcarte" title="Google Maps : ${esc(l.t)}" loading="lazy" referrerpolicy="no-referrer" src="https://www.google.com/maps?q=${u}&hl=fr&z=${l.t===o.ville?12:15}&output=embed"></iframe><div class="actions"><a class="btn" href="${gmaps(o)}" target="_blank" rel="noopener">Ouvrir Google Maps</a><a class="btn line" href="https://www.google.com/maps/dir/?api=1&destination=${u}" target="_blank" rel="noopener">Itinéraire</a></div>`};
+const ligne=o=>`<li data-ou="${o.p.join()}"><button class="offre" data-id="${o.id}"><b>${esc(o.nom)}</b><span>${esc([o.e,o.ville].filter(Boolean).join(", "))}</span><span class="meta">${esc(o.c)} · ${distance(o)} · <span class="${age(o.d)<=3?"neuf":""}">${SUIVI[o.id]?.statut?esc(SUIVI[o.id].statut):quand(o.d)}</span></span></button><span class="gestes"><a class="coeur" href="${gmaps(o)}" target="_blank" rel="noopener" title="Voir sur Google Maps" aria-label="Voir sur Google Maps : ${esc(ou(o).t)}">${REPERE}</a><button class="coeur" data-fav="${o.id}" aria-pressed="${!!SUIVI[o.id]?.fav}" aria-label="Garder en favori">${COEUR}</button></span></li>`;
+const N=x=>x.toLocaleString("fr-FR").replace(/\s/g,"\u00a0"), offres=n=>`${N(n)} offre${n>1?"s":""}`;
 function afficher(){
-  garder("filtres2",F);const tout=[...OFFRES.values()],zone=tout.filter(o=>garde(o,true)),l=(F.ville===""?zone:tout.filter(o=>garde(o))).sort(TRI[F.tri][1]);
-  remplir("contrat",OPT.contrat,F.contrat);remplir("km",OPT.km,F.km);remplir("age",OPT.age,F.age);
+  garder("filtres2",F);const tout=[...OFFRES.values()],zone=tout.filter(o=>garde(o,true)),l=(F.ville===""&&!F.lieu?[...zone]:tout.filter(o=>garde(o))).sort(TRI[F.tri][1]);
+  remplir("tri",Object.entries(TRI).map(([k,[t]])=>[k,t]),F.tri);remplir("contrat",OPT.contrat,F.contrat);remplir("age",OPT.age,F.age);
   remplir("domaine",[["","Tous les domaines"],...[...new Set(tout.map(o=>o.dom))].sort((a,b)=>a==="Autres métiers"?1:b==="Autres métiers"?-1:a.localeCompare(b)).map(d=>[d,d])],F.domaine);
-  $("#f-acces").checked=F.acces;$("#f-fav").checked=F.fav;
-  const N=x=>x.toLocaleString("fr-FR").replace(/\s/g,"\u00a0"),V=F.ville===""?null:VILLES[F.ville];
-  $("#titre").textContent=`${N(l.length)} offre${l.length>1?"s":""} ${V?"près "+V.de.replace("Sillé","Sillé-le-Guillaume").replace("Longny","Longny-au-Perche"):"autour de tes villes"}`;
-  const n7=l.filter(o=>age(o.d)<=7).length;$("#sous").textContent=tout.length?`${N(n7)} publiée${n7>1?"s":""} cette semaine, dans un rayon de ${F.km} km.`:"";
-  $("#villes").innerHTML=[["","Toutes",zone.length],...VILLES.map((v,i)=>[i,v.n,tout.filter(o=>o.dz[i]<=+F.km&&garde(o,true)).length])].map(([i,n,c])=>`<button data-ville="${i}" aria-pressed="${String(F.ville)===String(i)}">${n}<small>${N(c)}</small></button>`).join("");
-  $("#compte").textContent=(F.acces?`${N(tout.filter(o=>!o.j.ok&&o.km<=+F.km).length)} offres hors de portée masquées. `:"")+(RELEVE?"France Travail relevé le "+new Date(RELEVE).toLocaleString("fr-FR",{day:"numeric",month:"long",hour:"numeric",minute:"2-digit"})+".":"");
-  $("#tri").textContent=TRI[F.tri][0];
-  const nu=!q&&!F.contrat&&!F.domaine&&!F.age&&!F.fav&&F.tri==="conseil",tete=[];
-  if(nu&&l.length>8)for(const o of l){if(tete.length<3&&!tete.some(t=>t.e===o.e)&&!SUIVI[o.id]?.statut&&age(o.d)<31)tete.push(o)}
-  $("#unes").innerHTML=tete.length===3?`<h2>À regarder en premier</h2><div class="unes">${tete.map(une).join("")}</div>`:"";
-  $("#liste").innerHTML=l.filter(o=>tete.length<3||!tete.includes(o)).slice(0,limite).map(ligne).join("");
-  $("#fin").innerHTML=!l.length?`<div class="vide"><h2>Aucune offre avec ces critères</h2><p class="mute" style="margin-top:10px">${q?"Lance la recherche en direct pour voir ce qu'Indeed propose.":"Élargis le rayon, la date ou le contrat."}</p><button class="btn" id="raz">Effacer les filtres</button></div>`:l.length>limite?`<button class="btn line plus" id="plus">Voir plus d'offres</button>`:"";
+  $("#f-km").value=F.km;$("#km-lu").textContent=F.km+" km";$("#f-fav").checked=F.fav;
+  const caches=[F.domaine,F.age,F.fav].filter(Boolean).length;$("#plusf").textContent="Filtres"+(caches?` (${caches})`:"");$("#plusf").classList.toggle("on",!!caches);
+  const V=F.ville===""?null:VILLES[F.ville],C=F.lieu&&LIEUX.get(F.lieu);
+  $("#titre").textContent=tout.length?`${offres(l.length)} ${C?"à "+C.n.replace(/^Le /,"au ").replace(/^Les /,"aux "):V?"près "+V.de.replace("Sillé","Sillé-le-Guillaume").replace("Longny","Longny-au-Perche"):"autour de tes villes"}`.replace(" à au "," au ").replace(" à aux "," aux "):"Les offres autour de tes villes";
+  const n7=l.filter(o=>age(o.d)<=7).length,quandR=RELEVE&&new Date(RELEVE);
+  $("#sous").textContent=tout.length?`${N(n7)} publiée${n7>1?"s":""} cette semaine.`+(quandR?` Mis à jour ${quand(jour(quandR)).toLowerCase()} à ${quandR.toLocaleTimeString("fr-FR",{hour:"numeric",minute:"2-digit"})}.`:""):"";
+  $("#villes").innerHTML=[["","Toutes",zone.length],...VILLES.map((v,i)=>[i,v.n,tout.filter(o=>o.dz[i]<=+F.km&&garde(o,true)).length])].map(([i,n,c])=>`<button data-ville="${i}" aria-pressed="${!F.lieu&&String(F.ville)===String(i)}">${n}<small>${N(c)}</small></button>`).join("");
+  const a=F.acces;F.acces=false;const dur=tout.filter(o=>!o.j.ok&&garde(o)).length;F.acces=a;
+  $("#compte").innerHTML=dur?(a?`${N(dur)} autres demandent un diplôme ou de l'expérience. <button id="acces">Les afficher</button>`:`Avec ${N(dur)} offres qui demandent un diplôme ou de l'expérience. <button id="acces">Les masquer</button>`):"";
+  $("#liste").innerHTML=l.slice(0,limite).map(ligne).join("");
+  $("#fin").innerHTML=!l.length&&tout.length?`<div class="vide"><h2>Aucune offre ici</h2><p class="mute" style="margin-top:10px">${F.lieu?"Choisis une autre commune sur la carte.":"Élargis le rayon ou enlève un filtre."}</p><button class="btn" id="raz">Tout réafficher</button></div>`:l.length>limite?`<button class="btn line plus" id="plus">Voir plus d'offres</button>`:"";
   if(q&&mcp)$("#fin").insertAdjacentHTML("beforeend",`<div style="padding-top:22px"><button class="btn red" id="direct">Chercher « ${esc(q)} » en direct</button></div>`);
-  carte(zone)}
-function carte(l){
-  const Q={};for(const o of l)if(o.p){const k=o.p.join();Q[k]=(Q[k]||0)+1}
-  const xy=([a,b])=>[(b+2)*132.004,(50.12-a)*200],R=+F.km*1.8,D=["61","72"].map(c=>DEP[c]);
-  $("#carte").classList.toggle("neuve",l.length>0&&!carte.vu);if(l.length)carte.vu=1;
-  $("#carte").innerHTML=`<g class="fond" transform="translate(0 7)">${D.map(d=>`<path d="${d.p}"/>`).join("")}</g><g class="sol">${D.map(d=>`<path d="${d.p}"/>`).join("")}</g>`
-   +VILLES.map((v,i)=>{const[x,y]=xy(v.p);return`<circle class="zone ${String(F.ville)===String(i)?"on":""}" data-ville="${i}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${R}"><title>${v.n}</title></circle>`}).join("")
-   +Object.entries(Q).map(([k,n])=>{const[x,y]=xy(k.split(",").map(Number));return`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${Math.min(8,1+Math.sqrt(n)*.42).toFixed(1)}"/>`}).join("")
-   +VILLES.map(v=>{const[x,y]=xy(v.p);return(v.n==="Le Mans"?"":`<circle class="maison" cx="${x}" cy="${y}" r="2.6"/>`)+`<text x="${v.x}" y="${v.y}" style="text-anchor:${v.a}">${v.n}</text>`}).join("")}
+  carte(zone,l.length)}
+
+/* ---------- carte ---------- */
+const LIEUX=new Map, SVG=$("#carte"), MONDE=$("#monde"), TOILE=$("#toile"), PAN=$("#panneau"), KMU=8.993; // 1 km = 8,993 unités
+const xy=(a,b)=>[(b+2)*660.02,(50.12-a)*1000];
+const vue2={x:0,y:0,k:0};let tailleL=0,tailleH=0,anim=0,kmin=.1,touche=false;
+const doux=()=>!matchMedia("(prefers-reduced-motion:reduce)").matches;
+function preparer(g){
+  for(const[n,a,b,p]of g.c){const[x,y]=xy(a,b);LIEUX.set(a+","+b,{n,p,x,y,nb:0,c:[a,b]})}
+  MONDE.innerHTML=``+[...LIEUX].map(([k,c])=>`<path class="com" data-lieu="${k}" d="${c.p}"/>`).join("")+VILLES.map(v=>{const[x,y]=xy(...v.p);return`<circle class="cercle" cx="${x}" cy="${y}"/>`}).join("");
+  MONDE.querySelectorAll(".com").forEach(e=>LIEUX.get(e.dataset.lieu).el=e);
+  new ResizeObserver(()=>{const r=TOILE.getBoundingClientRect();if(!r.width||(r.width===tailleL&&r.height===tailleH))return;tailleL=r.width;tailleH=r.height;cadrer(false)}).observe(TOILE)}
+function carte(l,total){
+  if(!LIEUX.size)return;LIEUX.forEach(c=>c.nb=0);for(const o of l){const c=LIEUX.get(o.p.join());if(c)c.nb++}
+  LIEUX.forEach((c,k)=>{const loin=Math.min(...VILLES.map(v=>km(c.c,v.p)))>+F.km;c.el.setAttribute("class","com"+(loin?" loin":c.nb?" n"+(c.nb<4?1:c.nb<15?2:c.nb<50?3:4):"")+(F.lieu===k?" on":""))});
+  MONDE.querySelectorAll(".cercle").forEach(c=>c.setAttribute("r",F.km*KMU));
+  const c=LIEUX.get(F.lieu),z=$("#choisie");z.hidden=!c;
+  if(c){const d=VILLES.map(v=>km(c.c,v.p)),m=Math.min(...d);z.innerHTML=`<div><b>${esc(c.n)}</b><span>${total?offres(total):"Aucune offre"}${m>2?` · à ${m} km ${VILLES[d.indexOf(m)].de}`:""}</span></div><button class="btn" id="liste-ici">Voir les offres</button><button class="fermer" id="oublier" aria-label="Enlever cette commune">×</button>`}
+  bulles()}
+function poser(){MONDE.setAttribute("transform",`translate(${vue2.x} ${vue2.y}) scale(${vue2.k})`);bulles()}
+function bulles(){ // regroupe les communes qui se toucheraient à l'écran
+  if(!vue2.k)return;const G=[],B=$("#bulles");
+  for(const[k,c]of[...LIEUX].filter(([,c])=>c.nb).sort((a,b)=>b[1].nb-a[1].nb||(a[0]<b[0]?-1:1))){const x=c.x*vue2.k+vue2.x,y=c.y*vue2.k+vue2.y;
+    const g=k===F.lieu?null:G.find(g=>g.k!==F.lieu&&Math.hypot(g.x-x,g.y-y)<44);if(g){g.nb+=c.nb;g.l.push(k)}else G.push({x,y,k,n:c.n,nb:c.nb,l:[k]})}
+  const pris=G.map(g=>[g.x-22,g.y-20,g.x+22,g.y+(g.nb>=100?22:16)]),dedans=G.filter(g=>g.x>-30&&g.y>-30&&g.x<tailleL+30&&g.y<tailleH+30);
+  const phare=n=>VILLES.some(v=>v.n===n)||/^Longny/.test(n),grand=g=>g.gr??=(()=>{const v=g.l.map(k=>LIEUX.get(k).n).find(phare);if(v)g.n=v.replace("Longny les Villages","Longny-au-Perche");return!!v})();
+  for(const g of[...dedans].sort((a,b)=>grand(b)-grand(a)||b.nb-a.nb)){const gr=grand(g),w=g.n.length*3.9+6,b0=g.nb>=100?24:18,b=[g.x-w,g.y+b0,g.x+w,g.y+b0+18];
+    if(gr||!pris.some(p=>p[0]<b[2]&&p[2]>b[0]&&p[1]<b[3]&&p[3]>b[1])&&(gr||(b[0]>2&&b[2]<tailleL-2))){g.nom=true;pris.push(b)}}
+  B.innerHTML=dedans.map(g=>`<button class="bulle ${g.nb>=100?"grosse":""} ${g.gr?"phare":""} ${g.k===F.lieu?"on":""}" data-bulle="${g.l.join("|")}" style="transform:translate(${g.x.toFixed(1)}px,${g.y.toFixed(1)}px)" aria-label="${esc(g.n)}${g.l.length>1?` et ${g.l.length-1} communes voisines`:""}, ${offres(g.nb)}">${N(g.nb)}${g.nom?`<i class="${grand(g)?"fort":""}">${esc(g.n)}</i>`:""}</button>`).join("")}
+function vers(x,y,k,anime=true){cancelAnimationFrame(anim);const d={...vue2},t0=performance.now();
+  if(!anime||!doux()||!d.k){Object.assign(vue2,{x,y,k});poser();return}
+  // le point au centre glisse, le zoom suit une échelle logarithmique
+  const cx=tailleL/2,cy=tailleH/2,a=[(cx-d.x)/d.k,(cy-d.y)/d.k],b=[(cx-x)/k,(cy-y)/k];
+  const pas=t=>{let u=Math.min(1,Math.max(0,(t-t0)/420));u=1-(1-u)**3;const z=d.k*(k/d.k)**u,mx=a[0]+(b[0]-a[0])*u,my=a[1]+(b[1]-a[1])*u;Object.assign(vue2,{k:z,x:cx-mx*z,y:cy-my*z});poser();if(u<1)anim=requestAnimationFrame(pas)};anim=requestAnimationFrame(pas)}
+function boite(x0,y0,x1,y1,anime,bas=F.lieu?140:70){const h=tailleH-bas-24,k=Math.min((tailleL-32)/(x1-x0),h/(y1-y0),6);vers(tailleL/2-(x0+x1)/2*k,24+h/2-(y0+y1)/2*k,k,anime)}
+function cadrer(anime=true){ // toute la zone, une ville ou une commune
+  if(!tailleL)return;const m=+F.km*KMU,P=VILLES.map(v=>xy(...v.p)),X=P.map(p=>p[0]),Y=P.map(p=>p[1]);
+  kmin=.7*Math.min(tailleL/(Math.max(...X)-Math.min(...X)+40*KMU),tailleH/(Math.max(...Y)-Math.min(...Y)+40*KMU));
+  const c=LIEUX.get(F.lieu);if(c)return boite(c.x-62,c.y-62,c.x+62,c.y+62,anime);
+  if(F.ville!==""){const[x,y]=P[F.ville];return boite(x-m,y-m,x+m,y+m,anime)}
+  boite(Math.min(...X)-m,Math.min(...Y)-m,Math.max(...X)+m,Math.max(...Y)+m,anime)}
+function zoomer(f,x=tailleL/2,y=tailleH/2,anime=false){const k=Math.min(8,Math.max(kmin,vue2.k*f)),z=k/vue2.k;if(z===1)return false;vers(x-(x-vue2.x)*z,y-(y-vue2.y)*z,k,anime);return true}
+function choisir(k){F.lieu=F.lieu===k?"":k;limite=40;afficher();
+  const c=LIEUX.get(F.lieu);if(c&&(vue2.k<.9||!dansVue(c)))cadrer()}
+const dansVue=c=>{const x=c.x*vue2.k+vue2.x,y=c.y*vue2.k+vue2.y;return x>30&&y>30&&x<tailleL-60&&y<tailleH-160};
+function plein(o){PAN.classList.toggle("plein",o);document.documentElement.style.overflow=o?"hidden":"";$("#agrandir").textContent=o?"Fermer la carte":"Agrandir"}
+{ // gestes : glisser, pincer, molette, double toucher
+  const D=new Map;let bouge=false,ecart=0,mil=null,dernier=0;
+  const pt=e=>{const r=TOILE.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+  const duo=()=>{const[a,b]=[...D.values()];return[Math.hypot(a[0]-b[0],a[1]-b[1]),[(a[0]+b[0])/2,(a[1]+b[1])/2]]};
+  TOILE.addEventListener("pointerdown",e=>{if(e.button)return;if(!D.size)bouge=false;touche=e.pointerType!=="mouse";D.set(e.pointerId,pt(e));cancelAnimationFrame(anim);if(D.size===2){[ecart,mil]=duo();bouge=true}});
+  addEventListener("pointermove",e=>{const a=D.get(e.pointerId);if(!a)return;const p=pt(e);
+    if(D.size===1){if(!bouge&&Math.hypot(p[0]-a[0],p[1]-a[1])<6)return;if(!bouge){bouge=true;TOILE.classList.add("tire");$("#survol").hidden=true}vue2.x+=p[0]-a[0];vue2.y+=p[1]-a[1];D.set(e.pointerId,p);poser()}
+    else{D.set(e.pointerId,p);if(D.size>2)return;const[d,m]=duo();vue2.x+=m[0]-mil[0];vue2.y+=m[1]-mil[1];zoomer(d/ecart,...m)||poser();ecart=d;mil=m}});
+  const fin=e=>{if(!D.delete(e.pointerId))return;if(!D.size)TOILE.classList.remove("tire")};addEventListener("pointerup",fin);addEventListener("pointercancel",fin);
+  TOILE.addEventListener("touchmove",e=>{if(e.touches.length>1)e.preventDefault()},{passive:false});
+  TOILE.addEventListener("wheel",e=>{if(zoomer(Math.exp(-e.deltaY*(e.ctrlKey?.01:.0022)),...pt(e)))e.preventDefault()},{passive:false});
+  TOILE.addEventListener("click",e=>{if(bouge){bouge=false;return}const b=e.target.closest("[data-bulle]"),p=e.target.closest("[data-lieu]");
+    if(b){const l=b.dataset.bulle.split("|");if(l.length>1&&vue2.k<5){const c=l.map(k=>LIEUX.get(k)),X=c.map(c=>c.x),Y=c.map(c=>c.y),m=25;boite(Math.min(...X)-m,Math.min(...Y)-m,Math.max(...X)+m,Math.max(...Y)+m,true);return}choisir(l[0])}
+    else if(p)choisir(p.dataset.lieu)});
+  TOILE.addEventListener("mousemove",e=>{const p=e.target.closest("[data-lieu]"),s=$("#survol");if(!p||D.size||touche){s.hidden=true;return}
+    const c=LIEUX.get(p.dataset.lieu),[x,y]=pt(e);s.hidden=false;s.textContent=c.n+(c.nb?" · "+offres(c.nb):"");s.style.transform=`translate(${Math.min(x+14,tailleL-s.offsetWidth-8)}px,${Math.max(8,y-44)}px)`});
+  TOILE.addEventListener("mouseleave",()=>$("#survol").hidden=true);
+  // survoler une offre montre sa commune
+  const viser=k=>{MONDE.querySelector(".vise")?.classList.remove("vise");$("#bulles .vise")?.classList.remove("vise");if(!k)return;LIEUX.get(k)?.el.classList.add("vise");[...document.querySelectorAll(".bulle")].find(b=>b.dataset.bulle.split("|").includes(k))?.classList.add("vise")};
+  $("#liste").addEventListener("mouseover",e=>viser(e.target.closest("[data-ou]")?.dataset.ou));$("#liste").addEventListener("mouseleave",()=>viser(""));
+  $("#f-km").addEventListener("input",e=>{F.km=e.target.value;$("#km-lu").textContent=F.km+" km";MONDE.querySelectorAll(".cercle").forEach(c=>c.setAttribute("r",F.km*KMU))});
+  $("#f-km").addEventListener("change",()=>{limite=40;afficher();if(!F.lieu)cadrer()});
+  addEventListener("keydown",e=>{if(e.key==="Escape"&&PAN.classList.contains("plein")&&!$("#fiche").open)plein(false)});
+  const H=$("#v-offres .hero");new ResizeObserver(()=>{if(H.offsetHeight)H.parentElement.style.setProperty("--haut",Math.round(H.getBoundingClientRect().bottom+scrollY+26-94)+"px")}).observe(H);
+  new IntersectionObserver(([x])=>{$("#vers-carte").hidden=x.isIntersecting||x.boundingClientRect.top>0}).observe(PAN)}
+const versListe=()=>{plein(false);$("#colonne").scrollIntoView({behavior:doux()?"smooth":"auto",block:"start"})};
 
 /* ---------- recherche en direct ---------- */
 const PLACES=VILLES.map(v=>v.q),LARGE=[...PLACES,"Mortagne-au-Perche (61)"];
@@ -395,11 +528,11 @@ function ouvrir(id,tab="offre"){
   ouverte=id;onglet=tab;peindre();const d=$("#fiche");if(!d.open)d.showModal();d.scrollTop=0;if(tab==="offre")detail(o)}
 function peindre(){const o=OFFRES.get(ouverte),s=SUIVI[o.id]||{};
   $("#fiche").innerHTML=`<div class="fiche"><div class="tete feu"><div class="haut"><button class="lien" data-a="fermer">Fermer</button><button class="coeur" data-fav="${o.id}" aria-pressed="${!!s.fav}" aria-label="Garder en favori">${COEUR}</button></div>
-  <div><h2>${esc(o.nom)}</h2><p style="margin-top:10px;font-size:18px">${esc(o.e)}</p><p class="mute">${esc([o.l,o.km>=2?distance(o)+" à vol d'oiseau":"",o.c,o.h,o.s,o.x&&"expérience : "+o.x.replace("An(s)","an(s)")].filter(Boolean).join(" · "))}</p><p class="mute">${o.d?"Publiée le "+new Date(o.d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}):""}</p></div>
-  <div class="actions">${https(o.u)?`<a class="btn red" href="${esc(https(o.u))}" target="_blank" rel="noopener" data-a="indeed">Postuler sur ${o.f?"France Travail":"Indeed"}</a>`:""}${s.statut&&s.statut!=="À préparer"?`<span class="btn line">${esc(s.statut)}</span>`:`<button class="btn line" data-a="envoyee">J'ai postulé</button>`}</div></div><div class="suite">
+  <div><h2>${esc(o.nom)}</h2><p style="margin-top:10px;font-size:18px">${esc(o.e)}</p><p class="mute">${esc([o.l,!/sur place/.test(distance(o))?distance(o)+" à vol d'oiseau":"",o.c,o.h,o.s,o.x&&"expérience : "+o.x.replace("An(s)","an(s)")].filter(Boolean).join(" · "))}</p><p class="mute">${o.d?"Publiée le "+new Date(o.d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}):""}</p></div>
+  <div class="actions">${https(o.u)?`<a class="btn red" href="${esc(https(o.u))}" target="_blank" rel="noopener" data-a="indeed">Postuler sur ${o.f?"France Travail":"Indeed"}</a>`:""}${s.statut&&s.statut!=="À préparer"?`<span class="btn line">${esc(s.statut)}</span>`:`<button class="btn line" data-a="envoyee">J'ai postulé</button>`}${o.p?`<a class="btn line" id="gm" href="${gmaps(o)}" target="_blank" rel="noopener">Google Maps</a>`:""}</div></div><div class="suite">
   ${age(o.d)>90?`<p class="alerte">Cette annonce a plus de trois mois. Vérifie qu'elle est encore ouverte avant de préparer ta candidature.</p>`:""}
   <div class="onglets" role="tablist"><button role="tab" data-tab="offre" aria-selected="${onglet==="offre"}">L'offre</button><button role="tab" data-tab="kit" aria-selected="${onglet==="kit"}">Ma candidature</button></div>
-  ${onglet==="offre"?`<div class="bloc"><p class="alerte">${esc(o.j.mot)}</p><div class="descr" id="descr">${DETAIL[o.id]?esc(DETAIL[o.id]):`<span class="mute">${mcp||o.f?"Chargement de l'annonce…":"L'annonce complète est sur Indeed."}</span>`}</div></div>`:kit(o,s)}</div></div>`}
+  ${onglet==="offre"?`<div class="bloc"><p class="alerte">${esc(o.j.mot)}</p><div class="descr" id="descr">${DETAIL[o.id]?esc(DETAIL[o.id]):`<span class="mute">${mcp||o.f?"Chargement de l'annonce…":"L'annonce complète est sur Indeed."}</span>`}</div></div><div class="bloc lieu" id="lieu">${o.p&&(DETAIL[o.id]||!o.f)?lieuG(o):""}</div>`:kit(o,s)}</div></div>`}
 function kit(o,s){const l=DRAFTS[o.id]??s.lettre??lettre(o);
   return`<div class="bloc"><h3>Lettre de motivation</h3><textarea id="t-lettre" rows="16" aria-label="Lettre de motivation">${esc(l)}</textarea><div class="actions">${sample?`<button class="btn" data-a="ecrire">Adapter à l'annonce avec Claude</button>`:""}<button class="btn line" data-a="cop-lettre">Copier</button><button class="btn line" data-a="pdf-lettre">PDF</button><button class="lien" data-a="modele">Revenir au modèle</button></div></div>
   <div class="bloc"><h3>Message d'accompagnement</h3><textarea id="t-message" rows="9" aria-label="Message">${esc(message(o))}</textarea><div class="actions"><button class="btn line" data-a="cop-message">Copier</button></div></div>
@@ -412,7 +545,8 @@ async function detail(o){
   else try{const l=analyser(lireIndeed(await appel("search_jobs",{search:o.t+" "+o.e,location:o.l,country_code:"FR"}))),j=l.find(j=>norm(j.t)===norm(o.t)&&norm(j.e)===norm(o.e));
     if(j){const r=lireIndeed(await appel("get_job_details",{job_id:j.ref}));if(norm(r.slice(0,400)).includes(norm(o.t))){txt=r.replace(/^[\s\S]*?\*\*Compensation:\*\*[^\n]*\n?/,"").trim();o.u=https(j.u)||o.u}}}catch{}
   if(txt)DETAIL[o.id]=txt;
-  if(ouverte===o.id&&$("#descr"))$("#descr").textContent=txt||"L'annonce complète n'a pas pu être chargée ici. Ouvre-la avec le bouton « Postuler ». Si elle n'existe plus, l'offre est sans doute pourvue."}
+  if(ouverte===o.id&&$("#descr"))$("#descr").textContent=txt||"L'annonce complète n'a pas pu être chargée ici. Ouvre-la avec le bouton « Postuler ». Si elle n'existe plus, l'offre est sans doute pourvue.";
+  if(ouverte===o.id&&$("#lieu")&&!$("#lieu").firstChild)$("#lieu").innerHTML=lieuG(o);if(ouverte===o.id&&$("#gm"))$("#gm").href=gmaps(o)}
 async function claudeEcrit(b,cible,invite,fin){b.disabled=true;const avant=b.textContent;b.textContent="Claude écrit…";const id=ouverte,ch="value" in cible?"value":"textContent",orig=cible[ch];
   try{const r=await sample(invite,{modelTier:"complex",cache:false,onText:({text})=>{if(cible.isConnected)cible[ch]=text}});if(cible.isConnected)cible[ch]=r.text;fin(id,r.text)}
   catch(e){if(cible.isConnected)cible[ch]=orig;toast(e?.code==="rate_limited"?"Limite atteinte, réessaie plus tard":"Claude n'a pas pu répondre, ton texte est intact")}
@@ -481,14 +615,21 @@ document.addEventListener("click",e=>{const x=s=>e.target.closest(s);let b;
   if(b=x("[data-vue]"))aller(b.dataset.vue);
   else if(b=x("[data-fav]")){const id=b.dataset.fav,f=!SUIVI[id]?.fav;noter(id,{fav:f});b.setAttribute("aria-pressed",f)}
   else if(b=x("[data-id]"))ouvrir(b.dataset.id,vue==="candidatures"?"kit":"offre");
-  else if(b=x("[data-ville]")){F.ville=b.closest("svg")&&String(F.ville)===b.dataset.ville?"":b.dataset.ville;limite=40;afficher()}
+  else if(b=x("[data-ville]")){F.ville=b.dataset.ville;F.lieu="";limite=40;afficher();cadrer()}
+  else if(b=x("[data-zoom]"))zoomer(+b.dataset.zoom,undefined,undefined,true);
+  else if(x("#recentrer")){F.ville="";F.lieu="";afficher();cadrer()}
+  else if(x("#agrandir"))plein(!PAN.classList.contains("plein"));
+  else if(x("#vers-carte"))plein(true);
+  else if(x("#oublier")){F.lieu="";limite=40;afficher();cadrer()}
+  else if(x("#liste-ici"))versListe();
+  else if(x("#acces")){F.acces=!F.acces;limite=40;afficher()}
+  else if(x("#plusf")){const a=$("#autres");a.hidden=!a.hidden;$("#plusf").setAttribute("aria-expanded",!a.hidden)}
   else if(b=x("[data-relance]")){const id=b.dataset.relance;copier(relance(SUIVI[id]));noter(id,{statut:"Relancée",relance:jour()});candidatures()}
   else if(b=x("[data-retirer]")){noter(b.dataset.retirer,{statut:""});candidatures()}
   else if(x("#plus")){limite+=40;afficher()}
-  else if(x("#raz")){Object.assign(F,{contrat:"",domaine:"",km:"15",age:"",fav:false,ville:""});q=$("#q").value="";afficher()}
+  else if(x("#raz")){Object.assign(F,{contrat:"",domaine:"",km:"15",age:"",fav:false,ville:"",lieu:""});q=$("#q").value="";afficher();cadrer()}
   else if(x("#direct"))direct();
-  else if(x("#maj"))chercher(RAPIDE);else if(x("#tout"))chercher(COMPLET);
-  else if(x("#tri")){const k=Object.keys(TRI);F.tri=k[(k.indexOf(F.tri)+1)%3];afficher()}});
+  else if(x("#maj"))chercher(RAPIDE);else if(x("#tout"))chercher(COMPLET)});
 document.addEventListener("change",e=>{const s=e.target.dataset?.statut;if(s){const v=e.target.value;noter(s,{statut:v,...(v==="Envoyée"&&!SUIVI[s].envoi?{envoi:jour()}:{})});candidatures()}});
 $("#filtres").onchange=e=>{const k=e.target.id.slice(2);F[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;limite=40;afficher()};
 const direct=()=>{const x=q.trim();if(x&&!enCours)chercher(LARGE.map(v=>[x,v]))};
@@ -499,8 +640,9 @@ $("#form").onsubmit=e=>{e.preventDefault();q=$("#q").value;$("#q").blur();affich
 async function demarrer(d){
   SUIVI=lire("suivi",{});PROFIL=lire("profil",null);
   const j=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.json()};
-  try{COM=await j("communes.json")}catch{}
+  const G=j("carte.json").catch(()=>null);try{COM=await j("communes.json")}catch{}
   try{const d=await j("offres.json");RELEVE=d.le;ajouter(d.jobs)}catch{$("#sous").textContent="Les offres enregistrées n'ont pas pu être chargées. Lance la recherche avec Indeed."}
+  const g=await G;if(g){preparer(g);PAN.hidden=false}else PAN.hidden=true;
   if(d?.q)q=$("#q").value=d.q;
   aller(d?.vue||location.hash.slice(1),false);if(d?.ouverte)ouvrir(d.ouverte,d.onglet);
   const rekit=()=>{if(ouverte&&onglet==="kit"&&!$("#fiche").contains(document.activeElement?.closest("textarea")))peindre()};
