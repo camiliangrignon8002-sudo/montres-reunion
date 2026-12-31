@@ -44,8 +44,42 @@ async function main() {
     fs.writeFileSync(S("reference.enc.json"), JSON.stringify(locked) + "\n");
   }
 
+  // Code publié compressé et illisible (variables renommées, commentaires retirés).
+  const { minify } = require("terser");
+  const pack = async (code) => (await minify(code, { compress: { passes: 2 }, mangle: true, format: { comments: false, preamble: "/* RelayTime - code source bloqué. © 2026 tous droits réservés. Copie et modification interdites. */" } })).code;
   const tag = (code) => `<script>\n${code.replace(/<\/script/gi, "<\\/script")}\n</script>`;
-  const appScripts = ["core.js", "store.js", "exports.js", "ai.js", "app.js"].map((f) => tag(src(f))).join("\n");
+  const packed = [];
+  for (const f of ["core.js", "store.js", "exports.js", "ai.js", "app.js"]) packed.push(tag(await pack(src(f))));
+  const appScripts = packed.join("\n");
+  const BANNER = `<!--
+  ██  CODE SOURCE BLOQUÉ  ██
+  RelayTime - © 2026 tous droits réservés.
+  Ce code est propriétaire : copie, modification, réutilisation ou redistribution interdites
+  sans l'autorisation écrite du titulaire. Seul le titulaire peut modifier l'application.
+-->`;
+  // Message affiché à qui tente d'ouvrir le code (clic droit, Ctrl+U, F12, outils de développement, enregistrer la page).
+  const GUARD = tag(await pack(`(function () {
+  function show(how) {
+    try { if (window.RelayTimeOnLock) window.RelayTimeOnLock(how); } catch (e) {}
+    var m = document.getElementById("lock-msg");
+    if (!m) {
+      m = document.createElement("div"); m.id = "lock-msg"; m.setAttribute("role", "alertdialog"); m.setAttribute("aria-modal", "true");
+      m.innerHTML = '<div><div style="font-size:34px" aria-hidden="true">🔒</div><b>Tentative de copie détectée</b>Le propriétaire de RelayTime a été averti de votre tentative de copie : elle est enregistrée dans l\\'historique de l\\'application, avec votre nom, la date et l\\'heure.<br><br>RelayTime © 2026 - tous droits réservés.<br><button type="button">J\\'ai compris</button></div>';
+      m.querySelector("button").addEventListener("click", function () { m.hidden = true; });
+      document.body.appendChild(m);
+    }
+    m.hidden = false; m.querySelector("button").focus();
+  }
+  function editable(t) { return t && t.closest && t.closest("input, textarea, select, [contenteditable=true]"); }
+  document.addEventListener("contextmenu", function (e) { if (editable(e.target)) return; e.preventDefault(); show("clic droit"); }, true);
+  document.addEventListener("keydown", function (e) {
+    var k = (e.key || "").toLowerCase(), mod = e.ctrlKey || e.metaKey;
+    var bad = e.key === "F12" || (mod && (k === "u" || k === "s")) || (mod && (e.shiftKey || e.altKey) && (k === "i" || k === "j" || k === "c" || e.code === "KeyI" || e.code === "KeyJ" || e.code === "KeyC" || e.code === "KeyU"));
+    if (bad) { e.preventDefault(); e.stopPropagation(); show(e.key === "F12" || e.shiftKey || e.altKey ? "outils de développement" : k === "u" ? "affichage du code" : "enregistrement de la page"); }
+  }, true);
+  document.addEventListener("dragstart", function (e) { if (e.target && e.target.tagName === "IMG") e.preventDefault(); }, true);
+  window.RelayTimeLock = show;
+})();`));
   const body = (refScript) => `<title>RelayTime</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Plannings de l'équipe : zones de travail, alternants, absences, génération et assistant IA.">
@@ -57,20 +91,22 @@ ${src("styles.css")}
 <div id="splash" role="status" aria-label="Chargement de RelayTime"><img src="data:image/png;base64,${fs.readFileSync(S("splash-logo.png")).toString("base64")}" alt="" width="88" height="88"><b class="wordmark"><span class="wm-relay">RELAY</span><span class="wm-time">TIME</span></b><i></i></div>
 <script>window.RELAYTIME_LOGO = "data:image/png;base64,${fs.readFileSync(S("brand-logo.png")).toString("base64")}";</script>
 <div id="app-root"></div>
+${GUARD}
 <noscript>Cette application a besoin de JavaScript.</noscript>
 ${refScript}
 ${appScripts}
 `;
-  const plainTag = tag(refJs);
+  const plainTag = tag(await pack(refJs));
   const reset = `<style>:root{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>`;
 
   fs.mkdirSync(path.join(__dirname, "dist"), { recursive: true });
-  fs.writeFileSync(path.join(__dirname, "dist", "planning.html"), body(plainTag));
-  fs.writeFileSync(path.join(__dirname, "dist", "standalone.html"), `<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">${reset}</head><body>\n${body(plainTag)}</body></html>\n`);
+  fs.writeFileSync(path.join(__dirname, "dist", "planning.html"), `<!DOCTYPE html>\n${BANNER}\n${body(plainTag)}`);
+  fs.writeFileSync(path.join(__dirname, "dist", "standalone.html"), `<!doctype html>\n${BANNER}\n<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">${reset}</head><body>\n${body(plainTag)}</body></html>\n`);
 
   const out = path.join(__dirname, "..", "docs", "planning");
   fs.mkdirSync(out, { recursive: true });
   fs.writeFileSync(path.join(out, "index.html"), `<!doctype html>
+${BANNER}
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F2F2F2" media="(prefers-color-scheme: light)">

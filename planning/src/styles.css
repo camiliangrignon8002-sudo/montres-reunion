@@ -586,3 +586,12 @@ html.relay #splash i::after { background: var(--red); }
 }
 html.relay .top-logo { width: 30px; height: 30px; border-radius: 8px; flex: none; }
 ul.cond-list { margin: 6px 0 0; padding-left: 4px; list-style: none; font-size: 14px; } ul.cond-list li { margin: 3px 0; }
+
+/* Mention de propriété et protection du code */
+.side .copyright { margin: auto 10px 0; padding-top: 16px; }
+.copyright { text-align: center; }
+#lock-msg { position: fixed; inset: 0; z-index: 99999; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(20, 20, 20, .72); }
+#lock-msg[hidden] { display: none; }
+#lock-msg > div { max-width: 360px; padding: 24px 22px; border-radius: 16px; background: #fff; color: #252525; text-align: center; font: 15px/1.45 Inter, system-ui, sans-serif; box-shadow: 0 20px 60px rgba(0, 0, 0, .35); }
+#lock-msg b { display: block; margin: 8px 0 6px; font-size: 18px; color: #E2231A; }
+#lock-msg button { margin-top: 16px; padding: 10px 22px; border: 0; border-radius: 10px; background: #E2231A; color: #fff; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer; }

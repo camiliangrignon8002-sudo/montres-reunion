@@ -422,7 +422,8 @@
         h("div", { class: "nav-group" }, "Organisation"),
         nav("absences", "Congés et absences", "leave"), nav("alternants", "Calendrier alternants", "school"), nav("team", "Équipe", "team"), nav("zones", "Zones et règles", "zones"),
         h("div", { class: "nav-group" }, "Données"),
-        nav("history", "Historique", "history"), nav("import", "Importation", "import"), nav("export", "Exportation", "export"));
+        nav("history", "Historique", "history"), nav("import", "Importation", "import"), nav("export", "Exportation", "export"),
+        h("p", { class: "tiny muted copyright" }, "© 2026 RelayTime · Tous droits réservés"));
       const tab = (id, label, ic, fn) => h("button", { type: "button", "data-screen": id, onClick: fn || (() => this.go(id)) }, icon(ic), label);
       const tabbar = h("nav", { class: "tabbar", "aria-label": "Navigation" },
         tab("dashboard", "Accueil", "home"), tab("week", "Planning", "week"), tab("absences", "Absences", "leave"),
@@ -446,7 +447,7 @@
     },
     openMore() {
       const items = [["hours", "Heures par personne", "clock"], ["month", "Planning du mois", "month"], ["alternants", "Calendrier alternants", "school"], ["team", "Équipe", "team"], ["zones", "Zones et règles", "zones"], ["history", "Historique", "history"], ["import", "Importation", "import"], ["export", "Exportation", "export"]];
-      const d = openDialog({ title: "Plus", body: h("div", { class: "list" }, items.map(([id, label, ic]) => h("button", { type: "button", class: "nav", onClick: () => { d.close(); this.go(id); } }, icon(ic), label))), actions: [] });
+      const d = openDialog({ title: "Plus", body: h("div", { class: "list" }, items.map(([id, label, ic]) => h("button", { type: "button", class: "nav", onClick: () => { d.close(); this.go(id); } }, icon(ic), label)), h("p", { class: "tiny muted copyright" }, "© 2026 RelayTime · Tous droits réservés")), actions: [] });
     },
 
     render() {
@@ -2599,6 +2600,16 @@
       Store.saveChat(this.chat.filter((m) => m.role !== "proposal"));
       this.renderMessages();
     }
+  };
+
+  // Tentative de copie du code : notée dans l'Historique (qui, quand), visible par le propriétaire.
+  let lastLock = 0;
+  root.RelayTimeOnLock = async function (how) {
+    if (Date.now() - lastLock < 60000 || !App.state) return;
+    lastLock = Date.now();
+    const entry = { id: C.uid("h"), at: new Date().toISOString(), by: App.userId(), source: "sécurité", summary: `Tentative de copie du code (${how})`, changes: [] };
+    App.history.unshift(entry);
+    try { await Store.addLog("history", entry); } catch (e) { /* au mieux */ }
   };
 
   root.PlanningApp = App;

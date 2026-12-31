@@ -1,0 +1,7 @@
+{
+  "name": "relaytime",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "RelayTime : plannings de l'équipe. Code propriétaire, tous droits réservés.",
+  "devDependencies": { "terser": "^5" }
+}
