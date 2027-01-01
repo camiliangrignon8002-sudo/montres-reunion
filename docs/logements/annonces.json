@@ -366,6 +366,43 @@
   "vu": "2026-10-23T20:52+04:00"
  },
  {
+  "id": "figaro-111781451",
+  "source": "Figaro Immobilier",
+  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111781451.html",
+  "titre": "Location  appartement 1 pièce 19.17 m² à Saint denis chaudron (97490), 455 €",
+  "prix": 455.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint denis chaudron",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 19.17,
+  "meuble": null,
+  "photos": [
+   "https://lh3.googleusercontent.com/TjMBW55ZX3fLu7S_kEhbpuD7pbOEybVvqyYUasQrZeTAta2YYfGJP8CkrovVODRNXxvv_pcLcfs90lKbaAcGDydkx_WwpEEK3womVg=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/r7gPDd59NnxRGsXtr3eGLkVjEcpuUbkt4iWyrMLwB0Thssced2kD64Ga4gT6QS-hbAFdXsgtvGpAONMSHBAtg_kYz8XGV6yOF0Z3LA=rw-w940-h605-l80",
+   "https://lh3.googleusercontent.com/wb9Y76tSJmZ3l6teiWCDKYrvXDed_ZHXGN6KNl01uXvS4hIhtYwl3BjAXIj4O9TUhsn9iAAhdUQ0fiVfxqziYxgn08q64wWKuSyW=rw-w940-h605-l80"
+  ],
+  "description": "RUNIMMO vous propose en location un appartement studio pour étudiant de 19,17 m2, situé à Sainte-Clotilde, rue des jacinthes. Ce bien se compose d'une entrée donnant sur une kitchenette, une pièce principale climatisée avec placard, une salle de bains avec wc et un emplacement de parking en sous-sol.\nPour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 249 € TTC à la charge du locataire comprenant 58 € TTC pour l'état des lieux. Loyer de base 400 €/mois. Provision sur charges 55 €/mois, régularisation annuelle. Dépôt de garantie 400 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
+  "caracteristiques": [
+   "Parking",
+   "Climatisation",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "0692 26 92 05",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2026-12-09T05:54+04:00"
+ },
+ {
   "id": "pv-1298521394",
   "source": "ParuVendu",
   "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298521394A1KILHAP000",
@@ -677,6 +714,45 @@
    }
   ],
   "vu": "2026-12-14T21:34+04:00"
+ },
+ {
+  "id": "ep-23012554",
+  "source": "EntreParticuliers",
+  "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/a-louer-studio-meuble-20m2-moufia/ref-23012554",
+  "titre": "À louer - Studio meublé 20m2 - Moufia — Saint-Denis",
+  "prix": 500.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 19.0,
+  "meuble": true,
+  "photos": [
+   "https://www.entreparticuliers.com/media/epc-photos/photo_9aebf935-edae-4dea-8913-c0a6aa36f4d5.jpg"
+  ],
+  "description": "Disponible à partir du 30 décembre ! Venez découvrir ce charmant studio meublé de 20 m², fraîchement rénové, idéalement situé au moufia, dans un secteur calme, à seulement 2,3 km de l'université. Le studio comprend : un espace de vie agréable avec un canapé-lit neuf une table à manger avec 4 chaises neuves une penderie une salle d'eau fonctionnelle avec douche et wc logement entièrement meublé et équipé conditions financières : loyer charges comprises : 500 eur provisions pour charges incluses avec régularisation annuelle : 50 eur, comprenant 17eur pour la taxe d'ordures ménagères et 33eur pour les charges de copropriété. Loyer hors charges : 450 eur dépôt de garantie : 900 eur honoraires : 254 eur, dont 58.66 eur pour l'état des lieux  n'attendez plus et contactez-nous pour visiter !",
+  "caracteristiques": [
+   "Meublé",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "Particulier",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [
+   {
+    "source": "Zimo",
+    "url": "https://www.zimo.fr/annonce/a-louer-studio-meuble-20m2-moufia/01a2d0d2-f816-7d9c-bd9d-439cc94b0f68"
+   }
+  ],
+  "vu": "2027-01-01T15:14+04:00"
  },
  {
   "id": "herren-immobilier-mobilier-com-location-appartement-7996-2222222222222222222_2",
@@ -1462,6 +1538,37 @@
   "vu": "2026-12-15T18:01+04:00"
  },
  {
+  "id": "zimo-01a2cf8e-b6f4-72b4-b913-b5fed202d166",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/appartement-1-piece-24-m2/01a2cf8e-b6f4-72b4-b913-b5fed202d166",
+  "titre": "Appartement 1 pièce 24 m²",
+  "prix": 590.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 24.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/L0LZ6RE2KnTS5Kb9o-7yR0YpKHe3LinzszmBD3lWE5g/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_06cf55bb-815f-441a-8139-faff020787c6.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 24 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Pro · via SeLoger",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2027-01-01T15:14+04:00"
+ },
+ {
   "id": "zimo-01a2a797-1a2f-7ab4-b2c1-01eecdf4d458",
   "source": "Zimo",
   "url": "https://www.zimo.fr/annonce/studio-maisonnette-st-denis-centre-chu/01a2a797-1a2f-7ab4-b2c1-01eecdf4d458",
@@ -1526,6 +1633,43 @@
   "vu": "2026-12-17T23:04+04:00"
  },
  {
+  "id": "ep-23011507",
+  "source": "EntreParticuliers",
+  "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-1-piece-24-m2/ref-23011507",
+  "titre": "Appartement 1 pièce 24 m² — Saint-Denis",
+  "prix": 590.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "T1",
+  "surface": 24.0,
+  "meuble": true,
+  "photos": [
+   "https://www.entreparticuliers.com/media/epc-photos/photo_10e018d6-9892-43c6-975b-9d390091fef2.jpg"
+  ],
+  "description": "?? INFORMATION IMPORTANTE\nEn raison du grand nombre de demandes, nous ne pouvons malheureusement pas traiter les candidatures envoyées directement via les plateformes d'annonces.\n?? Pour être recontacté et obtenir une visite, merci de constituer votre dossier DEPUIS L'ANNONCE qui vous intéresse UNIQUEMENT depuis NOTRE SITE INTERNET en cliquant sur le BOUTON ROUGE SUR L'ANNONCE : 'Constituer votre Dossier'\nBesoin d'aide ? Notre équipe vous accueille avec plaisir en agence du lundi au vendredi, de 8h30 à 12h30 et de 14h à 17h.\nMerci de votre compréhension.\nSituée à proximité du quartier de L'UNIVERSITÉ, de Saint Denis, à 5 minutes de la faculté, et des grands axes routiers et de toutes commodités, dans une résidence sécurisée.\nPas de place de parking attribuée,\nL'Immobilière de Bourbon vous propose cet appartement privatif meublé d'une surface habitable de 24.40 m² + 3.19 m² de varangue composé d'une belle pièce à vivre lumineuse, une cuisine avec placard commune avec un autre studio appartenant au même propriétaire, plaque de cuisson, hotte aspirante, petit frigo, d'une salle d'eau avec douche privative, vasque et WC et d'un séjour.\nLE LOGEMENT EST DISPONIBLE DE SUITE\nLoyer non soumis à plafond de ressource,\nLoyer mensuel : 490.00 euros + 50.00 euros de provisions sur charges de copropriété et 50 euros de provisions pour l'eau et l'électricité SOIT 590.00 euros CC\nDépôt de garantie : 980.00 euros soit 2 mois de loyer hors charges (location meublée).\nHonoraires de location / locataire : Loi ALUR 24/03/2014\nHonoraires TTC (TVA à 8.5%) comprenant :\nHonoraires de visite / constitution du dossier / rédaction du bail : 10 euros/m² :\nHonoraires de réalisation de l'état des lieux d'entrée : 3 euros/m² :\nSite :\n**MERCI DE TRANSMETTRE VOTRE DOSSIER EN LIGNE VIA LE SITE: **",
+  "caracteristiques": [
+   "Meublé",
+   "Varangue / balcon",
+   "Parking",
+   "Résidence sécurisée",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "Particulier",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": true,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2027-01-01T15:14+04:00"
+ },
+ {
   "id": "bienici-hektor-lanouvelleagence-1644",
   "source": "Bien'ici",
   "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/hektor-lanouvelleagence-1644",
@@ -1559,7 +1703,7 @@
    "Cuisine équipée",
    "Proche université"
   ],
-  "date": "2026-12-24T21:36:34.380Z",
+  "date": "2027-01-01T05:12:36.814Z",
   "annonceur": "La Nouvelle Agence",
   "lat": -20.899835816429427,
   "lon": 55.48033294907641,
@@ -1610,39 +1754,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-12-22T13:00+04:00"
- },
- {
-  "id": "zimo-01a27a87-3ed9-75bb-a570-4f2e73810847",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/studio-moufia-prox-universite/01a27a87-3ed9-75bb-a570-4f2e73810847",
-  "titre": "Studio Moufia - Prox université",
-  "prix": 595.0,
-  "commune": "Saint-Denis",
-  "quartier": "Le Moufia",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 23.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/6SDtllYlwH0u9F6S7FZjxVJNtj7dol0vQx6qyCZnPiI/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_71ed33f3-c943-43a5-bbbf-277afcb70ff7.jpg"
-  ],
-  "description": "Location Studio Saint-Denis (974) 1 pièces 23 m²",
-  "caracteristiques": [
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "Pro · via leboncoin",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-16T11:00+04:00"
  },
  {
   "id": "zimo-01a1a477-d87a-796c-afb2-b78898f38153",
@@ -1976,6 +2087,40 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-11-24T21:53+04:00"
+ },
+ {
+  "id": "zimo-01a2cff8-18dc-7719-ae4c-d3e1801bb0da",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/studio-meuble-a-louer-moufia-fac/01a2cff8-18dc-7719-ae4c-d3e1801bb0da",
+  "titre": "Studio meublé à louer - Moufia (Fac)",
+  "prix": 620.0,
+  "commune": "Saint-Denis",
+  "quartier": "Le Moufia",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 20.0,
+  "meuble": true,
+  "photos": [
+   "https://img.e-xiste.com/jFVEGRoM89tj2ByLyGSLAP5oduqspk2EmUV-t_7vam8/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_b2224b93-f3a7-4599-9534-92d1d3e25465.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 20 m²",
+  "caracteristiques": [
+   "Meublé",
+   "Proche université"
+  ],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2027-01-01T15:14+04:00"
  },
  {
   "id": "zimo-01a2cdc3-c6bc-7729-9a10-38411400e2c0",
@@ -2558,7 +2703,7 @@
    "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_4265adb10febce4dc0ab72c6d672d07c.jpg",
    "https://file.bienici.com/photo/hektor-ag970907-35_agence-immo-transac.staticlbi.com_original_images_biens_1_dbb943c948b9bae653f5798202968d17_photo_ee873554a9c6404eb4c617d76fc1d17d.jpg"
   ],
-  "description": "« LE STUDIO DU CAMPUS » -- RÉSERVÉ AUX ÉTUDIANTS :<br> .<br>    o Studio meublé de 23 m2 habitables, dans une résidence étudiante.<br>   o Location réservée aux étudiants : justificatif de scolarité demandé au dossier.<br>   o Terrasse privative de 7 m2 en prolongement de la pièce.<br>   o Premier étage avec ascenseur, résidence avec piscine et salle de sport.<br>   o À Sainte-Clotilde, à Saint-Denis, l'université à pied. Bail meublé d'un an.<br> .<br> EN PRIME : 7 m2 de terrasse à soi, rares sur un studio étudiant.<br> .<br> Les 3 Atouts qui font la différence :<br> .<br>    o LE CAMPUS À PIED -- l'université à environ 500 mètres, l'arrêt de bus en bas de la résidence : pas de voiture à prévoir pour aller en cours.<br>   o MEUBLÉ ET PRÊT POUR LA RENTRÉE -- cuisine équipée, lave-linge, placards intégrés, climatisation : on arrive avec sa valise et on s'installe le jour même.<br>   o TERRASSE, PISCINE ET SALLE DE SPORT -- un extérieur à soi pour souffler entre deux révisions, et les équipements de la résidence pour décompresser.<br> .<br> Le Confort d'un bien prêt à vivre :<br> .<br>    o Table et bancs pour manger et travailler.<br>   o Cuisine ouverte et équipée.<br>   o Climatisation complète.<br>   o Lave-linge installé : pas de laverie à chercher.<br>   o Salle d'eau avec douche et WC, premier étage avec ascenseur.<br> .<br> ÉTAT GÉNÉRAL<br>Le studio est en très bon état : carrelage beige clair, murs blancs, tout est propre et immédiatement habitable.<br> .<br> UNE PIÈCE DE 23 M2<br>La pièce principale est meublée : canapé d'angle, table avec ses bancs, téléviseur. La baie coulissante ouvre directement sur la terrasse.<br> .<br> CUISINE OUVERTE ET ÉQUIPÉE<br>Évier inox, plaque de cuisson, hotte, réfrigérateur, micro-ondes, rangements hauts et bas : tout est en place pour cuisiner chez soi.<br> .<br> SALLE D'EAU<br>Cabine de douche, vasque sur meuble à tiroirs, grand miroir et étagères. Le WC est dans la même pièce.<br> .<br> 7 M2 DE TERRASSE PRIVATIVE<br>Une terrasse à soi, en prolongement direct de la pièce : de quoi prendre l'air sans sortir de chez soi.<br> .<br> PISCINE ET SALLE DE SPORT DANS LA RÉSIDENCE<br>La résidence étudiante met à disposition une piscine et une salle de sport : on décompresse après les cours sans abonnement à prendre.<br> .<br> ÉQUIPEMENTS<br>Climatisation, placards intégrés, lave-linge, ascenseur.<br> .<br> Avis Expert Immo Transac :<br> .<br>    o RÉSIDENCE ÉTUDIANTE -- le studio est réservé aux étudiants : seules les candidatures d'étudiants sont étudiées.<br>   o LE CAMPUS À PIED -- université et bus à portée de marche, sans frais de transport.<br>   o MEUBLÉ COMPLET -- aucun meuble à acheter, ni pour l'étudiant ni pour ses parents.<br> .<br> À 675 EUR charges comprises par mois, ce studio se place au coeur du marché du meublé étudiant à Sainte-Clotilde, avec en plus une terrasse privative et les équipements de la résidence. Profil : étudiant ou étudiante, justificatif de scolarité à l'appui.<br> .<br> 4.8/5 sur Google :<br> .<br> « J'ai eu affaire à une équipe compétente et dévouée, à l'écoute. Je peux assurer qu'ils mènent votre projet jusqu'au bout. Félicitations à vous tous ! Ceux qui ont un bien à vendre, vous serez dans de bonnes mains. »<br>-- M. Gérard Foreau, propriétaire vendeur à Sainte-Marie<br> .<br> Campus à pied. Meublé. Terrasse. Une combinaison qui ne reste jamais longtemps en location à Sainte-Clotilde.<br> .<br> Immo Transac. L'immobilier 3.0. Votre Allié Immobilier Réunionnais depuis 2009.<br> .<br> DPE non requis.<br>",
+  "description": "« LE STUDIO DU CAMPUS » -- RÉSERVÉ AUX ÉTUDIANTS :<br> .<br>    o Studio meublé de 23 m2 habitables, dans une résidence étudiante.<br>   o Location réservée aux étudiants : justificatif de scolarité demandé au dossier.<br>   o Terrasse privative de 7 m2 en prolongement de la pièce.<br>   o Premier étage avec ascenseur, résidence avec piscine et salle de sport.<br>   o À Sainte-Clotilde, à Saint-Denis, l'université à pied. Bail meublé d'un an.<br> .<br> EN PRIME : 7 m2 de terrasse à soi, rares sur un studio étudiant.<br> .<br> Les 3 Atouts qui font la différence :<br> .<br>    o LE CAMPUS À PIED -- l'université à environ 500 mètres, l'arrêt de bus en bas de la résidence : pas de voiture à prévoir pour aller en cours.<br>   o MEUBLÉ ET PRÊT POUR LA RENTRÉE -- cuisine équipée, lave-linge, placards intégrés, climatisation : on arrive avec sa valise et on s'installe le jour même.<br>   o TERRASSE, PISCINE ET SALLE DE SPORT -- un extérieur à soi pour souffler entre deux révisions, et les équipements de la résidence pour décompresser.<br> .<br> Le Confort d'un bien prêt à vivre :<br> .<br>    o Table et bancs pour manger et travailler.<br>   o Cuisine ouverte et équipée.<br>   o Climatisation complète.<br>   o Lave-linge installé : pas de laverie à chercher.<br>   o Salle d'eau avec douche et WC, premier étage avec ascenseur.<br> .<br> ÉTAT GÉNÉRAL<br>Le studio est en très bon état : carrelage beige clair, murs blancs, tout est propre et immédiatement habitable.<br> .<br> UNE PIÈCE DE 23 M2<br>La pièce principale est meublée : canapé d'angle, table avec ses bancs, téléviseur. La baie coulissante ouvre directement sur la terrasse.<br> .<br> CUISINE OUVERTE ET ÉQUIPÉE<br>Évier inox, plaque de cuisson, hotte, réfrigérateur, micro-ondes, rangements hauts et bas : tout est en place pour cuisiner chez soi.<br> .<br> SALLE D'EAU<br>Cabine de douche, vasque sur meuble à tiroirs, grand miroir et étagères. Le WC est dans la même pièce.<br> .<br> 7 M2 DE TERRASSE PRIVATIVE<br>Une terrasse à soi, en prolongement direct de la pièce : de quoi prendre l'air sans sortir de chez soi.<br> .<br> PISCINE ET SALLE DE SPORT DANS LA RÉSIDENCE<br>La résidence étudiante met à disposition une piscine et une salle de sport : on décompresse après les cours sans abonnement à prendre.<br> .<br> ÉQUIPEMENTS<br>Climatisation, placards intégrés, lave-linge, ascenseur.<br> .<br> Avis Expert Immo Transac :<br> .<br>    o RÉSIDENCE ÉTUDIANTE -- le studio est réservé aux étudiants : seules les candidatures d'étudiants sont étudiées.<br>   o LE CAMPUS À PIED -- université et bus à portée de marche, sans frais de transport.<br>   o MEUBLÉ COMPLET -- aucun meuble à acheter, ni pour l'étudiant ni pour ses parents.<br> .<br> À 675 EUR charges comprises par mois, ce studio se place au coeur du marché du meublé étudiant à Sainte-Clotilde, avec en plus une terrasse privative et les équipements de la résidence. Profil : étudiant ou étudiante, justificatif de scolarité à l'appui.<br> .<br> 4,5/5 sur Google :<br> .<br> « J'ai eu affaire à une équipe compétente [...] je peux assurer qu'ils mènent votre projet jusqu'au bout [...] ceux qui ont un bien à vendre vous serez dans de bonnes mains »<br>-- M. Gérard Foreau, propriétaire vendeur à Sainte-Marie<br> .<br> Campus à pied. Meublé. Terrasse. Une combinaison qui ne reste jamais longtemps en location à Sainte-Clotilde.<br> .<br> Immo Transac. L'immobilier 3.0. Votre Allié Immobilier Réunionnais depuis 2009.<br> .<br> DPE non requis.<br>",
   "caracteristiques": [
    "Ascenseur",
    "Climatisation",
@@ -2571,7 +2716,7 @@
    "Proche transports",
    "Proche université"
   ],
-  "date": "2026-12-25T04:48:01.536Z",
+  "date": "2027-01-01T06:41:24.942Z",
   "annonceur": "Agence IMMO TRANSAC RÉUNION",
   "lat": -20.87998885,
   "lon": 55.448136944,
@@ -2673,10 +2818,6 @@
   "secteur": "Nord",
   "caf": false,
   "aussi": [
-   {
-    "source": "EntreParticuliers",
-    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-2-pieces-48-m2/ref-22971862"
-   },
    {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-2-pieces-48-m2/01a299f6-ad81-7574-940c-8b5234dd84b8"
