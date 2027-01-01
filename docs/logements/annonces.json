@@ -308,12 +308,7 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/netty-company51942hxz-appt-4291"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-12-31T19:21+04:00"
  },
  {
@@ -364,43 +359,6 @@
    }
   ],
   "vu": "2026-10-23T20:52+04:00"
- },
- {
-  "id": "figaro-111781451",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111781451.html",
-  "titre": "Location  appartement 1 pièce 19.17 m² à Saint denis chaudron (97490), 455 €",
-  "prix": 455.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint denis chaudron",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 19.17,
-  "meuble": null,
-  "photos": [
-   "https://lh3.googleusercontent.com/TjMBW55ZX3fLu7S_kEhbpuD7pbOEybVvqyYUasQrZeTAta2YYfGJP8CkrovVODRNXxvv_pcLcfs90lKbaAcGDydkx_WwpEEK3womVg=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/r7gPDd59NnxRGsXtr3eGLkVjEcpuUbkt4iWyrMLwB0Thssced2kD64Ga4gT6QS-hbAFdXsgtvGpAONMSHBAtg_kYz8XGV6yOF0Z3LA=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/wb9Y76tSJmZ3l6teiWCDKYrvXDed_ZHXGN6KNl01uXvS4hIhtYwl3BjAXIj4O9TUhsn9iAAhdUQ0fiVfxqziYxgn08q64wWKuSyW=rw-w940-h605-l80"
-  ],
-  "description": "RUNIMMO vous propose en location un appartement studio pour étudiant de 19,17 m2, situé à Sainte-Clotilde, rue des jacinthes. Ce bien se compose d'une entrée donnant sur une kitchenette, une pièce principale climatisée avec placard, une salle de bains avec wc et un emplacement de parking en sous-sol.\nPour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 249 € TTC à la charge du locataire comprenant 58 € TTC pour l'état des lieux. Loyer de base 400 €/mois. Provision sur charges 55 €/mois, régularisation annuelle. Dépôt de garantie 400 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
-  "caracteristiques": [
-   "Parking",
-   "Climatisation",
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 26 92 05",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-09T05:54+04:00"
  },
  {
   "id": "pv-1298521394",
@@ -1043,12 +1001,7 @@
   "adresse": "",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Bien'ici",
-    "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/1pieces/netty-company51942hxz-appt-2184"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-12-31T19:21+04:00"
  },
  {
@@ -2819,6 +2772,10 @@
   "caf": false,
   "aussi": [
    {
+    "source": "EntreParticuliers",
+    "url": "https://www.entreparticuliers.com/annonces-immobilieres/appartement/location/saint-denis-97400/appartement-2-pieces-48-m2/ref-22971862"
+   },
+   {
     "source": "Zimo",
     "url": "https://www.zimo.fr/annonce/appartement-2-pieces-48-m2/01a299f6-ad81-7574-940c-8b5234dd84b8"
    }
@@ -3279,37 +3236,6 @@
   "caf": false,
   "aussi": [],
   "vu": "2026-12-17T04:13+04:00"
- },
- {
-  "id": "zimo-01a27b15-500e-7ade-ba24-957dde9c7331",
-  "source": "Zimo",
-  "url": "https://www.zimo.fr/annonce/appartement-saint-denis-2-piece-s-58-m2/01a27b15-500e-7ade-ba24-957dde9c7331",
-  "titre": "Appartement Saint Denis 2 pièce(s) 58 m2",
-  "prix": 700.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint-Denis",
-  "pieces": 2,
-  "type": "T2",
-  "surface": 50.0,
-  "meuble": null,
-  "photos": [
-   "https://img.e-xiste.com/U7OFkzyrqTl1NcHNevGwcShQ8JwZCBsCbTmMzluJcdM/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_d14e2549-3df4-4e5e-b6cb-5f2ad18005b2.jpg"
-  ],
-  "description": "Location Duplex Saint-Denis (974) 2 pièces 50 m²",
-  "caracteristiques": [],
-  "date": "",
-  "annonceur": "Pro · via DOMimmo",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-11-04T10:18+04:00"
  },
  {
   "id": "zimo-01a1a332-c26f-74ef-8004-358df775ec2d",
