@@ -269,43 +269,6 @@
   "vu": "2026-10-23T20:52+04:00"
  },
  {
-  "id": "figaro-111781451",
-  "source": "Figaro Immobilier",
-  "url": "https://immobilier.lefigaro.fr/annonces/annonce-111781451.html",
-  "titre": "Location  appartement 1 pièce 19.17 m² à Saint denis chaudron (97490), 455 €",
-  "prix": 455.0,
-  "commune": "Saint-Denis",
-  "quartier": "Saint denis chaudron",
-  "pieces": 1,
-  "type": "Studio",
-  "surface": 19.17,
-  "meuble": null,
-  "photos": [
-   "https://lh3.googleusercontent.com/TjMBW55ZX3fLu7S_kEhbpuD7pbOEybVvqyYUasQrZeTAta2YYfGJP8CkrovVODRNXxvv_pcLcfs90lKbaAcGDydkx_WwpEEK3womVg=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/r7gPDd59NnxRGsXtr3eGLkVjEcpuUbkt4iWyrMLwB0Thssced2kD64Ga4gT6QS-hbAFdXsgtvGpAONMSHBAtg_kYz8XGV6yOF0Z3LA=rw-w940-h605-l80",
-   "https://lh3.googleusercontent.com/wb9Y76tSJmZ3l6teiWCDKYrvXDed_ZHXGN6KNl01uXvS4hIhtYwl3BjAXIj4O9TUhsn9iAAhdUQ0fiVfxqziYxgn08q64wWKuSyW=rw-w940-h605-l80"
-  ],
-  "description": "RUNIMMO vous propose en location un appartement studio pour étudiant de 19,17 m2, situé à Sainte-Clotilde, rue des jacinthes. Ce bien se compose d'une entrée donnant sur une kitchenette, une pièce principale climatisée avec placard, une salle de bains avec wc et un emplacement de parking en sous-sol.\nPour une visite, contactez EMILIE au 0692 26 92 05.\nHonoraires de 249 € TTC à la charge du locataire comprenant 58 € TTC pour l'état des lieux. Loyer de base 400 €/mois. Provision sur charges 55 €/mois, régularisation annuelle. Dépôt de garantie 400 €. Non soumis au DPE. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
-  "caracteristiques": [
-   "Parking",
-   "Climatisation",
-   "Proche université"
-  ],
-  "date": "",
-  "annonceur": "",
-  "lat": null,
-  "lon": null,
-  "charges": null,
-  "pro": true,
-  "tel": "0692 26 92 05",
-  "email": "",
-  "adresse": "",
-  "secteur": "Nord",
-  "caf": false,
-  "aussi": [],
-  "vu": "2026-12-09T05:54+04:00"
- },
- {
   "id": "pv-1298521394",
   "source": "ParuVendu",
   "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298521394A1KILHAP000",
@@ -1123,6 +1086,37 @@
   "vu": "2026-11-27T23:30+04:00"
  },
  {
+  "id": "zimo-01a2d3dc-567a-7211-82e6-30f33d1b1250",
+  "source": "Zimo",
+  "url": "https://www.zimo.fr/annonce/loue-studio-st-denis/01a2d3dc-567a-7211-82e6-30f33d1b1250",
+  "titre": "Loue studio st Denis",
+  "prix": 570.0,
+  "commune": "Saint-Denis",
+  "quartier": "Saint-Denis",
+  "pieces": 1,
+  "type": "Studio",
+  "surface": 25.0,
+  "meuble": null,
+  "photos": [
+   "https://img.e-xiste.com/tvUYIUme-t-J6pK4eIvHs-pKphgP63neqMTSX0o9DGs/q:80/format:webp/rs:fill:800:600:0:0/plain/https%3A%2F%2Fzimo-images.s3.fr-par.scw.cloud%2Fphoto_a807e744-9720-4e6f-a141-0f0d328fba84.jpg"
+  ],
+  "description": "Location Studio Saint-Denis (974) 1 pièces 25 m²",
+  "caracteristiques": [],
+  "date": "",
+  "annonceur": "Particulier · via leboncoin",
+  "lat": null,
+  "lon": null,
+  "charges": null,
+  "pro": false,
+  "tel": "",
+  "email": "",
+  "adresse": "",
+  "secteur": "Nord",
+  "caf": false,
+  "aussi": [],
+  "vu": "2027-01-02T11:47+04:00"
+ },
+ {
   "id": "bienici-hektor-samimmo-298",
   "source": "Bien'ici",
   "url": "https://www.bienici.com/annonce/location/saint-denis/appartement/2pieces/hektor-samimmo-298",
@@ -1158,12 +1152,7 @@
   "adresse": "34 rue Rodier - 97410 Saint-Pierre, 97410 st pierre",
   "secteur": "Nord",
   "caf": false,
-  "aussi": [
-   {
-    "source": "Figaro Immobilier",
-    "url": "https://immobilier.lefigaro.fr/annonces/annonce-111708577.html"
-   }
-  ],
+  "aussi": [],
   "vu": "2026-12-04T14:18+04:00"
  },
  {
